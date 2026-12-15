@@ -38,8 +38,8 @@ TERRAINS = ["flat", "rough", "slope", "stairs", "steps", "stones"]
 MATRIX_SEEDS = (0, 1, 2)
 
 plt.rcParams.update({
-    "font.size": 8, "axes.labelsize": 8, "legend.fontsize": 7.5, "xtick.labelsize": 7.5,
-    "ytick.labelsize": 7.5, "axes.spines.top": False, "axes.spines.right": False,
+    "font.size": 8.5, "axes.labelsize": 8.5, "legend.fontsize": 7.5, "xtick.labelsize": 8,
+    "ytick.labelsize": 8, "axes.spines.top": False, "axes.spines.right": False,
     "axes.grid": True, "grid.color": "#e6e6e6", "grid.linewidth": 0.5, "axes.axisbelow": True,
     "axes.linewidth": 0.6, "xtick.major.width": 0.6, "ytick.major.width": 0.6,
     "savefig.dpi": 300, "savefig.bbox": "tight", "savefig.pad_inches": 0.02,
@@ -71,12 +71,30 @@ def seeds_and_mean(ax, x, ys, color, width=0.16, marker="o", label=None):
     m = ys.mean()
     ax.plot([x - width / 2, x + width / 2], [m, m], color=color, lw=2.0, zorder=4,
             solid_capstyle="butt", label=label)
-    h = ci(ys)
-    if np.isfinite(h):
-        ax.plot([x, x], [m - h, m + h], color=color, lw=0.9, zorder=4)
+    if len(ys) > 1:   # range of the seeds (t-intervals of 3 seeds overshoot physical bounds)
+        ax.plot([x, x], [ys.min(), ys.max()], color=color, lw=0.9, zorder=4)
 
 
 d = pd.read_csv(PER_SEED)
+HOLD = ROOT / "results/matrix/eval_hold"
+
+
+def hold_vals(cond, column, terrain=None, seeds=MATRIX_SEEDS, scale=1.0):
+    """Per-seed episode means from the heading-hold sweep (manager rows / worker trot rows)."""
+    out = []
+    for sd in seeds:
+        f = HOLD / f"levels_{cond}_seed{sd}.csv"
+        if not f.exists():
+            continue
+        g = pd.read_csv(f)
+        meth = "manager" if cond.startswith(("stage_b_task", "stage_c")) else "policy"
+        g = g[g.method == meth]
+        if meth == "policy":
+            g = g[g.gait == "trot"]
+        if terrain is not None:
+            g = g[g.terrain == terrain]
+        out.append(scale * g[column].mean())
+    return np.array(out, dtype=float)
 
 
 def vals(cond, metric, seeds=MATRIX_SEEDS):
@@ -98,7 +116,9 @@ def fig_terrain():
             col = f"{metric}_{t}" if metric != "hold_progress" else f"hold_progress_{t}"
             for ci_, c in enumerate(conds):
                 x = ti + (ci_ - (len(conds) - 1) / 2) * step
-                seeds_and_mean(ax, x, vals(c, col), COLOR[c], width=0.13,
+                # the worker and the manager have five seeds (the main comparison); the rest three
+                sd_ = None if c in ("stage_a", "stage_b_task") else MATRIX_SEEDS
+                seeds_and_mean(ax, x, vals(c, col, seeds=sd_), COLOR[c], width=0.13,
                                label=LABEL[c] if (ti == 0 and ax is axes[0]) else None)
             if ti:
                 ax.axvline(ti - 0.5, color="#d9d9d9", lw=0.5, zorder=0)
@@ -154,7 +174,7 @@ def fig_energy():
                ("stage_b_task_energy20x", 20)]
     pos = {0: 0, 0.5: 1, 1: 2, 2: 3, 5: 4, 10: 5, 20: 6, 50: 7}
     ticks = ["0", "0.5", "1", "2", "5", "10", "20", "50"]
-    fig = plt.figure(figsize=(W, 2.15))
+    fig = plt.figure(figsize=(W, 2.45))
     gs = fig.add_gridspec(1, 4, width_ratios=[1.9, 1, 1, 1])
     axes = [fig.add_subplot(gs[0, i]) for i in range(4)]
     ax = axes[0]
@@ -162,23 +182,24 @@ def fig_energy():
                            (manager, COLOR["stage_b_task"], "in the manager's reward")):
         xs, ms = [], []
         for cond, w in series:
-            y = vals(cond, "cot")
+            y = vals(cond, "hold_cot")
             seeds_and_mean(ax, pos[w], y, c, width=0.45)
             xs.append(pos[w]); ms.append(np.nanmean(y))
-        ax.plot(xs, ms, color=c, lw=0.9, alpha=0.8)
-        ax.annotate(lab, (xs[-1], ms[-1]), xytext=(4, -9 if c == COLOR["stage_b_task"] else 7),
-                    textcoords="offset points", ha="right", fontsize=6.8, color=c)
+        ax.plot(xs, ms, color=c, lw=0.9, alpha=0.8, label=lab)
     ax.set_xticks(range(len(ticks)), ticks)
     ax.set_xlim(-0.6, 7.6)
+    ax.set_ylim(0.9, 4.4)
+    ax.legend(frameon=False, loc="upper right", fontsize=7.5, handlelength=1.2)
     ax.set_ylabel("cost of transport")
     ax.set_xlabel("energy weight (\u00d7 default)")
     mpos = {0: 0, 1: 1, 5: 2, 20: 3}
-    for ax_, (metric, ylab) in zip(axes[1:], [("swing_cm_flat", "manager swing height (cm)"),
-                                              ("freq_hz_flat", "manager step freq. (Hz)"),
-                                              ("hold_crossed_fwd_stairs", "stairs reached ahead")]):
+    getters = [(lambda c: hold_vals(c, "swing_height_m", "flat", scale=100), "manager swing height (cm)"),
+               (lambda c: hold_vals(c, "frequency_hz", "flat"), "manager step freq. (Hz)"),
+               (lambda c: vals(c, "hold_crossed_fwd_stairs"), "stairs reached ahead")]
+    for ax_, (getter, ylab) in zip(axes[1:], getters):
         xs, ms = [], []
         for cond, w in manager:
-            y = vals(cond, metric)
+            y = getter(cond)
             seeds_and_mean(ax_, mpos[w], y, COLOR["stage_b_task"], width=0.4)
             xs.append(mpos[w]); ms.append(np.nanmean(y))
         ax_.plot(xs, ms, color=COLOR["stage_b_task"], lw=0.9, alpha=0.8)
@@ -193,14 +214,26 @@ def fig_energy():
 
 def fig_manager():
     seeds = sorted(d[d.condition == "stage_b_task"].seed.unique())
-    panels = [("swing_cm", "swing height (cm)"), ("freq_hz", "step frequency (Hz)"),
-              ("stride_x", "stride scale"), ("body_dz_cm", "body height offset (cm)")]
+    panels = [("swing_height_m", 100, "swing height (cm)"), ("frequency_hz", 1, "step frequency (Hz)"),
+              ("stride_x", 1, "stride scale"), ("body_height_delta_m", 100, "body height offset (cm)")]
     fig, axes = plt.subplots(1, 4, figsize=(W, 1.9))
-    for ax, (k, ylab) in zip(axes, panels):
-        for ti, t in enumerate(TERRAINS):
-            seeds_and_mean(ax, ti, vals("stage_b_task", f"{k}_{t}", seeds), COLOR["stage_b_task"], width=0.5)
+    markers = ["o", "s", "^", "D", "v"]
+    for ax, (k, sc, ylab) in zip(axes, panels):
+        per_seed = np.array([[hold_vals("stage_b_task", k, t, seeds=[sd], scale=sc)[0]
+                              for t in TERRAINS] for sd in seeds])
+        for si, row in enumerate(per_seed):
+            ax.plot(range(len(TERRAINS)), row, color="#999999", lw=0.6, zorder=2,
+                    marker=markers[si % len(markers)], ms=3, mfc="white", mec="#666666", mew=0.6,
+                    label=f"seed {seeds[si]}" if ax is axes[0] else None)
+        means = per_seed.mean(axis=0)
+        for ti, m in enumerate(means):
+            ax.plot([ti - 0.25, ti + 0.25], [m, m], color=COLOR["stage_b_task"], lw=2.0, zorder=4,
+                    solid_capstyle="butt", label="mean" if (ax is axes[0] and ti == 0) else None)
         ax.set_xticks(range(len(TERRAINS)), TERRAINS, rotation=55, fontsize=6.8)
         ax.set_ylabel(ylab)
+    axes[3].axhline(-5, color="#999", lw=0.6, ls="--")   # lower limit of the body-height range
+    fig.legend(loc="upper center", ncol=len(seeds) + 1, frameon=False, bbox_to_anchor=(0.5, 1.07),
+               fontsize=7, handlelength=1.5)
     fig.tight_layout(w_pad=0.8)
     save(fig, "fig_manager")
 
@@ -285,7 +318,7 @@ def fig_curves():
         ax.set_xlabel("control steps (millions)")
         ax.set_xscale("symlog", linthresh=1)
         ax.set_xticks([0, 1, 5, 15, 50], ["0", "1", "5", "15", "50"])
-    axes[0].legend(frameon=False, loc="lower right", fontsize=6.5)
+    axes[0].legend(frameon=False, loc="upper left", fontsize=6.5)
     fig.tight_layout(w_pad=0.8)
     save(fig, "fig_curves")
 

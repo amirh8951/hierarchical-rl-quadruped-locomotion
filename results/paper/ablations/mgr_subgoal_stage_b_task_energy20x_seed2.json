@@ -1,0 +1,58 @@
+{
+ "all": {
+  "frequency": 2.7092,
+  "swing_height": 0.04008,
+  "stride_x": 0.82852,
+  "stride_y": 0.77996,
+  "body_height": 0.22958,
+  "stance_width": -0.0195,
+  "steps": 69077
+ },
+ "rough": {
+  "frequency": 3.07384,
+  "swing_height": 0.04,
+  "stride_x": 0.83745,
+  "stride_y": 0.85191,
+  "body_height": 0.22872,
+  "stance_width": -0.01993,
+  "steps": 13569
+ },
+ "flat": {
+  "frequency": 3.0752,
+  "swing_height": 0.04,
+  "stride_x": 0.83721,
+  "stride_y": 0.85124,
+  "body_height": 0.22872,
+  "stance_width": -0.01993,
+  "steps": 2263
+ },
+ "slope": {
+  "frequency": 2.85417,
+  "swing_height": 0.04022,
+  "stride_x": 0.87787,
+  "stride_y": 0.73283,
+  "body_height": 0.22974,
+  "stance_width": -0.01965,
+  "steps": 13306
+ },
+ "stairs": {
+  "frequency": 2.19552,
+  "swing_height": 0.04,
+  "stride_x": 0.7572,
+  "stride_y": 0.70508,
+  "body_height": 0.22872,
+  "stance_width": -0.01998,
+  "steps": 22020
+ },
+ "steps": {
+  "frequency": 2.91047,
+  "swing_height": 0.04015,
+  "stride_x": 0.87167,
+  "stride_y": 0.8435,
+  "body_height": 0.23128,
+  "stance_width": -0.01842,
+  "steps": 17919
+ },
+ "flat_scan_obs": 1.208982,
+ "record_seeds": "5000..5003"
+}

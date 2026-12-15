@@ -4,116 +4,116 @@
 
 | key | value | source |
 |---|---|---|
-| `main.seeds` | 0,1,2 | seeds with both a worker and a manager |
-| `main.nseeds` | 3 |  |
-| `main.falls.a` | 0.077 | stage_a.hold_falls, seeds [0, 1, 2] |
-| `main.falls.b` | 0.027 | stage_b_task.hold_falls, seeds [0, 1, 2] |
-| `main.falls.d` | -0.050 | paired mean difference b - a |
-| `main.falls.dci` | 0.020 | t-based 95% half-width of the difference |
-| `main.falls.p` | 0.008 | paired t-test, two-sided |
-| `main.falls.n` | 3 | seed pairs |
-| `main.falls.rel` | 65 | |relative change| in % of a |
-| `main.stairsfalls.a` | 0.41 | stage_a.hold_stairs_L3_5_falls, seeds [0, 1, 2] |
-| `main.stairsfalls.b` | 0.05 | stage_b_task.hold_stairs_L3_5_falls, seeds [0, 1, 2] |
-| `main.stairsfalls.d` | -0.36 | paired mean difference b - a |
-| `main.stairsfalls.dci` | 0.25 | t-based 95% half-width of the difference |
-| `main.stairsfalls.p` | 0.025 | paired t-test, two-sided |
-| `main.stairsfalls.n` | 3 | seed pairs |
-| `main.stairsfalls.rel` | 88 | |relative change| in % of a |
-| `main.ahead.a` | 0.76 | stage_a.hold_crossed_fwd, seeds [0, 1, 2] |
-| `main.ahead.b` | 0.70 | stage_b_task.hold_crossed_fwd, seeds [0, 1, 2] |
-| `main.ahead.d` | -0.06 | paired mean difference b - a |
-| `main.ahead.dci` | 0.16 | t-based 95% half-width of the difference |
-| `main.ahead.p` | 0.25 | paired t-test, two-sided |
-| `main.ahead.n` | 3 | seed pairs |
-| `main.ahead.rel` | 8 | |relative change| in % of a |
-| `main.progress.a` | 4.00 | stage_a.hold_progress_m, seeds [0, 1, 2] |
-| `main.progress.b` | 3.79 | stage_b_task.hold_progress_m, seeds [0, 1, 2] |
-| `main.progress.d` | -0.21 | paired mean difference b - a |
-| `main.progress.dci` | 0.46 | t-based 95% half-width of the difference |
-| `main.progress.p` | 0.19 | paired t-test, two-sided |
-| `main.progress.n` | 3 | seed pairs |
-| `main.progress.rel` | 5 | |relative change| in % of a |
-| `main.cot.a` | 2.58 | stage_a.hold_cot, seeds [0, 1, 2] |
-| `main.cot.b` | 2.06 | stage_b_task.hold_cot, seeds [0, 1, 2] |
-| `main.cot.d` | -0.52 | paired mean difference b - a |
-| `main.cot.dci` | 0.47 | t-based 95% half-width of the difference |
-| `main.cot.p` | 0.041 | paired t-test, two-sided |
-| `main.cot.n` | 3 | seed pairs |
-| `main.cot.rel` | 20 | |relative change| in % of a |
-| `main.power.a` | 155 | stage_a.power_w, seeds [0, 1, 2] |
-| `main.power.b` | 98 | stage_b_task.power_w, seeds [0, 1, 2] |
-| `main.power.d` | -58 | paired mean difference b - a |
-| `main.power.dci` | 41 | t-based 95% half-width of the difference |
-| `main.power.p` | 0.026 | paired t-test, two-sided |
-| `main.power.n` | 3 | seed pairs |
-| `main.power.rel` | 37 | |relative change| in % of a |
-| `main.rmse.a` | 0.209 | stage_a.hold_rmse, seeds [0, 1, 2] |
-| `main.rmse.b` | 0.238 | stage_b_task.hold_rmse, seeds [0, 1, 2] |
-| `main.rmse.d` | 0.029 | paired mean difference b - a |
-| `main.rmse.dci` | 0.049 | t-based 95% half-width of the difference |
+| `main.seeds` | 0,1,2,3,4 | seeds with both a worker and a manager |
+| `main.nseeds` | 5 |  |
+| `main.falls.a` | 0.079 | stage_a.hold_falls, seeds [0, 1, 2, 3, 4] |
+| `main.falls.b` | 0.032 | stage_b_task.hold_falls, seeds [0, 1, 2, 3, 4] |
+| `main.falls.d` | \ensuremath{-}0.047 | paired mean difference b - a |
+| `main.falls.dci` | 0.010 | t-based 95% half-width of the difference |
+| `main.falls.p` | <0.001 | paired t-test, two-sided |
+| `main.falls.n` | 5 | seed pairs |
+| `main.falls.rel` | 60 | |relative change| in % of a |
+| `main.stairsfalls.a` | 0.42 | stage_a.hold_stairs_L3_5_falls, seeds [0, 1, 2, 3, 4] |
+| `main.stairsfalls.b` | 0.07 | stage_b_task.hold_stairs_L3_5_falls, seeds [0, 1, 2, 3, 4] |
+| `main.stairsfalls.d` | \ensuremath{-}0.36 | paired mean difference b - a |
+| `main.stairsfalls.dci` | 0.15 | t-based 95% half-width of the difference |
+| `main.stairsfalls.p` | 0.003 | paired t-test, two-sided |
+| `main.stairsfalls.n` | 5 | seed pairs |
+| `main.stairsfalls.rel` | 84 | |relative change| in % of a |
+| `main.ahead.a` | 0.77 | stage_a.hold_crossed_fwd, seeds [0, 1, 2, 3, 4] |
+| `main.ahead.b` | 0.68 | stage_b_task.hold_crossed_fwd, seeds [0, 1, 2, 3, 4] |
+| `main.ahead.d` | \ensuremath{-}0.09 | paired mean difference b - a |
+| `main.ahead.dci` | 0.08 | t-based 95% half-width of the difference |
+| `main.ahead.p` | 0.035 | paired t-test, two-sided |
+| `main.ahead.n` | 5 | seed pairs |
+| `main.ahead.rel` | 12 | |relative change| in % of a |
+| `main.progress.a` | 4.01 | stage_a.hold_progress_m, seeds [0, 1, 2, 3, 4] |
+| `main.progress.b` | 3.74 | stage_b_task.hold_progress_m, seeds [0, 1, 2, 3, 4] |
+| `main.progress.d` | \ensuremath{-}0.28 | paired mean difference b - a |
+| `main.progress.dci` | 0.29 | t-based 95% half-width of the difference |
+| `main.progress.p` | 0.058 | paired t-test, two-sided |
+| `main.progress.n` | 5 | seed pairs |
+| `main.progress.rel` | 7 | |relative change| in % of a |
+| `main.cot.a` | 2.62 | stage_a.hold_cot, seeds [0, 1, 2, 3, 4] |
+| `main.cot.b` | 1.99 | stage_b_task.hold_cot, seeds [0, 1, 2, 3, 4] |
+| `main.cot.d` | \ensuremath{-}0.62 | paired mean difference b - a |
+| `main.cot.dci` | 0.25 | t-based 95% half-width of the difference |
+| `main.cot.p` | 0.002 | paired t-test, two-sided |
+| `main.cot.n` | 5 | seed pairs |
+| `main.cot.rel` | 24 | |relative change| in % of a |
+| `main.power.a` | 155 | stage_a.power_w, seeds [0, 1, 2, 3, 4] |
+| `main.power.b` | 97 | stage_b_task.power_w, seeds [0, 1, 2, 3, 4] |
+| `main.power.d` | \ensuremath{-}58 | paired mean difference b - a |
+| `main.power.dci` | 15 | t-based 95% half-width of the difference |
+| `main.power.p` | <0.001 | paired t-test, two-sided |
+| `main.power.n` | 5 | seed pairs |
+| `main.power.rel` | 38 | |relative change| in % of a |
+| `main.rmse.a` | 0.212 | stage_a.hold_rmse, seeds [0, 1, 2, 3, 4] |
+| `main.rmse.b` | 0.239 | stage_b_task.hold_rmse, seeds [0, 1, 2, 3, 4] |
+| `main.rmse.d` | 0.027 | paired mean difference b - a |
+| `main.rmse.dci` | 0.040 | t-based 95% half-width of the difference |
 | `main.rmse.p` | 0.13 | paired t-test, two-sided |
-| `main.rmse.n` | 3 | seed pairs |
-| `main.rmse.rel` | 14 | |relative change| in % of a |
-| `main.aheadnohold.a` | 0.32 | stage_a.crossed_fwd, seeds [0, 1, 2] |
-| `main.aheadnohold.b` | 0.59 | stage_b_task.crossed_fwd, seeds [0, 1, 2] |
-| `main.aheadnohold.d` | 0.28 | paired mean difference b - a |
-| `main.aheadnohold.dci` | 0.67 | t-based 95% half-width of the difference |
-| `main.aheadnohold.p` | 0.22 | paired t-test, two-sided |
-| `main.aheadnohold.n` | 3 | seed pairs |
-| `main.aheadnohold.rel` | 87 | |relative change| in % of a |
-| `main.straight.a` | 0.91 | stage_a.straight_flat, seeds [0, 1, 2] |
-| `main.straight.b` | 0.97 | stage_b_task.straight_flat, seeds [0, 1, 2] |
-| `main.straight.d` | 0.06 | paired mean difference b - a |
-| `main.straight.dci` | 0.20 | t-based 95% half-width of the difference |
-| `main.straight.p` | 0.34 | paired t-test, two-sided |
-| `main.straight.n` | 3 | seed pairs |
-| `main.straight.rel` | 6 | |relative change| in % of a |
-| `main.speedrmse.a` | n/a | stage_a.speed_rmse, seeds [0, 1, 2] |
-| `main.speedrmse.b` | 0.150 | stage_b_task.speed_rmse, seeds [0, 1, 2] |
+| `main.rmse.n` | 5 | seed pairs |
+| `main.rmse.rel` | 13 | |relative change| in % of a |
+| `main.aheadnohold.a` | 0.27 | stage_a.crossed_fwd, seeds [0, 1, 2, 3, 4] |
+| `main.aheadnohold.b` | 0.47 | stage_b_task.crossed_fwd, seeds [0, 1, 2, 3, 4] |
+| `main.aheadnohold.d` | 0.20 | paired mean difference b - a |
+| `main.aheadnohold.dci` | 0.31 | t-based 95% half-width of the difference |
+| `main.aheadnohold.p` | 0.14 | paired t-test, two-sided |
+| `main.aheadnohold.n` | 5 | seed pairs |
+| `main.aheadnohold.rel` | 76 | |relative change| in % of a |
+| `main.straight.a` | 0.84 | stage_a.straight_flat, seeds [0, 1, 2, 3, 4] |
+| `main.straight.b` | 0.80 | stage_b_task.straight_flat, seeds [0, 1, 2, 3, 4] |
+| `main.straight.d` | \ensuremath{-}0.05 | paired mean difference b - a |
+| `main.straight.dci` | 0.39 | t-based 95% half-width of the difference |
+| `main.straight.p` | 0.77 | paired t-test, two-sided |
+| `main.straight.n` | 5 | seed pairs |
+| `main.straight.rel` | 5 | |relative change| in % of a |
+| `main.speedrmse.a` | n/a | stage_a.speed_rmse, seeds [0, 1, 2, 3, 4] |
+| `main.speedrmse.b` | 0.137 | stage_b_task.speed_rmse, seeds [0, 1, 2, 3, 4] |
 | `main.speedrmse.d` | n/a | paired mean difference b - a |
 | `main.speedrmse.dci` | n/a | t-based 95% half-width of the difference |
 | `main.speedrmse.p` | n/a | paired t-test, two-sided |
-| `main.speedrmse.n` | 3 | seed pairs |
+| `main.speedrmse.n` | 5 | seed pairs |
 | `main.speedrmse.rel` | n/a | |relative change| in % of a |
 | `main3.falls.a` | 0.077 | stage_a.hold_falls, seeds [0, 1, 2] |
 | `main3.falls.b` | 0.027 | stage_b_task.hold_falls, seeds [0, 1, 2] |
-| `main3.falls.d` | -0.050 | paired mean difference b - a |
+| `main3.falls.d` | \ensuremath{-}0.050 | paired mean difference b - a |
 | `main3.falls.dci` | 0.020 | t-based 95% half-width of the difference |
 | `main3.falls.p` | 0.008 | paired t-test, two-sided |
 | `main3.falls.n` | 3 | seed pairs |
 | `main3.falls.rel` | 65 | |relative change| in % of a |
 | `main3.stairsfalls.a` | 0.41 | stage_a.hold_stairs_L3_5_falls, seeds [0, 1, 2] |
 | `main3.stairsfalls.b` | 0.05 | stage_b_task.hold_stairs_L3_5_falls, seeds [0, 1, 2] |
-| `main3.stairsfalls.d` | -0.36 | paired mean difference b - a |
+| `main3.stairsfalls.d` | \ensuremath{-}0.36 | paired mean difference b - a |
 | `main3.stairsfalls.dci` | 0.25 | t-based 95% half-width of the difference |
 | `main3.stairsfalls.p` | 0.025 | paired t-test, two-sided |
 | `main3.stairsfalls.n` | 3 | seed pairs |
 | `main3.stairsfalls.rel` | 88 | |relative change| in % of a |
 | `main3.ahead.a` | 0.76 | stage_a.hold_crossed_fwd, seeds [0, 1, 2] |
 | `main3.ahead.b` | 0.70 | stage_b_task.hold_crossed_fwd, seeds [0, 1, 2] |
-| `main3.ahead.d` | -0.06 | paired mean difference b - a |
+| `main3.ahead.d` | \ensuremath{-}0.06 | paired mean difference b - a |
 | `main3.ahead.dci` | 0.16 | t-based 95% half-width of the difference |
 | `main3.ahead.p` | 0.25 | paired t-test, two-sided |
 | `main3.ahead.n` | 3 | seed pairs |
 | `main3.ahead.rel` | 8 | |relative change| in % of a |
 | `main3.progress.a` | 4.00 | stage_a.hold_progress_m, seeds [0, 1, 2] |
 | `main3.progress.b` | 3.79 | stage_b_task.hold_progress_m, seeds [0, 1, 2] |
-| `main3.progress.d` | -0.21 | paired mean difference b - a |
+| `main3.progress.d` | \ensuremath{-}0.21 | paired mean difference b - a |
 | `main3.progress.dci` | 0.46 | t-based 95% half-width of the difference |
 | `main3.progress.p` | 0.19 | paired t-test, two-sided |
 | `main3.progress.n` | 3 | seed pairs |
 | `main3.progress.rel` | 5 | |relative change| in % of a |
 | `main3.cot.a` | 2.58 | stage_a.hold_cot, seeds [0, 1, 2] |
 | `main3.cot.b` | 2.06 | stage_b_task.hold_cot, seeds [0, 1, 2] |
-| `main3.cot.d` | -0.52 | paired mean difference b - a |
+| `main3.cot.d` | \ensuremath{-}0.52 | paired mean difference b - a |
 | `main3.cot.dci` | 0.47 | t-based 95% half-width of the difference |
 | `main3.cot.p` | 0.041 | paired t-test, two-sided |
 | `main3.cot.n` | 3 | seed pairs |
 | `main3.cot.rel` | 20 | |relative change| in % of a |
 | `main3.power.a` | 155 | stage_a.power_w, seeds [0, 1, 2] |
 | `main3.power.b` | 98 | stage_b_task.power_w, seeds [0, 1, 2] |
-| `main3.power.d` | -58 | paired mean difference b - a |
+| `main3.power.d` | \ensuremath{-}58 | paired mean difference b - a |
 | `main3.power.dci` | 41 | t-based 95% half-width of the difference |
 | `main3.power.p` | 0.026 | paired t-test, two-sided |
 | `main3.power.n` | 3 | seed pairs |
@@ -125,198 +125,222 @@
 | `main3.rmse.p` | 0.13 | paired t-test, two-sided |
 | `main3.rmse.n` | 3 | seed pairs |
 | `main3.rmse.rel` | 14 | |relative change| in % of a |
-| `main.speedrmsetrot.a` | 0.114 | stage_a.speed_rmse_trot, seeds [0, 1, 2] |
-| `main.speedrmsetrot.b` | n/a | stage_b_task.speed_rmse_trot, seeds [0, 1, 2] |
+| `main.speedrmsetrot.a` | 0.115 | stage_a.speed_rmse_trot, seeds [0, 1, 2, 3, 4] |
+| `main.speedrmsetrot.b` | n/a | stage_b_task.speed_rmse_trot, seeds [0, 1, 2, 3, 4] |
 | `main.speedrmsetrot.d` | n/a | paired mean difference b - a |
 | `main.speedrmsetrot.dci` | n/a | t-based 95% half-width of the difference |
 | `main.speedrmsetrot.p` | n/a | paired t-test, two-sided |
-| `main.speedrmsetrot.n` | 3 | seed pairs |
+| `main.speedrmsetrot.n` | 5 | seed pairs |
 | `main.speedrmsetrot.rel` | n/a | |relative change| in % of a |
-| `terr.w.falls.flat` | 0.00 | stage_a.hold_falls_flat mean of seeds [0, 1, 2] |
+| `terr.w.falls.flat` | 0.00 | stage_a.hold_falls_flat mean of seeds [0, 1, 2, 3, 4] |
 | `terr.w.falls.flat.ci` | 0.00 | t-based 95% half-width |
-| `terr.w.falls.flat.n` | 3 | seeds |
-| `terr.w.ahead.flat` | 1.00 | stage_a.hold_crossed_fwd_flat mean of seeds [0, 1, 2] |
+| `terr.w.falls.flat.n` | 5 | seeds |
+| `terr.w.ahead.flat` | 1.00 | stage_a.hold_crossed_fwd_flat mean of seeds [0, 1, 2, 3, 4] |
 | `terr.w.ahead.flat.ci` | 0.00 | t-based 95% half-width |
-| `terr.w.ahead.flat.n` | 3 | seeds |
-| `terr.w.prog.flat` | 5.00 | stage_a.hold_progress_flat mean of seeds [0, 1, 2] |
+| `terr.w.ahead.flat.n` | 5 | seeds |
+| `terr.w.prog.flat` | 5.00 | stage_a.hold_progress_flat mean of seeds [0, 1, 2, 3, 4] |
 | `terr.w.prog.flat.ci` | 0.00 | t-based 95% half-width |
-| `terr.w.prog.flat.n` | 3 | seeds |
-| `terr.w.falls.rough` | 0.00 | stage_a.hold_falls_rough mean of seeds [0, 1, 2] |
+| `terr.w.prog.flat.n` | 5 | seeds |
+| `terr.w.falls.rough` | 0.00 | stage_a.hold_falls_rough mean of seeds [0, 1, 2, 3, 4] |
 | `terr.w.falls.rough.ci` | 0.00 | t-based 95% half-width |
-| `terr.w.falls.rough.n` | 3 | seeds |
-| `terr.w.ahead.rough` | 1.00 | stage_a.hold_crossed_fwd_rough mean of seeds [0, 1, 2] |
+| `terr.w.falls.rough.n` | 5 | seeds |
+| `terr.w.ahead.rough` | 1.00 | stage_a.hold_crossed_fwd_rough mean of seeds [0, 1, 2, 3, 4] |
 | `terr.w.ahead.rough.ci` | 0.00 | t-based 95% half-width |
-| `terr.w.ahead.rough.n` | 3 | seeds |
-| `terr.w.prog.rough` | 5.00 | stage_a.hold_progress_rough mean of seeds [0, 1, 2] |
+| `terr.w.ahead.rough.n` | 5 | seeds |
+| `terr.w.prog.rough` | 5.00 | stage_a.hold_progress_rough mean of seeds [0, 1, 2, 3, 4] |
 | `terr.w.prog.rough.ci` | 0.00 | t-based 95% half-width |
-| `terr.w.prog.rough.n` | 3 | seeds |
-| `terr.w.falls.slope` | 0.01 | stage_a.hold_falls_slope mean of seeds [0, 1, 2] |
-| `terr.w.falls.slope.ci` | 0.04 | t-based 95% half-width |
-| `terr.w.falls.slope.n` | 3 | seeds |
-| `terr.w.ahead.slope` | 0.84 | stage_a.hold_crossed_fwd_slope mean of seeds [0, 1, 2] |
-| `terr.w.ahead.slope.ci` | 0.21 | t-based 95% half-width |
-| `terr.w.ahead.slope.n` | 3 | seeds |
-| `terr.w.prog.slope` | 4.60 | stage_a.hold_progress_slope mean of seeds [0, 1, 2] |
-| `terr.w.prog.slope.ci` | 0.70 | t-based 95% half-width |
-| `terr.w.prog.slope.n` | 3 | seeds |
-| `terr.w.falls.stairs` | 0.21 | stage_a.hold_falls_stairs mean of seeds [0, 1, 2] |
-| `terr.w.falls.stairs.ci` | 0.09 | t-based 95% half-width |
-| `terr.w.falls.stairs.n` | 3 | seeds |
-| `terr.w.ahead.stairs` | 0.38 | stage_a.hold_crossed_fwd_stairs mean of seeds [0, 1, 2] |
-| `terr.w.ahead.stairs.ci` | 0.12 | t-based 95% half-width |
-| `terr.w.ahead.stairs.n` | 3 | seeds |
-| `terr.w.prog.stairs` | 1.82 | stage_a.hold_progress_stairs mean of seeds [0, 1, 2] |
-| `terr.w.prog.stairs.ci` | 0.60 | t-based 95% half-width |
-| `terr.w.prog.stairs.n` | 3 | seeds |
-| `terr.w.falls.steps` | 0.11 | stage_a.hold_falls_steps mean of seeds [0, 1, 2] |
-| `terr.w.falls.steps.ci` | 0.07 | t-based 95% half-width |
-| `terr.w.falls.steps.n` | 3 | seeds |
-| `terr.w.ahead.steps` | 0.78 | stage_a.hold_crossed_fwd_steps mean of seeds [0, 1, 2] |
-| `terr.w.ahead.steps.ci` | 0.11 | t-based 95% half-width |
-| `terr.w.ahead.steps.n` | 3 | seeds |
-| `terr.w.prog.steps` | 4.40 | stage_a.hold_progress_steps mean of seeds [0, 1, 2] |
-| `terr.w.prog.steps.ci` | 0.29 | t-based 95% half-width |
-| `terr.w.prog.steps.n` | 3 | seeds |
-| `terr.w.falls.stones` | 1.00 | stage_a.hold_falls_stones mean of seeds [0, 1, 2] |
-| `terr.w.falls.stones.ci` | 0.00 | t-based 95% half-width |
-| `terr.w.falls.stones.n` | 3 | seeds |
-| `terr.w.ahead.stones` | 0.00 | stage_a.hold_crossed_fwd_stones mean of seeds [0, 1, 2] |
+| `terr.w.prog.rough.n` | 5 | seeds |
+| `terr.w.falls.slope` | 0.01 | stage_a.hold_falls_slope mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.falls.slope.ci` | 0.01 | t-based 95% half-width |
+| `terr.w.falls.slope.n` | 5 | seeds |
+| `terr.w.ahead.slope` | 0.86 | stage_a.hold_crossed_fwd_slope mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.ahead.slope.ci` | 0.09 | t-based 95% half-width |
+| `terr.w.ahead.slope.n` | 5 | seeds |
+| `terr.w.prog.slope` | 4.62 | stage_a.hold_progress_slope mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.prog.slope.ci` | 0.27 | t-based 95% half-width |
+| `terr.w.prog.slope.n` | 5 | seeds |
+| `terr.w.falls.stairs` | 0.21 | stage_a.hold_falls_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.falls.stairs.ci` | 0.04 | t-based 95% half-width |
+| `terr.w.falls.stairs.n` | 5 | seeds |
+| `terr.w.ahead.stairs` | 0.39 | stage_a.hold_crossed_fwd_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.ahead.stairs.ci` | 0.08 | t-based 95% half-width |
+| `terr.w.ahead.stairs.n` | 5 | seeds |
+| `terr.w.prog.stairs` | 1.83 | stage_a.hold_progress_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.prog.stairs.ci` | 0.35 | t-based 95% half-width |
+| `terr.w.prog.stairs.n` | 5 | seeds |
+| `terr.w.falls.steps` | 0.11 | stage_a.hold_falls_steps mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.falls.steps.ci` | 0.03 | t-based 95% half-width |
+| `terr.w.falls.steps.n` | 5 | seeds |
+| `terr.w.ahead.steps` | 0.78 | stage_a.hold_crossed_fwd_steps mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.ahead.steps.ci` | 0.04 | t-based 95% half-width |
+| `terr.w.ahead.steps.n` | 5 | seeds |
+| `terr.w.prog.steps` | 4.43 | stage_a.hold_progress_steps mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.prog.steps.ci` | 0.12 | t-based 95% half-width |
+| `terr.w.prog.steps.n` | 5 | seeds |
+| `terr.w.falls.stones` | 0.99 | stage_a.hold_falls_stones mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.falls.stones.ci` | 0.01 | t-based 95% half-width |
+| `terr.w.falls.stones.n` | 5 | seeds |
+| `terr.w.ahead.stones` | 0.00 | stage_a.hold_crossed_fwd_stones mean of seeds [0, 1, 2, 3, 4] |
 | `terr.w.ahead.stones.ci` | 0.00 | t-based 95% half-width |
-| `terr.w.ahead.stones.n` | 3 | seeds |
-| `terr.w.prog.stones` | 0.68 | stage_a.hold_progress_stones mean of seeds [0, 1, 2] |
-| `terr.w.prog.stones.ci` | 0.08 | t-based 95% half-width |
-| `terr.w.prog.stones.n` | 3 | seeds |
-| `terr.m.falls.flat` | 0.00 | stage_b_task.hold_falls_flat mean of seeds [0, 1, 2] |
+| `terr.w.ahead.stones.n` | 5 | seeds |
+| `terr.w.prog.stones` | 0.68 | stage_a.hold_progress_stones mean of seeds [0, 1, 2, 3, 4] |
+| `terr.w.prog.stones.ci` | 0.03 | t-based 95% half-width |
+| `terr.w.prog.stones.n` | 5 | seeds |
+| `terr.m.falls.flat` | 0.00 | stage_b_task.hold_falls_flat mean of seeds [0, 1, 2, 3, 4] |
 | `terr.m.falls.flat.ci` | 0.00 | t-based 95% half-width |
-| `terr.m.falls.flat.n` | 3 | seeds |
-| `terr.m.ahead.flat` | 1.00 | stage_b_task.hold_crossed_fwd_flat mean of seeds [0, 1, 2] |
+| `terr.m.falls.flat.n` | 5 | seeds |
+| `terr.m.ahead.flat` | 1.00 | stage_b_task.hold_crossed_fwd_flat mean of seeds [0, 1, 2, 3, 4] |
 | `terr.m.ahead.flat.ci` | 0.00 | t-based 95% half-width |
-| `terr.m.ahead.flat.n` | 3 | seeds |
-| `terr.m.prog.flat` | 5.00 | stage_b_task.hold_progress_flat mean of seeds [0, 1, 2] |
+| `terr.m.ahead.flat.n` | 5 | seeds |
+| `terr.m.prog.flat` | 5.00 | stage_b_task.hold_progress_flat mean of seeds [0, 1, 2, 3, 4] |
 | `terr.m.prog.flat.ci` | 0.00 | t-based 95% half-width |
-| `terr.m.prog.flat.n` | 3 | seeds |
-| `terr.m.falls.rough` | 0.00 | stage_b_task.hold_falls_rough mean of seeds [0, 1, 2] |
+| `terr.m.prog.flat.n` | 5 | seeds |
+| `terr.m.falls.rough` | 0.00 | stage_b_task.hold_falls_rough mean of seeds [0, 1, 2, 3, 4] |
 | `terr.m.falls.rough.ci` | 0.00 | t-based 95% half-width |
-| `terr.m.falls.rough.n` | 3 | seeds |
-| `terr.m.ahead.rough` | 1.00 | stage_b_task.hold_crossed_fwd_rough mean of seeds [0, 1, 2] |
+| `terr.m.falls.rough.n` | 5 | seeds |
+| `terr.m.ahead.rough` | 1.00 | stage_b_task.hold_crossed_fwd_rough mean of seeds [0, 1, 2, 3, 4] |
 | `terr.m.ahead.rough.ci` | 0.00 | t-based 95% half-width |
-| `terr.m.ahead.rough.n` | 3 | seeds |
-| `terr.m.prog.rough` | 5.00 | stage_b_task.hold_progress_rough mean of seeds [0, 1, 2] |
+| `terr.m.ahead.rough.n` | 5 | seeds |
+| `terr.m.prog.rough` | 5.00 | stage_b_task.hold_progress_rough mean of seeds [0, 1, 2, 3, 4] |
 | `terr.m.prog.rough.ci` | 0.00 | t-based 95% half-width |
-| `terr.m.prog.rough.n` | 3 | seeds |
-| `terr.m.falls.slope` | 0.00 | stage_b_task.hold_falls_slope mean of seeds [0, 1, 2] |
+| `terr.m.prog.rough.n` | 5 | seeds |
+| `terr.m.falls.slope` | 0.00 | stage_b_task.hold_falls_slope mean of seeds [0, 1, 2, 3, 4] |
 | `terr.m.falls.slope.ci` | 0.00 | t-based 95% half-width |
-| `terr.m.falls.slope.n` | 3 | seeds |
-| `terr.m.ahead.slope` | 0.96 | stage_b_task.hold_crossed_fwd_slope mean of seeds [0, 1, 2] |
-| `terr.m.ahead.slope.ci` | 0.01 | t-based 95% half-width |
-| `terr.m.ahead.slope.n` | 3 | seeds |
-| `terr.m.prog.slope` | 4.88 | stage_b_task.hold_progress_slope mean of seeds [0, 1, 2] |
-| `terr.m.prog.slope.ci` | 0.24 | t-based 95% half-width |
-| `terr.m.prog.slope.n` | 3 | seeds |
-| `terr.m.falls.stairs` | 0.03 | stage_b_task.hold_falls_stairs mean of seeds [0, 1, 2] |
-| `terr.m.falls.stairs.ci` | 0.05 | t-based 95% half-width |
-| `terr.m.falls.stairs.n` | 3 | seeds |
-| `terr.m.ahead.stairs` | 0.22 | stage_b_task.hold_crossed_fwd_stairs mean of seeds [0, 1, 2] |
-| `terr.m.ahead.stairs.ci` | 0.23 | t-based 95% half-width |
-| `terr.m.ahead.stairs.n` | 3 | seeds |
-| `terr.m.prog.stairs` | 1.17 | stage_b_task.hold_progress_stairs mean of seeds [0, 1, 2] |
-| `terr.m.prog.stairs.ci` | 0.68 | t-based 95% half-width |
-| `terr.m.prog.stairs.n` | 3 | seeds |
-| `terr.m.falls.steps` | 0.09 | stage_b_task.hold_falls_steps mean of seeds [0, 1, 2] |
-| `terr.m.falls.steps.ci` | 0.04 | t-based 95% half-width |
-| `terr.m.falls.steps.n` | 3 | seeds |
-| `terr.m.ahead.steps` | 0.58 | stage_b_task.hold_crossed_fwd_steps mean of seeds [0, 1, 2] |
-| `terr.m.ahead.steps.ci` | 0.18 | t-based 95% half-width |
-| `terr.m.ahead.steps.n` | 3 | seeds |
-| `terr.m.prog.steps` | 3.92 | stage_b_task.hold_progress_steps mean of seeds [0, 1, 2] |
-| `terr.m.prog.steps.ci` | 0.52 | t-based 95% half-width |
-| `terr.m.prog.steps.n` | 3 | seeds |
-| `terr.m.falls.stones` | 1.00 | stage_b_task.hold_falls_stones mean of seeds [0, 1, 2] |
+| `terr.m.falls.slope.n` | 5 | seeds |
+| `terr.m.ahead.slope` | 0.92 | stage_b_task.hold_crossed_fwd_slope mean of seeds [0, 1, 2, 3, 4] |
+| `terr.m.ahead.slope.ci` | 0.08 | t-based 95% half-width |
+| `terr.m.ahead.slope.n` | 5 | seeds |
+| `terr.m.prog.slope` | 4.73 | stage_b_task.hold_progress_slope mean of seeds [0, 1, 2, 3, 4] |
+| `terr.m.prog.slope.ci` | 0.37 | t-based 95% half-width |
+| `terr.m.prog.slope.n` | 5 | seeds |
+| `terr.m.falls.stairs` | 0.03 | stage_b_task.hold_falls_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `terr.m.falls.stairs.ci` | 0.04 | t-based 95% half-width |
+| `terr.m.falls.stairs.n` | 5 | seeds |
+| `terr.m.ahead.stairs` | 0.17 | stage_b_task.hold_crossed_fwd_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `terr.m.ahead.stairs.ci` | 0.12 | t-based 95% half-width |
+| `terr.m.ahead.stairs.n` | 5 | seeds |
+| `terr.m.prog.stairs` | 1.11 | stage_b_task.hold_progress_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `terr.m.prog.stairs.ci` | 0.35 | t-based 95% half-width |
+| `terr.m.prog.stairs.n` | 5 | seeds |
+| `terr.m.falls.steps` | 0.10 | stage_b_task.hold_falls_steps mean of seeds [0, 1, 2, 3, 4] |
+| `terr.m.falls.steps.ci` | 0.03 | t-based 95% half-width |
+| `terr.m.falls.steps.n` | 5 | seeds |
+| `terr.m.ahead.steps` | 0.57 | stage_b_task.hold_crossed_fwd_steps mean of seeds [0, 1, 2, 3, 4] |
+| `terr.m.ahead.steps.ci` | 0.07 | t-based 95% half-width |
+| `terr.m.ahead.steps.n` | 5 | seeds |
+| `terr.m.prog.steps` | 3.89 | stage_b_task.hold_progress_steps mean of seeds [0, 1, 2, 3, 4] |
+| `terr.m.prog.steps.ci` | 0.19 | t-based 95% half-width |
+| `terr.m.prog.steps.n` | 5 | seeds |
+| `terr.m.falls.stones` | 0.99 | stage_b_task.hold_falls_stones mean of seeds [0, 1, 2, 3, 4] |
 | `terr.m.falls.stones.ci` | 0.01 | t-based 95% half-width |
-| `terr.m.falls.stones.n` | 3 | seeds |
-| `terr.m.ahead.stones` | 0.00 | stage_b_task.hold_crossed_fwd_stones mean of seeds [0, 1, 2] |
+| `terr.m.falls.stones.n` | 5 | seeds |
+| `terr.m.ahead.stones` | 0.00 | stage_b_task.hold_crossed_fwd_stones mean of seeds [0, 1, 2, 3, 4] |
 | `terr.m.ahead.stones.ci` | 0.00 | t-based 95% half-width |
-| `terr.m.ahead.stones.n` | 3 | seeds |
-| `terr.m.prog.stones` | 0.63 | stage_b_task.hold_progress_stones mean of seeds [0, 1, 2] |
-| `terr.m.prog.stones.ci` | 0.10 | t-based 95% half-width |
-| `terr.m.prog.stones.n` | 3 | seeds |
+| `terr.m.ahead.stones.n` | 5 | seeds |
+| `terr.m.prog.stones` | 0.65 | stage_b_task.hold_progress_stones mean of seeds [0, 1, 2, 3, 4] |
+| `terr.m.prog.stones.ci` | 0.05 | t-based 95% half-width |
+| `terr.m.prog.stones.n` | 5 | seeds |
 
 ## Stairs per level, heading hold, episodes pooled over the main seeds
 
 | key | value | source |
 |---|---|---|
-| `stairs.w.L0.falls` | 0.00 | stage_a, 60 episodes |
+| `stairs.w.L0.falls` | 0.00 | stage_a, 100 episodes |
 | `stairs.w.L0.ahead` | 1.00 |  |
 | `stairs.w.L0.prog` | 5.00 | mean final x (m) |
-| `stairs.w.L0.speed` | 0.46 | mean speed (m/s) |
-| `stairs.w.L0.n` | 60 | episodes |
-| `stairs.w.L1.falls` | 0.00 | stage_a, 60 episodes |
-| `stairs.w.L1.ahead` | 0.98 |  |
-| `stairs.w.L1.prog` | 4.99 | mean final x (m) |
+| `stairs.w.L0.speed` | 0.45 | mean speed (m/s) |
+| `stairs.w.L0.n` | 100 | episodes |
+| `stairs.w.L0.speednf` | 0.45 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.w.L1.falls` | 0.00 | stage_a, 100 episodes |
+| `stairs.w.L1.ahead` | 0.99 |  |
+| `stairs.w.L1.prog` | 5.00 | mean final x (m) |
 | `stairs.w.L1.speed` | 0.44 | mean speed (m/s) |
-| `stairs.w.L1.n` | 60 | episodes |
-| `stairs.w.L2.falls` | 0.00 | stage_a, 60 episodes |
-| `stairs.w.L2.ahead` | 0.28 |  |
-| `stairs.w.L2.prog` | 3.59 | mean final x (m) |
+| `stairs.w.L1.n` | 100 | episodes |
+| `stairs.w.L1.speednf` | 0.44 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.w.L2.falls` | 0.00 | stage_a, 100 episodes |
+| `stairs.w.L2.ahead` | 0.35 |  |
+| `stairs.w.L2.prog` | 3.67 | mean final x (m) |
 | `stairs.w.L2.speed` | 0.40 | mean speed (m/s) |
-| `stairs.w.L2.n` | 60 | episodes |
-| `stairs.w.L3.falls` | 0.07 | stage_a, 60 episodes |
+| `stairs.w.L2.n` | 100 | episodes |
+| `stairs.w.L2.speednf` | 0.40 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.w.L3.falls` | 0.07 | stage_a, 100 episodes |
 | `stairs.w.L3.ahead` | 0.00 |  |
-| `stairs.w.L3.prog` | 0.05 | mean final x (m) |
+| `stairs.w.L3.prog` | 0.01 | mean final x (m) |
 | `stairs.w.L3.speed` | 0.34 | mean speed (m/s) |
-| `stairs.w.L3.n` | 60 | episodes |
-| `stairs.w.L4.falls` | 0.43 | stage_a, 60 episodes |
+| `stairs.w.L3.n` | 100 | episodes |
+| `stairs.w.L3.speednf` | 0.34 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.w.L4.falls` | 0.47 | stage_a, 100 episodes |
 | `stairs.w.L4.ahead` | 0.00 |  |
-| `stairs.w.L4.prog` | -1.34 | mean final x (m) |
-| `stairs.w.L4.speed` | 0.38 | mean speed (m/s) |
-| `stairs.w.L4.n` | 60 | episodes |
-| `stairs.w.L5.falls` | 0.73 | stage_a, 60 episodes |
+| `stairs.w.L4.prog` | \ensuremath{-}1.32 | mean final x (m) |
+| `stairs.w.L4.speed` | 0.37 | mean speed (m/s) |
+| `stairs.w.L4.n` | 100 | episodes |
+| `stairs.w.L4.speednf` | 0.28 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.w.L5.falls` | 0.73 | stage_a, 100 episodes |
 | `stairs.w.L5.ahead` | 0.00 |  |
-| `stairs.w.L5.prog` | -1.36 | mean final x (m) |
-| `stairs.w.L5.speed` | 0.54 | mean speed (m/s) |
-| `stairs.w.L5.n` | 60 | episodes |
-| `stairs.m.L0.falls` | 0.00 | stage_b_task, 60 episodes |
-| `stairs.m.L0.ahead` | 0.98 |  |
-| `stairs.m.L0.prog` | 4.94 | mean final x (m) |
-| `stairs.m.L0.speed` | 0.48 | mean speed (m/s) |
-| `stairs.m.L0.n` | 60 | episodes |
-| `stairs.m.L1.falls` | 0.00 | stage_b_task, 60 episodes |
-| `stairs.m.L1.ahead` | 0.32 |  |
-| `stairs.m.L1.prog` | 2.81 | mean final x (m) |
+| `stairs.w.L5.prog` | \ensuremath{-}1.37 | mean final x (m) |
+| `stairs.w.L5.speed` | 0.52 | mean speed (m/s) |
+| `stairs.w.L5.n` | 100 | episodes |
+| `stairs.w.L5.speednf` | 0.20 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.w.low.speednf.min` | 0.40 | rises 5-9 cm |
+| `stairs.w.low.speednf.max` | 0.45 |  |
+| `stairs.w.high.speednf.min` | 0.20 | rises 9-15 cm |
+| `stairs.w.high.speednf.max` | 0.40 |  |
+| `stairs.m.L0.falls` | 0.00 | stage_b_task, 100 episodes |
+| `stairs.m.L0.ahead` | 0.86 |  |
+| `stairs.m.L0.prog` | 4.92 | mean final x (m) |
+| `stairs.m.L0.speed` | 0.45 | mean speed (m/s) |
+| `stairs.m.L0.n` | 100 | episodes |
+| `stairs.m.L0.speednf` | 0.45 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.m.L1.falls` | 0.00 | stage_b_task, 100 episodes |
+| `stairs.m.L1.ahead` | 0.19 |  |
+| `stairs.m.L1.prog` | 2.60 | mean final x (m) |
 | `stairs.m.L1.speed` | 0.31 | mean speed (m/s) |
-| `stairs.m.L1.n` | 60 | episodes |
-| `stairs.m.L2.falls` | 0.00 | stage_b_task, 60 episodes |
+| `stairs.m.L1.n` | 100 | episodes |
+| `stairs.m.L1.speednf` | 0.31 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.m.L2.falls` | 0.00 | stage_b_task, 100 episodes |
 | `stairs.m.L2.ahead` | 0.00 |  |
-| `stairs.m.L2.prog` | 1.16 | mean final x (m) |
-| `stairs.m.L2.speed` | 0.22 | mean speed (m/s) |
-| `stairs.m.L2.n` | 60 | episodes |
-| `stairs.m.L3.falls` | 0.00 | stage_b_task, 60 episodes |
+| `stairs.m.L2.prog` | 1.10 | mean final x (m) |
+| `stairs.m.L2.speed` | 0.25 | mean speed (m/s) |
+| `stairs.m.L2.n` | 100 | episodes |
+| `stairs.m.L2.speednf` | 0.25 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.m.L3.falls` | 0.00 | stage_b_task, 100 episodes |
 | `stairs.m.L3.ahead` | 0.00 |  |
-| `stairs.m.L3.prog` | 0.13 | mean final x (m) |
-| `stairs.m.L3.speed` | 0.22 | mean speed (m/s) |
-| `stairs.m.L3.n` | 60 | episodes |
-| `stairs.m.L4.falls` | 0.00 | stage_b_task, 60 episodes |
+| `stairs.m.L3.prog` | 0.04 | mean final x (m) |
+| `stairs.m.L3.speed` | 0.23 | mean speed (m/s) |
+| `stairs.m.L3.n` | 100 | episodes |
+| `stairs.m.L3.speednf` | 0.23 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.m.L4.falls` | 0.01 | stage_b_task, 100 episodes |
 | `stairs.m.L4.ahead` | 0.00 |  |
-| `stairs.m.L4.prog` | -0.82 | mean final x (m) |
-| `stairs.m.L4.speed` | 0.20 | mean speed (m/s) |
-| `stairs.m.L4.n` | 60 | episodes |
-| `stairs.m.L5.falls` | 0.15 | stage_b_task, 60 episodes |
+| `stairs.m.L4.prog` | \ensuremath{-}0.80 | mean final x (m) |
+| `stairs.m.L4.speed` | 0.23 | mean speed (m/s) |
+| `stairs.m.L4.n` | 100 | episodes |
+| `stairs.m.L4.speednf` | 0.23 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.m.L5.falls` | 0.19 | stage_b_task, 100 episodes |
 | `stairs.m.L5.ahead` | 0.00 |  |
-| `stairs.m.L5.prog` | -1.22 | mean final x (m) |
-| `stairs.m.L5.speed` | 0.26 | mean speed (m/s) |
-| `stairs.m.L5.n` | 60 | episodes |
+| `stairs.m.L5.prog` | \ensuremath{-}1.19 | mean final x (m) |
+| `stairs.m.L5.speed` | 0.27 | mean speed (m/s) |
+| `stairs.m.L5.n` | 100 | episodes |
+| `stairs.m.L5.speednf` | 0.22 | mean speed of the episodes without a fall (m/s), as in the stairs figure |
+| `stairs.m.low.speednf.min` | 0.25 | rises 5-9 cm |
+| `stairs.m.low.speednf.max` | 0.45 |  |
+| `stairs.m.high.speednf.min` | 0.22 | rises 9-15 cm |
+| `stairs.m.high.speednf.max` | 0.25 |  |
 
 ## Training time on the server (results/matrix logs, START/END)
 
 | key | value | source |
 |---|---|---|
-| `time.stage_a.h` | 1.6 | mean of 3 runs |
-| `time.stage_b_task.h` | 0.8 | mean of 3 runs |
+| `time.stage_a.h` | 1.6 | mean of 5 runs |
+| `time.stage_b_task.h` | 0.8 | mean of 5 runs |
 | `time.stage_c.h` | 0.6 | mean of 3 runs |
 | `time.e1_end_to_end.h` | 5.1 | mean of 3 runs |
 | `time.e1_worker_only.h` | 1.6 | mean of 3 runs |
-| `time.total.h` | 69 | 45 runs |
-| `time.nruns` | 45 |  |
+| `time.total.h` | 73 | 49 runs |
+| `time.nruns` | 49 |  |
+| `time.matrix.h` | 69 | 45 matrix runs (seeds 0-2) |
+| `time.matrix.n` | 45 |  |
+| `time.extra.h` | 5 | 4 extra runs (seeds 3-4) |
+| `time.extra.n` | 4 |  |
 
 ## E1: what each layer adds (seeds 0-2; prior is one deterministic run)
 
@@ -704,7 +728,7 @@
 | `e3.w50.ahead` | 0.78 | e3_energy_50x.hold_crossed_fwd mean of seeds [0, 1, 2] |
 | `e3.w50.ahead.ci` | 0.06 | t-based 95% half-width |
 | `e3.w50.ahead.n` | 3 | seeds |
-| `e3.spearman.rho` | -0.56 | Spearman, worker energy weight vs CoT (no hold), 18 runs |
+| `e3.spearman.rho` | \ensuremath{-}0.56 | Spearman, worker energy weight vs CoT (no hold), 18 runs |
 | `e3.spearman.p` | 0.015 |  |
 | `e3.cotmin` | 2.47 | min over worker weights of cot |
 | `e3.cotmax` | 2.98 | max over worker weights of cot |
@@ -844,7 +868,7 @@
 | `me.w20.speedrmse` | 0.182 | stage_b_task_energy20x.speed_rmse mean of seeds [0, 1, 2] |
 | `me.w20.speedrmse.ci` | 0.014 | t-based 95% half-width |
 | `me.w20.speedrmse.n` | 3 | seeds |
-| `me.spearman.rho` | -0.91 | Spearman, manager energy weight vs CoT (no hold), 12 runs |
+| `me.spearman.rho` | \ensuremath{-}0.91 | Spearman, manager energy weight vs CoT (no hold), 12 runs |
 | `me.spearman.p` | <0.001 |  |
 | `me.w20_vs_w1.cot.a` | 1.98 | stage_b_task.cot |
 | `me.w20_vs_w1.cot.b` | 1.24 | stage_b_task_energy20x.cot |
@@ -858,155 +882,155 @@
 
 | key | value | source |
 |---|---|---|
-| `mgr.flat.swing` | 5.9 | stage_b_task.swing_cm_flat mean of seeds [0, 1, 2] |
-| `mgr.flat.swing.ci` | 6.7 | t-based 95% half-width |
-| `mgr.flat.swing.n` | 3 | seeds |
-| `mgr.flat.freq` | 3.12 | stage_b_task.freq_hz_flat mean of seeds [0, 1, 2] |
-| `mgr.flat.freq.ci` | 0.29 | t-based 95% half-width |
-| `mgr.flat.freq.n` | 3 | seeds |
-| `mgr.flat.stride` | 1.09 | stage_b_task.stride_x_flat mean of seeds [0, 1, 2] |
-| `mgr.flat.stride.ci` | 0.12 | t-based 95% half-width |
-| `mgr.flat.stride.n` | 3 | seeds |
-| `mgr.flat.body` | -5.0 | stage_b_task.body_dz_cm_flat mean of seeds [0, 1, 2] |
+| `mgr.flat.swing` | 5.4 | stage_b_task.swing_cm_flat mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.flat.swing.ci` | 2.6 | t-based 95% half-width |
+| `mgr.flat.swing.n` | 5 | seeds |
+| `mgr.flat.freq` | 3.13 | stage_b_task.freq_hz_flat mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.flat.freq.ci` | 0.11 | t-based 95% half-width |
+| `mgr.flat.freq.n` | 5 | seeds |
+| `mgr.flat.stride` | 1.04 | stage_b_task.stride_x_flat mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.flat.stride.ci` | 0.09 | t-based 95% half-width |
+| `mgr.flat.stride.n` | 5 | seeds |
+| `mgr.flat.body` | \ensuremath{-}5.0 | stage_b_task.body_dz_cm_flat mean of seeds [0, 1, 2, 3, 4] |
 | `mgr.flat.body.ci` | 0.0 | t-based 95% half-width |
-| `mgr.flat.body.n` | 3 | seeds |
-| `mgr.flat.trot` | 1.000 | stage_b_task.trot_share_flat mean of seeds [0, 1, 2] |
+| `mgr.flat.body.n` | 5 | seeds |
+| `mgr.flat.trot` | 1.000 | stage_b_task.trot_share_flat mean of seeds [0, 1, 2, 3, 4] |
 | `mgr.flat.trot.ci` | 0.000 | t-based 95% half-width |
-| `mgr.flat.trot.n` | 3 | seeds |
-| `mgr.flat.switches` | 0.00 | stage_b_task.switches_flat mean of seeds [0, 1, 2] |
+| `mgr.flat.trot.n` | 5 | seeds |
+| `mgr.flat.switches` | 0.00 | stage_b_task.switches_flat mean of seeds [0, 1, 2, 3, 4] |
 | `mgr.flat.switches.ci` | 0.00 | t-based 95% half-width |
-| `mgr.flat.switches.n` | 3 | seeds |
-| `mgr.rough.swing` | 5.9 | stage_b_task.swing_cm_rough mean of seeds [0, 1, 2] |
-| `mgr.rough.swing.ci` | 6.6 | t-based 95% half-width |
-| `mgr.rough.swing.n` | 3 | seeds |
-| `mgr.rough.freq` | 3.12 | stage_b_task.freq_hz_rough mean of seeds [0, 1, 2] |
-| `mgr.rough.freq.ci` | 0.29 | t-based 95% half-width |
-| `mgr.rough.freq.n` | 3 | seeds |
-| `mgr.rough.stride` | 1.09 | stage_b_task.stride_x_rough mean of seeds [0, 1, 2] |
-| `mgr.rough.stride.ci` | 0.12 | t-based 95% half-width |
-| `mgr.rough.stride.n` | 3 | seeds |
-| `mgr.rough.body` | -5.0 | stage_b_task.body_dz_cm_rough mean of seeds [0, 1, 2] |
+| `mgr.flat.switches.n` | 5 | seeds |
+| `mgr.rough.swing` | 5.4 | stage_b_task.swing_cm_rough mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.rough.swing.ci` | 2.6 | t-based 95% half-width |
+| `mgr.rough.swing.n` | 5 | seeds |
+| `mgr.rough.freq` | 3.13 | stage_b_task.freq_hz_rough mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.rough.freq.ci` | 0.11 | t-based 95% half-width |
+| `mgr.rough.freq.n` | 5 | seeds |
+| `mgr.rough.stride` | 1.04 | stage_b_task.stride_x_rough mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.rough.stride.ci` | 0.09 | t-based 95% half-width |
+| `mgr.rough.stride.n` | 5 | seeds |
+| `mgr.rough.body` | \ensuremath{-}5.0 | stage_b_task.body_dz_cm_rough mean of seeds [0, 1, 2, 3, 4] |
 | `mgr.rough.body.ci` | 0.0 | t-based 95% half-width |
-| `mgr.rough.body.n` | 3 | seeds |
-| `mgr.rough.trot` | 1.000 | stage_b_task.trot_share_rough mean of seeds [0, 1, 2] |
+| `mgr.rough.body.n` | 5 | seeds |
+| `mgr.rough.trot` | 1.000 | stage_b_task.trot_share_rough mean of seeds [0, 1, 2, 3, 4] |
 | `mgr.rough.trot.ci` | 0.000 | t-based 95% half-width |
-| `mgr.rough.trot.n` | 3 | seeds |
-| `mgr.rough.switches` | 0.00 | stage_b_task.switches_rough mean of seeds [0, 1, 2] |
+| `mgr.rough.trot.n` | 5 | seeds |
+| `mgr.rough.switches` | 0.00 | stage_b_task.switches_rough mean of seeds [0, 1, 2, 3, 4] |
 | `mgr.rough.switches.ci` | 0.00 | t-based 95% half-width |
-| `mgr.rough.switches.n` | 3 | seeds |
-| `mgr.slope.swing` | 5.8 | stage_b_task.swing_cm_slope mean of seeds [0, 1, 2] |
-| `mgr.slope.swing.ci` | 2.6 | t-based 95% half-width |
-| `mgr.slope.swing.n` | 3 | seeds |
-| `mgr.slope.freq` | 3.06 | stage_b_task.freq_hz_slope mean of seeds [0, 1, 2] |
-| `mgr.slope.freq.ci` | 0.43 | t-based 95% half-width |
-| `mgr.slope.freq.n` | 3 | seeds |
-| `mgr.slope.stride` | 1.03 | stage_b_task.stride_x_slope mean of seeds [0, 1, 2] |
-| `mgr.slope.stride.ci` | 0.15 | t-based 95% half-width |
-| `mgr.slope.stride.n` | 3 | seeds |
-| `mgr.slope.body` | -4.6 | stage_b_task.body_dz_cm_slope mean of seeds [0, 1, 2] |
-| `mgr.slope.body.ci` | 1.5 | t-based 95% half-width |
-| `mgr.slope.body.n` | 3 | seeds |
-| `mgr.slope.trot` | 1.000 | stage_b_task.trot_share_slope mean of seeds [0, 1, 2] |
+| `mgr.rough.switches.n` | 5 | seeds |
+| `mgr.slope.swing` | 6.0 | stage_b_task.swing_cm_slope mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.slope.swing.ci` | 1.2 | t-based 95% half-width |
+| `mgr.slope.swing.n` | 5 | seeds |
+| `mgr.slope.freq` | 3.03 | stage_b_task.freq_hz_slope mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.slope.freq.ci` | 0.19 | t-based 95% half-width |
+| `mgr.slope.freq.n` | 5 | seeds |
+| `mgr.slope.stride` | 1.04 | stage_b_task.stride_x_slope mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.slope.stride.ci` | 0.06 | t-based 95% half-width |
+| `mgr.slope.stride.n` | 5 | seeds |
+| `mgr.slope.body` | \ensuremath{-}4.1 | stage_b_task.body_dz_cm_slope mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.slope.body.ci` | 1.9 | t-based 95% half-width |
+| `mgr.slope.body.n` | 5 | seeds |
+| `mgr.slope.trot` | 1.000 | stage_b_task.trot_share_slope mean of seeds [0, 1, 2, 3, 4] |
 | `mgr.slope.trot.ci` | 0.000 | t-based 95% half-width |
-| `mgr.slope.trot.n` | 3 | seeds |
-| `mgr.slope.switches` | 0.00 | stage_b_task.switches_slope mean of seeds [0, 1, 2] |
+| `mgr.slope.trot.n` | 5 | seeds |
+| `mgr.slope.switches` | 0.00 | stage_b_task.switches_slope mean of seeds [0, 1, 2, 3, 4] |
 | `mgr.slope.switches.ci` | 0.00 | t-based 95% half-width |
-| `mgr.slope.switches.n` | 3 | seeds |
-| `mgr.stairs.swing` | 4.9 | stage_b_task.swing_cm_stairs mean of seeds [0, 1, 2] |
-| `mgr.stairs.swing.ci` | 1.3 | t-based 95% half-width |
-| `mgr.stairs.swing.n` | 3 | seeds |
-| `mgr.stairs.freq` | 3.26 | stage_b_task.freq_hz_stairs mean of seeds [0, 1, 2] |
-| `mgr.stairs.freq.ci` | 0.66 | t-based 95% half-width |
-| `mgr.stairs.freq.n` | 3 | seeds |
-| `mgr.stairs.stride` | 1.08 | stage_b_task.stride_x_stairs mean of seeds [0, 1, 2] |
-| `mgr.stairs.stride.ci` | 0.16 | t-based 95% half-width |
-| `mgr.stairs.stride.n` | 3 | seeds |
-| `mgr.stairs.body` | -5.0 | stage_b_task.body_dz_cm_stairs mean of seeds [0, 1, 2] |
-| `mgr.stairs.body.ci` | 0.0 | t-based 95% half-width |
-| `mgr.stairs.body.n` | 3 | seeds |
-| `mgr.stairs.trot` | 1.000 | stage_b_task.trot_share_stairs mean of seeds [0, 1, 2] |
-| `mgr.stairs.trot.ci` | 0.001 | t-based 95% half-width |
-| `mgr.stairs.trot.n` | 3 | seeds |
-| `mgr.stairs.switches` | 0.00 | stage_b_task.switches_stairs mean of seeds [0, 1, 2] |
-| `mgr.stairs.switches.ci` | 0.01 | t-based 95% half-width |
-| `mgr.stairs.switches.n` | 3 | seeds |
-| `mgr.steps.swing` | 5.9 | stage_b_task.swing_cm_steps mean of seeds [0, 1, 2] |
-| `mgr.steps.swing.ci` | 4.8 | t-based 95% half-width |
-| `mgr.steps.swing.n` | 3 | seeds |
-| `mgr.steps.freq` | 3.14 | stage_b_task.freq_hz_steps mean of seeds [0, 1, 2] |
-| `mgr.steps.freq.ci` | 0.31 | t-based 95% half-width |
-| `mgr.steps.freq.n` | 3 | seeds |
-| `mgr.steps.stride` | 1.09 | stage_b_task.stride_x_steps mean of seeds [0, 1, 2] |
-| `mgr.steps.stride.ci` | 0.15 | t-based 95% half-width |
-| `mgr.steps.stride.n` | 3 | seeds |
-| `mgr.steps.body` | -4.8 | stage_b_task.body_dz_cm_steps mean of seeds [0, 1, 2] |
-| `mgr.steps.body.ci` | 0.4 | t-based 95% half-width |
-| `mgr.steps.body.n` | 3 | seeds |
-| `mgr.steps.trot` | 0.998 | stage_b_task.trot_share_steps mean of seeds [0, 1, 2] |
-| `mgr.steps.trot.ci` | 0.005 | t-based 95% half-width |
-| `mgr.steps.trot.n` | 3 | seeds |
-| `mgr.steps.switches` | 0.16 | stage_b_task.switches_steps mean of seeds [0, 1, 2] |
-| `mgr.steps.switches.ci` | 0.56 | t-based 95% half-width |
-| `mgr.steps.switches.n` | 3 | seeds |
-| `mgr.stones.swing` | 8.4 | stage_b_task.swing_cm_stones mean of seeds [0, 1, 2] |
-| `mgr.stones.swing.ci` | 9.6 | t-based 95% half-width |
-| `mgr.stones.swing.n` | 3 | seeds |
-| `mgr.stones.freq` | 2.79 | stage_b_task.freq_hz_stones mean of seeds [0, 1, 2] |
-| `mgr.stones.freq.ci` | 1.24 | t-based 95% half-width |
-| `mgr.stones.freq.n` | 3 | seeds |
-| `mgr.stones.stride` | 0.93 | stage_b_task.stride_x_stones mean of seeds [0, 1, 2] |
-| `mgr.stones.stride.ci` | 0.58 | t-based 95% half-width |
-| `mgr.stones.stride.n` | 3 | seeds |
-| `mgr.stones.body` | -2.2 | stage_b_task.body_dz_cm_stones mean of seeds [0, 1, 2] |
-| `mgr.stones.body.ci` | 6.2 | t-based 95% half-width |
-| `mgr.stones.body.n` | 3 | seeds |
-| `mgr.stones.trot` | 0.916 | stage_b_task.trot_share_stones mean of seeds [0, 1, 2] |
-| `mgr.stones.trot.ci` | 0.319 | t-based 95% half-width |
-| `mgr.stones.trot.n` | 3 | seeds |
-| `mgr.stones.switches` | 0.60 | stage_b_task.switches_stones mean of seeds [0, 1, 2] |
-| `mgr.stones.switches.ci` | 1.26 | t-based 95% half-width |
-| `mgr.stones.switches.n` | 3 | seeds |
+| `mgr.slope.switches.n` | 5 | seeds |
+| `mgr.stairs.swing` | 5.3 | stage_b_task.swing_cm_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stairs.swing.ci` | 1.2 | t-based 95% half-width |
+| `mgr.stairs.swing.n` | 5 | seeds |
+| `mgr.stairs.freq` | 3.08 | stage_b_task.freq_hz_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stairs.freq.ci` | 0.43 | t-based 95% half-width |
+| `mgr.stairs.freq.n` | 5 | seeds |
+| `mgr.stairs.stride` | 1.07 | stage_b_task.stride_x_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stairs.stride.ci` | 0.08 | t-based 95% half-width |
+| `mgr.stairs.stride.n` | 5 | seeds |
+| `mgr.stairs.body` | \ensuremath{-}4.8 | stage_b_task.body_dz_cm_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stairs.body.ci` | 0.4 | t-based 95% half-width |
+| `mgr.stairs.body.n` | 5 | seeds |
+| `mgr.stairs.trot` | 1.000 | stage_b_task.trot_share_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stairs.trot.ci` | 0.000 | t-based 95% half-width |
+| `mgr.stairs.trot.n` | 5 | seeds |
+| `mgr.stairs.switches` | 0.00 | stage_b_task.switches_stairs mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stairs.switches.ci` | 0.00 | t-based 95% half-width |
+| `mgr.stairs.switches.n` | 5 | seeds |
+| `mgr.steps.swing` | 5.5 | stage_b_task.swing_cm_steps mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.steps.swing.ci` | 1.9 | t-based 95% half-width |
+| `mgr.steps.swing.n` | 5 | seeds |
+| `mgr.steps.freq` | 3.14 | stage_b_task.freq_hz_steps mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.steps.freq.ci` | 0.14 | t-based 95% half-width |
+| `mgr.steps.freq.n` | 5 | seeds |
+| `mgr.steps.stride` | 1.05 | stage_b_task.stride_x_steps mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.steps.stride.ci` | 0.08 | t-based 95% half-width |
+| `mgr.steps.stride.n` | 5 | seeds |
+| `mgr.steps.body` | \ensuremath{-}4.8 | stage_b_task.body_dz_cm_steps mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.steps.body.ci` | 0.2 | t-based 95% half-width |
+| `mgr.steps.body.n` | 5 | seeds |
+| `mgr.steps.trot` | 0.999 | stage_b_task.trot_share_steps mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.steps.trot.ci` | 0.002 | t-based 95% half-width |
+| `mgr.steps.trot.n` | 5 | seeds |
+| `mgr.steps.switches` | 0.10 | stage_b_task.switches_steps mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.steps.switches.ci` | 0.22 | t-based 95% half-width |
+| `mgr.steps.switches.n` | 5 | seeds |
+| `mgr.stones.swing` | 9.4 | stage_b_task.swing_cm_stones mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stones.swing.ci` | 3.8 | t-based 95% half-width |
+| `mgr.stones.swing.n` | 5 | seeds |
+| `mgr.stones.freq` | 2.88 | stage_b_task.freq_hz_stones mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stones.freq.ci` | 0.48 | t-based 95% half-width |
+| `mgr.stones.freq.n` | 5 | seeds |
+| `mgr.stones.stride` | 0.99 | stage_b_task.stride_x_stones mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stones.stride.ci` | 0.24 | t-based 95% half-width |
+| `mgr.stones.stride.n` | 5 | seeds |
+| `mgr.stones.body` | \ensuremath{-}1.8 | stage_b_task.body_dz_cm_stones mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stones.body.ci` | 4.0 | t-based 95% half-width |
+| `mgr.stones.body.n` | 5 | seeds |
+| `mgr.stones.trot` | 0.946 | stage_b_task.trot_share_stones mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stones.trot.ci` | 0.124 | t-based 95% half-width |
+| `mgr.stones.trot.n` | 5 | seeds |
+| `mgr.stones.switches` | 0.52 | stage_b_task.switches_stones mean of seeds [0, 1, 2, 3, 4] |
+| `mgr.stones.switches.ci` | 0.56 | t-based 95% half-width |
+| `mgr.stones.switches.n` | 5 | seeds |
 
 ## Worker alone, speed sweep by gait (stage_a, seeds 0-2)
 
 | key | value | source |
 |---|---|---|
-| `wgait.walk.falls` | 0.028 | stage_a.speed_falls_walk mean of seeds [0, 1, 2] |
-| `wgait.walk.falls.ci` | 0.086 | t-based 95% half-width |
-| `wgait.walk.falls.n` | 3 | seeds |
-| `wgait.walk.rmse` | 0.268 | stage_a.speed_rmse_walk mean of seeds [0, 1, 2] |
-| `wgait.walk.rmse.ci` | 0.068 | t-based 95% half-width |
-| `wgait.walk.rmse.n` | 3 | seeds |
-| `wgait.walk.cot` | 2.67 | stage_a.speed_cot_walk mean of seeds [0, 1, 2] |
-| `wgait.walk.cot.ci` | 0.47 | t-based 95% half-width |
-| `wgait.walk.cot.n` | 3 | seeds |
-| `wgait.trot.falls` | 0.000 | stage_a.speed_falls_trot mean of seeds [0, 1, 2] |
+| `wgait.walk.falls` | 0.090 | stage_a.speed_falls_walk mean of seeds [0, 1, 2, 3, 4] |
+| `wgait.walk.falls.ci` | 0.172 | t-based 95% half-width |
+| `wgait.walk.falls.n` | 5 | seeds |
+| `wgait.walk.rmse` | 0.268 | stage_a.speed_rmse_walk mean of seeds [0, 1, 2, 3, 4] |
+| `wgait.walk.rmse.ci` | 0.048 | t-based 95% half-width |
+| `wgait.walk.rmse.n` | 5 | seeds |
+| `wgait.walk.cot` | 2.59 | stage_a.speed_cot_walk mean of seeds [0, 1, 2, 3, 4] |
+| `wgait.walk.cot.ci` | 0.24 | t-based 95% half-width |
+| `wgait.walk.cot.n` | 5 | seeds |
+| `wgait.trot.falls` | 0.000 | stage_a.speed_falls_trot mean of seeds [0, 1, 2, 3, 4] |
 | `wgait.trot.falls.ci` | 0.000 | t-based 95% half-width |
-| `wgait.trot.falls.n` | 3 | seeds |
-| `wgait.trot.rmse` | 0.114 | stage_a.speed_rmse_trot mean of seeds [0, 1, 2] |
-| `wgait.trot.rmse.ci` | 0.023 | t-based 95% half-width |
-| `wgait.trot.rmse.n` | 3 | seeds |
-| `wgait.trot.cot` | 2.31 | stage_a.speed_cot_trot mean of seeds [0, 1, 2] |
-| `wgait.trot.cot.ci` | 0.30 | t-based 95% half-width |
-| `wgait.trot.cot.n` | 3 | seeds |
-| `wgait.pace.falls` | 0.028 | stage_a.speed_falls_pace mean of seeds [0, 1, 2] |
-| `wgait.pace.falls.ci` | 0.119 | t-based 95% half-width |
-| `wgait.pace.falls.n` | 3 | seeds |
-| `wgait.pace.rmse` | 0.327 | stage_a.speed_rmse_pace mean of seeds [0, 1, 2] |
-| `wgait.pace.rmse.ci` | 0.012 | t-based 95% half-width |
-| `wgait.pace.rmse.n` | 3 | seeds |
-| `wgait.pace.cot` | 2.07 | stage_a.speed_cot_pace mean of seeds [0, 1, 2] |
-| `wgait.pace.cot.ci` | 0.55 | t-based 95% half-width |
-| `wgait.pace.cot.n` | 3 | seeds |
-| `wgait.gallop.falls` | 0.000 | stage_a.speed_falls_gallop mean of seeds [0, 1, 2] |
+| `wgait.trot.falls.n` | 5 | seeds |
+| `wgait.trot.rmse` | 0.115 | stage_a.speed_rmse_trot mean of seeds [0, 1, 2, 3, 4] |
+| `wgait.trot.rmse.ci` | 0.012 | t-based 95% half-width |
+| `wgait.trot.rmse.n` | 5 | seeds |
+| `wgait.trot.cot` | 2.33 | stage_a.speed_cot_trot mean of seeds [0, 1, 2, 3, 4] |
+| `wgait.trot.cot.ci` | 0.13 | t-based 95% half-width |
+| `wgait.trot.cot.n` | 5 | seeds |
+| `wgait.pace.falls` | 0.027 | stage_a.speed_falls_pace mean of seeds [0, 1, 2, 3, 4] |
+| `wgait.pace.falls.ci` | 0.048 | t-based 95% half-width |
+| `wgait.pace.falls.n` | 5 | seeds |
+| `wgait.pace.rmse` | 0.322 | stage_a.speed_rmse_pace mean of seeds [0, 1, 2, 3, 4] |
+| `wgait.pace.rmse.ci` | 0.033 | t-based 95% half-width |
+| `wgait.pace.rmse.n` | 5 | seeds |
+| `wgait.pace.cot` | 2.17 | stage_a.speed_cot_pace mean of seeds [0, 1, 2, 3, 4] |
+| `wgait.pace.cot.ci` | 0.38 | t-based 95% half-width |
+| `wgait.pace.cot.n` | 5 | seeds |
+| `wgait.gallop.falls` | 0.000 | stage_a.speed_falls_gallop mean of seeds [0, 1, 2, 3, 4] |
 | `wgait.gallop.falls.ci` | 0.000 | t-based 95% half-width |
-| `wgait.gallop.falls.n` | 3 | seeds |
-| `wgait.gallop.rmse` | 0.534 | stage_a.speed_rmse_gallop mean of seeds [0, 1, 2] |
-| `wgait.gallop.rmse.ci` | 0.151 | t-based 95% half-width |
-| `wgait.gallop.rmse.n` | 3 | seeds |
-| `wgait.gallop.cot` | 3.77 | stage_a.speed_cot_gallop mean of seeds [0, 1, 2] |
-| `wgait.gallop.cot.ci` | 3.42 | t-based 95% half-width |
-| `wgait.gallop.cot.n` | 3 | seeds |
+| `wgait.gallop.falls.n` | 5 | seeds |
+| `wgait.gallop.rmse` | 0.446 | stage_a.speed_rmse_gallop mean of seeds [0, 1, 2, 3, 4] |
+| `wgait.gallop.rmse.ci` | 0.158 | t-based 95% half-width |
+| `wgait.gallop.rmse.n` | 5 | seeds |
+| `wgait.gallop.cot` | 3.12 | stage_a.speed_cot_gallop mean of seeds [0, 1, 2, 3, 4] |
+| `wgait.gallop.cot.ci` | 1.64 | t-based 95% half-width |
+| `wgait.gallop.cot.n` | 5 | seeds |
 | `mspeed.rmse` | 0.150 | stage_b_task.speed_rmse mean of seeds [0, 1, 2] |
 | `mspeed.rmse.ci` | 0.076 | t-based 95% half-width |
 | `mspeed.rmse.n` | 3 | seeds |
@@ -1017,20 +1041,23 @@
 | `mspeed.falls.ci` | 0.000 | t-based 95% half-width |
 | `mspeed.falls.n` | 3 | seeds |
 
-## Evaluation pitfalls (seeds 0-2)
+## Evaluation pitfalls (every seed of each condition)
 
 | key | value | source |
 |---|---|---|
-| `pit.worker.crossedany` | 0.80 | stage_a.crossed mean of seeds [0, 1, 2] |
-| `pit.worker.crossedany.ci` | 0.13 | t-based 95% half-width |
-| `pit.worker.crossedany.n` | 3 | seeds |
-| `pit.worker.crossedfwd` | 0.32 | stage_a.crossed_fwd mean of seeds [0, 1, 2] |
-| `pit.worker.crossedfwd.ci` | 0.76 | t-based 95% half-width |
-| `pit.worker.crossedfwd.n` | 3 | seeds |
-| `pit.worker.crossedany.pct` | 80 | % |
-| `pit.worker.crossedfwd.pct` | 32 | % |
+| `pit.worker.crossedany` | 0.81 | stage_a.crossed mean of seeds [0, 1, 2, 3, 4] |
+| `pit.worker.crossedany.ci` | 0.06 | t-based 95% half-width |
+| `pit.worker.crossedany.n` | 5 | seeds |
+| `pit.worker.crossedfwd` | 0.27 | stage_a.crossed_fwd mean of seeds [0, 1, 2, 3, 4] |
+| `pit.worker.crossedfwd.ci` | 0.29 | t-based 95% half-width |
+| `pit.worker.crossedfwd.n` | 5 | seeds |
+| `pit.worker.crossedany.pct` | 81 | %, seeds [0, 1, 2, 3, 4] |
+| `pit.worker.crossedfwd.pct` | 27 | %, seeds [0, 1, 2, 3, 4] |
+| `pit.worker.nseeds` | 5 |  |
 | `pit.circling.n` | 7 | workers with flat straightness < 0.5 |
-| `pit.circling.of` | 24 | workers trained with the terrain curriculum (8 conditions x 3 seeds) |
+| `pit.circling.of` | 26 | workers trained with the terrain curriculum (8 conditions, all seeds) |
+| `pit.circling.mgr.n` | 1 | default managers with straightness < 0.5 |
+| `pit.circling.mgr.of` | 5 | default managers |
 | `pit.circling.conds` | 6 | conditions with at least one circling seed: e2_no_difficulty_curriculum, e3_energy_0p5x, e3_energy_0x, e3_energy_10x, e3_energy_2x, e3_energy_50x |
 
 ## Stage C vs Stage B (paired by seed, seeds 0-2)
@@ -1039,7 +1066,7 @@
 |---|---|---|
 | `sc.falls.a` | 0.027 | stage_b_task.hold_falls, seeds [0, 1, 2] |
 | `sc.falls.b` | 0.022 | stage_c.hold_falls, seeds [0, 1, 2] |
-| `sc.falls.d` | -0.005 | paired mean difference b - a |
+| `sc.falls.d` | \ensuremath{-}0.005 | paired mean difference b - a |
 | `sc.falls.dci` | 0.003 | t-based 95% half-width of the difference |
 | `sc.falls.p` | 0.020 | paired t-test, two-sided |
 | `sc.falls.n` | 3 | seed pairs |
@@ -1067,13 +1094,13 @@
 | `sc.cot.rel` | 7 | |relative change| in % of a |
 | `sc.rmse.a` | 0.238 | stage_b_task.hold_rmse, seeds [0, 1, 2] |
 | `sc.rmse.b` | 0.213 | stage_c.hold_rmse, seeds [0, 1, 2] |
-| `sc.rmse.d` | -0.025 | paired mean difference b - a |
+| `sc.rmse.d` | \ensuremath{-}0.025 | paired mean difference b - a |
 | `sc.rmse.dci` | 0.065 | t-based 95% half-width of the difference |
 | `sc.rmse.p` | 0.24 | paired t-test, two-sided |
 | `sc.rmse.n` | 3 | seed pairs |
 | `sc.rmse.rel` | 10 | |relative change| in % of a |
-| `sc.stairsprog.a` | -0.64 | stage_b_task.hold_stairs_L3_5_progress_m, seeds [0, 1, 2] |
-| `sc.stairsprog.b` | -0.25 | stage_c.hold_stairs_L3_5_progress_m, seeds [0, 1, 2] |
+| `sc.stairsprog.a` | \ensuremath{-}0.64 | stage_b_task.hold_stairs_L3_5_progress_m, seeds [0, 1, 2] |
+| `sc.stairsprog.b` | \ensuremath{-}0.25 | stage_c.hold_stairs_L3_5_progress_m, seeds [0, 1, 2] |
 | `sc.stairsprog.d` | 0.38 | paired mean difference b - a |
 | `sc.stairsprog.dci` | 1.05 | t-based 95% half-width of the difference |
 | `sc.stairsprog.p` | 0.26 | paired t-test, two-sided |
@@ -1282,255 +1309,1440 @@
 | `rob.prior.push10.cot` | 2.70 | seeds [0] |
 | `rob.prior.push10.cot.ci` | n/a |  |
 | `rob.prior.push10.n` | 1 | seeds |
-| `rob.stage_a.lat2.falls` | 0.004 | seeds [0, 1, 2] |
-| `rob.stage_a.lat2.falls.ci` | 0.018 |  |
-| `rob.stage_a.lat2.ahead` | 0.83 | seeds [0, 1, 2] |
-| `rob.stage_a.lat2.ahead.ci` | 0.42 |  |
-| `rob.stage_a.lat2.progress` | 4.36 | seeds [0, 1, 2] |
-| `rob.stage_a.lat2.progress.ci` | 2.38 |  |
-| `rob.stage_a.lat2.rmse` | 0.191 | seeds [0, 1, 2] |
-| `rob.stage_a.lat2.rmse.ci` | 0.056 |  |
-| `rob.stage_a.lat2.cot` | 2.90 | seeds [0, 1, 2] |
-| `rob.stage_a.lat2.cot.ci` | 0.67 |  |
-| `rob.stage_a.lat2.n` | 3 | seeds |
-| `rob.stage_a.load3.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_a.lat2.falls` | 0.003 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.lat2.falls.ci` | 0.007 |  |
+| `rob.stage_a.lat2.ahead` | 0.88 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.lat2.ahead.ci` | 0.17 |  |
+| `rob.stage_a.lat2.progress` | 4.61 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.lat2.progress.ci` | 0.94 |  |
+| `rob.stage_a.lat2.rmse` | 0.199 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.lat2.rmse.ci` | 0.041 |  |
+| `rob.stage_a.lat2.cot` | 2.89 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.lat2.cot.ci` | 0.30 |  |
+| `rob.stage_a.lat2.n` | 5 | seeds |
+| `rob.stage_a.load3.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_a.load3.falls.ci` | 0.000 |  |
-| `rob.stage_a.load3.ahead` | 0.98 | seeds [0, 1, 2] |
-| `rob.stage_a.load3.ahead.ci` | 0.06 |  |
-| `rob.stage_a.load3.progress` | 4.99 | seeds [0, 1, 2] |
-| `rob.stage_a.load3.progress.ci` | 0.03 |  |
-| `rob.stage_a.load3.rmse` | 0.118 | seeds [0, 1, 2] |
-| `rob.stage_a.load3.rmse.ci` | 0.011 |  |
-| `rob.stage_a.load3.cot` | 2.61 | seeds [0, 1, 2] |
-| `rob.stage_a.load3.cot.ci` | 0.13 |  |
-| `rob.stage_a.load3.n` | 3 | seeds |
-| `rob.stage_a.load5.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_a.load3.ahead` | 0.98 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.load3.ahead.ci` | 0.03 |  |
+| `rob.stage_a.load3.progress` | 4.99 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.load3.progress.ci` | 0.01 |  |
+| `rob.stage_a.load3.rmse` | 0.119 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.load3.rmse.ci` | 0.010 |  |
+| `rob.stage_a.load3.cot` | 2.63 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.load3.cot.ci` | 0.08 |  |
+| `rob.stage_a.load3.n` | 5 | seeds |
+| `rob.stage_a.load5.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_a.load5.falls.ci` | 0.000 |  |
-| `rob.stage_a.load5.ahead` | 1.00 | seeds [0, 1, 2] |
-| `rob.stage_a.load5.ahead.ci` | 0.02 |  |
-| `rob.stage_a.load5.progress` | 5.00 | seeds [0, 1, 2] |
-| `rob.stage_a.load5.progress.ci` | 0.00 |  |
-| `rob.stage_a.load5.rmse` | 0.129 | seeds [0, 1, 2] |
-| `rob.stage_a.load5.rmse.ci` | 0.010 |  |
-| `rob.stage_a.load5.cot` | 2.84 | seeds [0, 1, 2] |
-| `rob.stage_a.load5.cot.ci` | 0.07 |  |
-| `rob.stage_a.load5.n` | 3 | seeds |
-| `rob.stage_a.motor08.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_a.load5.ahead` | 0.98 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.load5.ahead.ci` | 0.03 |  |
+| `rob.stage_a.load5.progress` | 4.99 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.load5.progress.ci` | 0.03 |  |
+| `rob.stage_a.load5.rmse` | 0.126 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.load5.rmse.ci` | 0.005 |  |
+| `rob.stage_a.load5.cot` | 2.84 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.load5.cot.ci` | 0.04 |  |
+| `rob.stage_a.load5.n` | 5 | seeds |
+| `rob.stage_a.motor08.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_a.motor08.falls.ci` | 0.000 |  |
-| `rob.stage_a.motor08.ahead` | 0.96 | seeds [0, 1, 2] |
-| `rob.stage_a.motor08.ahead.ci` | 0.08 |  |
-| `rob.stage_a.motor08.progress` | 4.98 | seeds [0, 1, 2] |
-| `rob.stage_a.motor08.progress.ci` | 0.06 |  |
-| `rob.stage_a.motor08.rmse` | 0.116 | seeds [0, 1, 2] |
-| `rob.stage_a.motor08.rmse.ci` | 0.022 |  |
-| `rob.stage_a.motor08.cot` | 2.18 | seeds [0, 1, 2] |
-| `rob.stage_a.motor08.cot.ci` | 0.10 |  |
-| `rob.stage_a.motor08.n` | 3 | seeds |
-| `rob.stage_a.mu03.falls` | 0.013 | seeds [0, 1, 2] |
-| `rob.stage_a.mu03.falls.ci` | 0.031 |  |
-| `rob.stage_a.mu03.ahead` | 0.75 | seeds [0, 1, 2] |
-| `rob.stage_a.mu03.ahead.ci` | 0.23 |  |
-| `rob.stage_a.mu03.progress` | 4.11 | seeds [0, 1, 2] |
-| `rob.stage_a.mu03.progress.ci` | 1.27 |  |
-| `rob.stage_a.mu03.rmse` | 0.231 | seeds [0, 1, 2] |
-| `rob.stage_a.mu03.rmse.ci` | 0.074 |  |
-| `rob.stage_a.mu03.cot` | 2.55 | seeds [0, 1, 2] |
-| `rob.stage_a.mu03.cot.ci` | 0.10 |  |
-| `rob.stage_a.mu03.n` | 3 | seeds |
-| `rob.stage_a.mu10.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_a.motor08.ahead` | 0.97 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.motor08.ahead.ci` | 0.04 |  |
+| `rob.stage_a.motor08.progress` | 4.99 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.motor08.progress.ci` | 0.02 |  |
+| `rob.stage_a.motor08.rmse` | 0.118 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.motor08.rmse.ci` | 0.016 |  |
+| `rob.stage_a.motor08.cot` | 2.22 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.motor08.cot.ci` | 0.07 |  |
+| `rob.stage_a.motor08.n` | 5 | seeds |
+| `rob.stage_a.mu03.falls` | 0.013 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.mu03.falls.ci` | 0.016 |  |
+| `rob.stage_a.mu03.ahead` | 0.73 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.mu03.ahead.ci` | 0.12 |  |
+| `rob.stage_a.mu03.progress` | 4.01 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.mu03.progress.ci` | 0.56 |  |
+| `rob.stage_a.mu03.rmse` | 0.254 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.mu03.rmse.ci` | 0.052 |  |
+| `rob.stage_a.mu03.cot` | 2.73 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.mu03.cot.ci` | 0.33 |  |
+| `rob.stage_a.mu03.n` | 5 | seeds |
+| `rob.stage_a.mu10.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_a.mu10.falls.ci` | 0.000 |  |
-| `rob.stage_a.mu10.ahead` | 0.98 | seeds [0, 1, 2] |
-| `rob.stage_a.mu10.ahead.ci` | 0.05 |  |
-| `rob.stage_a.mu10.progress` | 5.00 | seeds [0, 1, 2] |
-| `rob.stage_a.mu10.progress.ci` | 0.01 |  |
-| `rob.stage_a.mu10.rmse` | 0.125 | seeds [0, 1, 2] |
-| `rob.stage_a.mu10.rmse.ci` | 0.022 |  |
-| `rob.stage_a.mu10.cot` | 2.32 | seeds [0, 1, 2] |
-| `rob.stage_a.mu10.cot.ci` | 0.21 |  |
-| `rob.stage_a.mu10.n` | 3 | seeds |
-| `rob.stage_a.nominal.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_a.mu10.ahead` | 0.99 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.mu10.ahead.ci` | 0.02 |  |
+| `rob.stage_a.mu10.progress` | 5.00 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.mu10.progress.ci` | 0.00 |  |
+| `rob.stage_a.mu10.rmse` | 0.125 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.mu10.rmse.ci` | 0.016 |  |
+| `rob.stage_a.mu10.cot` | 2.34 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.mu10.cot.ci` | 0.09 |  |
+| `rob.stage_a.mu10.n` | 5 | seeds |
+| `rob.stage_a.nominal.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_a.nominal.falls.ci` | 0.000 |  |
-| `rob.stage_a.nominal.ahead` | 0.95 | seeds [0, 1, 2] |
-| `rob.stage_a.nominal.ahead.ci` | 0.10 |  |
-| `rob.stage_a.nominal.progress` | 4.97 | seeds [0, 1, 2] |
-| `rob.stage_a.nominal.progress.ci` | 0.09 |  |
-| `rob.stage_a.nominal.rmse` | 0.117 | seeds [0, 1, 2] |
-| `rob.stage_a.nominal.rmse.ci` | 0.019 |  |
-| `rob.stage_a.nominal.cot` | 2.33 | seeds [0, 1, 2] |
-| `rob.stage_a.nominal.cot.ci` | 0.22 |  |
-| `rob.stage_a.nominal.n` | 3 | seeds |
-| `rob.stage_a.push05.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_a.nominal.ahead` | 0.97 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.nominal.ahead.ci` | 0.04 |  |
+| `rob.stage_a.nominal.progress` | 4.98 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.nominal.progress.ci` | 0.04 |  |
+| `rob.stage_a.nominal.rmse` | 0.120 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.nominal.rmse.ci` | 0.015 |  |
+| `rob.stage_a.nominal.cot` | 2.37 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.nominal.cot.ci` | 0.10 |  |
+| `rob.stage_a.nominal.n` | 5 | seeds |
+| `rob.stage_a.push05.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_a.push05.falls.ci` | 0.000 |  |
-| `rob.stage_a.push05.ahead` | 0.95 | seeds [0, 1, 2] |
-| `rob.stage_a.push05.ahead.ci` | 0.10 |  |
-| `rob.stage_a.push05.progress` | 4.96 | seeds [0, 1, 2] |
-| `rob.stage_a.push05.progress.ci` | 0.10 |  |
-| `rob.stage_a.push05.rmse` | 0.138 | seeds [0, 1, 2] |
-| `rob.stage_a.push05.rmse.ci` | 0.019 |  |
-| `rob.stage_a.push05.cot` | 2.36 | seeds [0, 1, 2] |
-| `rob.stage_a.push05.cot.ci` | 0.23 |  |
-| `rob.stage_a.push05.n` | 3 | seeds |
-| `rob.stage_a.push10.falls` | 0.008 | seeds [0, 1, 2] |
-| `rob.stage_a.push10.falls.ci` | 0.036 |  |
-| `rob.stage_a.push10.ahead` | 0.94 | seeds [0, 1, 2] |
-| `rob.stage_a.push10.ahead.ci` | 0.10 |  |
-| `rob.stage_a.push10.progress` | 4.91 | seeds [0, 1, 2] |
-| `rob.stage_a.push10.progress.ci` | 0.14 |  |
-| `rob.stage_a.push10.rmse` | 0.184 | seeds [0, 1, 2] |
-| `rob.stage_a.push10.rmse.ci` | 0.014 |  |
-| `rob.stage_a.push10.cot` | 2.36 | seeds [0, 1, 2] |
-| `rob.stage_a.push10.cot.ci` | 0.23 |  |
-| `rob.stage_a.push10.n` | 3 | seeds |
-| `rob.stage_b_task.lat2.falls` | 0.000 | seeds [0, 1, 2] |
-| `rob.stage_b_task.lat2.falls.ci` | 0.000 |  |
-| `rob.stage_b_task.lat2.ahead` | 0.72 | seeds [0, 1, 2] |
-| `rob.stage_b_task.lat2.ahead.ci` | 0.14 |  |
-| `rob.stage_b_task.lat2.progress` | 3.87 | seeds [0, 1, 2] |
-| `rob.stage_b_task.lat2.progress.ci` | 0.97 |  |
-| `rob.stage_b_task.lat2.rmse` | 0.207 | seeds [0, 1, 2] |
-| `rob.stage_b_task.lat2.rmse.ci` | 0.048 |  |
-| `rob.stage_b_task.lat2.cot` | 1.93 | seeds [0, 1, 2] |
-| `rob.stage_b_task.lat2.cot.ci` | 0.78 |  |
-| `rob.stage_b_task.lat2.n` | 3 | seeds |
-| `rob.stage_b_task.load3.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_a.push05.ahead` | 0.97 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.push05.ahead.ci` | 0.04 |  |
+| `rob.stage_a.push05.progress` | 4.98 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.push05.progress.ci` | 0.04 |  |
+| `rob.stage_a.push05.rmse` | 0.141 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.push05.rmse.ci` | 0.016 |  |
+| `rob.stage_a.push05.cot` | 2.39 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.push05.cot.ci` | 0.10 |  |
+| `rob.stage_a.push05.n` | 5 | seeds |
+| `rob.stage_a.push10.falls` | 0.010 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.push10.falls.ci` | 0.017 |  |
+| `rob.stage_a.push10.ahead` | 0.96 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.push10.ahead.ci` | 0.04 |  |
+| `rob.stage_a.push10.progress` | 4.94 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.push10.progress.ci` | 0.07 |  |
+| `rob.stage_a.push10.rmse` | 0.188 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.push10.rmse.ci` | 0.013 |  |
+| `rob.stage_a.push10.cot` | 2.39 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_a.push10.cot.ci` | 0.10 |  |
+| `rob.stage_a.push10.n` | 5 | seeds |
+| `rob.stage_b_task.lat2.falls` | 0.003 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.lat2.falls.ci` | 0.007 |  |
+| `rob.stage_b_task.lat2.ahead` | 0.72 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.lat2.ahead.ci` | 0.05 |  |
+| `rob.stage_b_task.lat2.progress` | 3.93 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.lat2.progress.ci` | 0.38 |  |
+| `rob.stage_b_task.lat2.rmse` | 0.212 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.lat2.rmse.ci` | 0.022 |  |
+| `rob.stage_b_task.lat2.cot` | 1.89 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.lat2.cot.ci` | 0.29 |  |
+| `rob.stage_b_task.lat2.n` | 5 | seeds |
+| `rob.stage_b_task.load3.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_b_task.load3.falls.ci` | 0.000 |  |
-| `rob.stage_b_task.load3.ahead` | 0.82 | seeds [0, 1, 2] |
-| `rob.stage_b_task.load3.ahead.ci` | 0.30 |  |
-| `rob.stage_b_task.load3.progress` | 4.33 | seeds [0, 1, 2] |
-| `rob.stage_b_task.load3.progress.ci` | 1.42 |  |
-| `rob.stage_b_task.load3.rmse` | 0.193 | seeds [0, 1, 2] |
-| `rob.stage_b_task.load3.rmse.ci` | 0.031 |  |
-| `rob.stage_b_task.load3.cot` | 2.06 | seeds [0, 1, 2] |
-| `rob.stage_b_task.load3.cot.ci` | 0.65 |  |
-| `rob.stage_b_task.load3.n` | 3 | seeds |
-| `rob.stage_b_task.load5.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_b_task.load3.ahead` | 0.79 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.load3.ahead.ci` | 0.12 |  |
+| `rob.stage_b_task.load3.progress` | 4.32 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.load3.progress.ci` | 0.51 |  |
+| `rob.stage_b_task.load3.rmse` | 0.191 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.load3.rmse.ci` | 0.012 |  |
+| `rob.stage_b_task.load3.cot` | 2.00 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.load3.cot.ci` | 0.26 |  |
+| `rob.stage_b_task.load3.n` | 5 | seeds |
+| `rob.stage_b_task.load5.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_b_task.load5.falls.ci` | 0.000 |  |
-| `rob.stage_b_task.load5.ahead` | 0.72 | seeds [0, 1, 2] |
-| `rob.stage_b_task.load5.ahead.ci` | 0.14 |  |
-| `rob.stage_b_task.load5.progress` | 4.14 | seeds [0, 1, 2] |
-| `rob.stage_b_task.load5.progress.ci` | 1.47 |  |
-| `rob.stage_b_task.load5.rmse` | 0.212 | seeds [0, 1, 2] |
-| `rob.stage_b_task.load5.rmse.ci` | 0.018 |  |
-| `rob.stage_b_task.load5.cot` | 2.47 | seeds [0, 1, 2] |
-| `rob.stage_b_task.load5.cot.ci` | 0.56 |  |
-| `rob.stage_b_task.load5.n` | 3 | seeds |
-| `rob.stage_b_task.motor08.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_b_task.load5.ahead` | 0.72 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.load5.ahead.ci` | 0.06 |  |
+| `rob.stage_b_task.load5.progress` | 4.19 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.load5.progress.ci` | 0.54 |  |
+| `rob.stage_b_task.load5.rmse` | 0.206 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.load5.rmse.ci` | 0.012 |  |
+| `rob.stage_b_task.load5.cot` | 2.36 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.load5.cot.ci` | 0.31 |  |
+| `rob.stage_b_task.load5.n` | 5 | seeds |
+| `rob.stage_b_task.motor08.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_b_task.motor08.falls.ci` | 0.000 |  |
-| `rob.stage_b_task.motor08.ahead` | 0.80 | seeds [0, 1, 2] |
-| `rob.stage_b_task.motor08.ahead.ci` | 0.22 |  |
-| `rob.stage_b_task.motor08.progress` | 4.37 | seeds [0, 1, 2] |
-| `rob.stage_b_task.motor08.progress.ci` | 1.33 |  |
-| `rob.stage_b_task.motor08.rmse` | 0.194 | seeds [0, 1, 2] |
-| `rob.stage_b_task.motor08.rmse.ci` | 0.010 |  |
-| `rob.stage_b_task.motor08.cot` | 1.62 | seeds [0, 1, 2] |
-| `rob.stage_b_task.motor08.cot.ci` | 0.57 |  |
-| `rob.stage_b_task.motor08.n` | 3 | seeds |
-| `rob.stage_b_task.mu03.falls` | 0.000 | seeds [0, 1, 2] |
-| `rob.stage_b_task.mu03.falls.ci` | 0.000 |  |
-| `rob.stage_b_task.mu03.ahead` | 0.62 | seeds [0, 1, 2] |
-| `rob.stage_b_task.mu03.ahead.ci` | 0.03 |  |
-| `rob.stage_b_task.mu03.progress` | 2.81 | seeds [0, 1, 2] |
-| `rob.stage_b_task.mu03.progress.ci` | 0.68 |  |
-| `rob.stage_b_task.mu03.rmse` | 0.321 | seeds [0, 1, 2] |
-| `rob.stage_b_task.mu03.rmse.ci` | 0.133 |  |
-| `rob.stage_b_task.mu03.cot` | 2.16 | seeds [0, 1, 2] |
-| `rob.stage_b_task.mu03.cot.ci` | 2.35 |  |
-| `rob.stage_b_task.mu03.n` | 3 | seeds |
-| `rob.stage_b_task.mu10.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_b_task.motor08.ahead` | 0.72 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.motor08.ahead.ci` | 0.20 |  |
+| `rob.stage_b_task.motor08.progress` | 4.31 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.motor08.progress.ci` | 0.48 |  |
+| `rob.stage_b_task.motor08.rmse` | 0.188 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.motor08.rmse.ci` | 0.015 |  |
+| `rob.stage_b_task.motor08.cot` | 1.58 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.motor08.cot.ci` | 0.21 |  |
+| `rob.stage_b_task.motor08.n` | 5 | seeds |
+| `rob.stage_b_task.mu03.falls` | 0.007 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.mu03.falls.ci` | 0.021 |  |
+| `rob.stage_b_task.mu03.ahead` | 0.59 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.mu03.ahead.ci` | 0.10 |  |
+| `rob.stage_b_task.mu03.progress` | 2.90 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.mu03.progress.ci` | 0.60 |  |
+| `rob.stage_b_task.mu03.rmse` | 0.318 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.mu03.rmse.ci` | 0.068 |  |
+| `rob.stage_b_task.mu03.cot` | 1.98 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.mu03.cot.ci` | 0.88 |  |
+| `rob.stage_b_task.mu03.n` | 5 | seeds |
+| `rob.stage_b_task.mu10.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_b_task.mu10.falls.ci` | 0.000 |  |
-| `rob.stage_b_task.mu10.ahead` | 0.75 | seeds [0, 1, 2] |
-| `rob.stage_b_task.mu10.ahead.ci` | 0.02 |  |
-| `rob.stage_b_task.mu10.progress` | 4.32 | seeds [0, 1, 2] |
-| `rob.stage_b_task.mu10.progress.ci` | 0.75 |  |
-| `rob.stage_b_task.mu10.rmse` | 0.203 | seeds [0, 1, 2] |
-| `rob.stage_b_task.mu10.rmse.ci` | 0.014 |  |
-| `rob.stage_b_task.mu10.cot` | 1.77 | seeds [0, 1, 2] |
-| `rob.stage_b_task.mu10.cot.ci` | 0.54 |  |
-| `rob.stage_b_task.mu10.n` | 3 | seeds |
-| `rob.stage_b_task.nominal.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_b_task.mu10.ahead` | 0.75 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.mu10.ahead.ci` | 0.01 |  |
+| `rob.stage_b_task.mu10.progress` | 4.34 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.mu10.progress.ci` | 0.28 |  |
+| `rob.stage_b_task.mu10.rmse` | 0.197 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.mu10.rmse.ci` | 0.013 |  |
+| `rob.stage_b_task.mu10.cot` | 1.76 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.mu10.cot.ci` | 0.19 |  |
+| `rob.stage_b_task.mu10.n` | 5 | seeds |
+| `rob.stage_b_task.nominal.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_b_task.nominal.falls.ci` | 0.000 |  |
-| `rob.stage_b_task.nominal.ahead` | 0.83 | seeds [0, 1, 2] |
-| `rob.stage_b_task.nominal.ahead.ci` | 0.34 |  |
-| `rob.stage_b_task.nominal.progress` | 4.45 | seeds [0, 1, 2] |
-| `rob.stage_b_task.nominal.progress.ci` | 1.20 |  |
-| `rob.stage_b_task.nominal.rmse` | 0.186 | seeds [0, 1, 2] |
-| `rob.stage_b_task.nominal.rmse.ci` | 0.006 |  |
-| `rob.stage_b_task.nominal.cot` | 1.64 | seeds [0, 1, 2] |
-| `rob.stage_b_task.nominal.cot.ci` | 0.53 |  |
-| `rob.stage_b_task.nominal.n` | 3 | seeds |
-| `rob.stage_b_task.push05.falls` | 0.000 | seeds [0, 1, 2] |
+| `rob.stage_b_task.nominal.ahead` | 0.80 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.nominal.ahead.ci` | 0.13 |  |
+| `rob.stage_b_task.nominal.progress` | 4.40 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.nominal.progress.ci` | 0.46 |  |
+| `rob.stage_b_task.nominal.rmse` | 0.184 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.nominal.rmse.ci` | 0.015 |  |
+| `rob.stage_b_task.nominal.cot` | 1.64 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.nominal.cot.ci` | 0.20 |  |
+| `rob.stage_b_task.nominal.n` | 5 | seeds |
+| `rob.stage_b_task.push05.falls` | 0.000 | seeds [0, 1, 2, 3, 4] |
 | `rob.stage_b_task.push05.falls.ci` | 0.000 |  |
-| `rob.stage_b_task.push05.ahead` | 0.83 | seeds [0, 1, 2] |
-| `rob.stage_b_task.push05.ahead.ci` | 0.34 |  |
-| `rob.stage_b_task.push05.progress` | 4.43 | seeds [0, 1, 2] |
-| `rob.stage_b_task.push05.progress.ci` | 1.23 |  |
-| `rob.stage_b_task.push05.rmse` | 0.200 | seeds [0, 1, 2] |
-| `rob.stage_b_task.push05.rmse.ci` | 0.009 |  |
-| `rob.stage_b_task.push05.cot` | 1.65 | seeds [0, 1, 2] |
-| `rob.stage_b_task.push05.cot.ci` | 0.53 |  |
-| `rob.stage_b_task.push05.n` | 3 | seeds |
-| `rob.stage_b_task.push10.falls` | 0.004 | seeds [0, 1, 2] |
-| `rob.stage_b_task.push10.falls.ci` | 0.018 |  |
-| `rob.stage_b_task.push10.ahead` | 0.82 | seeds [0, 1, 2] |
-| `rob.stage_b_task.push10.ahead.ci` | 0.29 |  |
-| `rob.stage_b_task.push10.progress` | 4.45 | seeds [0, 1, 2] |
-| `rob.stage_b_task.push10.progress.ci` | 1.18 |  |
-| `rob.stage_b_task.push10.rmse` | 0.229 | seeds [0, 1, 2] |
-| `rob.stage_b_task.push10.rmse.ci` | 0.009 |  |
-| `rob.stage_b_task.push10.cot` | 1.64 | seeds [0, 1, 2] |
-| `rob.stage_b_task.push10.cot.ci` | 0.51 |  |
-| `rob.stage_b_task.push10.n` | 3 | seeds |
-| `robcmp.lat2.falls.p` | 0.42 | paired, seeds [0, 1, 2] |
-| `robcmp.lat2.falls.d` | -0.004 |  |
-| `robcmp.lat2.ahead.p` | 0.22 | paired, seeds [0, 1, 2] |
-| `robcmp.lat2.ahead.d` | -0.12 |  |
-| `robcmp.lat2.progress.p` | 0.27 | paired, seeds [0, 1, 2] |
-| `robcmp.lat2.progress.d` | -0.49 |  |
-| `robcmp.load3.falls.p` | n/a | paired, seeds [0, 1, 2] |
+| `rob.stage_b_task.push05.ahead` | 0.79 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.push05.ahead.ci` | 0.13 |  |
+| `rob.stage_b_task.push05.progress` | 4.40 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.push05.progress.ci` | 0.45 |  |
+| `rob.stage_b_task.push05.rmse` | 0.195 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.push05.rmse.ci` | 0.018 |  |
+| `rob.stage_b_task.push05.cot` | 1.63 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.push05.cot.ci` | 0.20 |  |
+| `rob.stage_b_task.push05.n` | 5 | seeds |
+| `rob.stage_b_task.push10.falls` | 0.008 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.push10.falls.ci` | 0.014 |  |
+| `rob.stage_b_task.push10.ahead` | 0.79 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.push10.ahead.ci` | 0.12 |  |
+| `rob.stage_b_task.push10.progress` | 4.40 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.push10.progress.ci` | 0.45 |  |
+| `rob.stage_b_task.push10.rmse` | 0.228 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.push10.rmse.ci` | 0.018 |  |
+| `rob.stage_b_task.push10.cot` | 1.63 | seeds [0, 1, 2, 3, 4] |
+| `rob.stage_b_task.push10.cot.ci` | 0.20 |  |
+| `rob.stage_b_task.push10.n` | 5 | seeds |
+| `rob.e1_end_to_end.maxfalls` | 0.096 | highest mean fall rate, under lat2 |
+| `rob.e1_end_to_end.nseeds` | 3 | seeds |
+| `rob.prior.maxfalls` | 0.062 | highest mean fall rate, under push10 |
+| `rob.prior.nseeds` | 1 | seeds |
+| `rob.stage_a.maxfalls` | 0.013 | highest mean fall rate, under mu03 |
+| `rob.stage_a.nseeds` | 5 | seeds |
+| `rob.stage_b_task.maxfalls` | 0.008 | highest mean fall rate, under push10 |
+| `rob.stage_b_task.nseeds` | 5 | seeds |
+| `robcmp.lat2.falls.p` | 1.00 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.lat2.falls.d` | 0.000 |  |
+| `robcmp.lat2.ahead.p` | 0.025 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.lat2.ahead.d` | \ensuremath{-}0.15 |  |
+| `robcmp.lat2.progress.p` | 0.036 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.lat2.progress.d` | \ensuremath{-}0.67 |  |
+| `robcmp.load3.falls.p` | n/a | paired, seeds [0, 1, 2, 3, 4] |
 | `robcmp.load3.falls.d` | 0.000 |  |
-| `robcmp.load3.ahead.p` | 0.21 | paired, seeds [0, 1, 2] |
-| `robcmp.load3.ahead.d` | -0.16 |  |
-| `robcmp.load3.progress.p` | 0.19 | paired, seeds [0, 1, 2] |
-| `robcmp.load3.progress.d` | -0.66 |  |
-| `robcmp.load5.falls.p` | n/a | paired, seeds [0, 1, 2] |
+| `robcmp.load3.ahead.p` | 0.020 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.load3.ahead.d` | \ensuremath{-}0.19 |  |
+| `robcmp.load3.progress.p` | 0.023 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.load3.progress.d` | \ensuremath{-}0.67 |  |
+| `robcmp.load5.falls.p` | n/a | paired, seeds [0, 1, 2, 3, 4] |
 | `robcmp.load5.falls.d` | 0.000 |  |
-| `robcmp.load5.ahead.p` | 0.016 | paired, seeds [0, 1, 2] |
-| `robcmp.load5.ahead.d` | -0.28 |  |
-| `robcmp.load5.progress.p` | 0.13 | paired, seeds [0, 1, 2] |
-| `robcmp.load5.progress.d` | -0.86 |  |
-| `robcmp.motor08.falls.p` | n/a | paired, seeds [0, 1, 2] |
+| `robcmp.load5.ahead.p` | <0.001 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.load5.ahead.d` | \ensuremath{-}0.27 |  |
+| `robcmp.load5.progress.p` | 0.015 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.load5.progress.d` | \ensuremath{-}0.80 |  |
+| `robcmp.motor08.falls.p` | n/a | paired, seeds [0, 1, 2, 3, 4] |
 | `robcmp.motor08.falls.d` | 0.000 |  |
-| `robcmp.motor08.ahead.p` | 0.13 | paired, seeds [0, 1, 2] |
-| `robcmp.motor08.ahead.d` | -0.16 |  |
-| `robcmp.motor08.progress.p` | 0.20 | paired, seeds [0, 1, 2] |
-| `robcmp.motor08.progress.d` | -0.61 |  |
-| `robcmp.mu03.falls.p` | 0.23 | paired, seeds [0, 1, 2] |
-| `robcmp.mu03.falls.d` | -0.013 |  |
-| `robcmp.mu03.ahead.p` | 0.13 | paired, seeds [0, 1, 2] |
-| `robcmp.mu03.ahead.d` | -0.12 |  |
-| `robcmp.mu03.progress.p` | 0.043 | paired, seeds [0, 1, 2] |
-| `robcmp.mu03.progress.d` | -1.31 |  |
-| `robcmp.mu10.falls.p` | n/a | paired, seeds [0, 1, 2] |
+| `robcmp.motor08.ahead.p` | 0.032 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.motor08.ahead.d` | \ensuremath{-}0.25 |  |
+| `robcmp.motor08.progress.p` | 0.020 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.motor08.progress.d` | \ensuremath{-}0.68 |  |
+| `robcmp.mu03.falls.p` | 0.69 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.mu03.falls.d` | \ensuremath{-}0.005 |  |
+| `robcmp.mu03.ahead.p` | 0.009 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.mu03.ahead.d` | \ensuremath{-}0.14 |  |
+| `robcmp.mu03.progress.p` | 0.006 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.mu03.progress.d` | \ensuremath{-}1.11 |  |
+| `robcmp.mu10.falls.p` | n/a | paired, seeds [0, 1, 2, 3, 4] |
 | `robcmp.mu10.falls.d` | 0.000 |  |
-| `robcmp.mu10.ahead.p` | 0.001 | paired, seeds [0, 1, 2] |
-| `robcmp.mu10.ahead.d` | -0.23 |  |
-| `robcmp.mu10.progress.p` | 0.058 | paired, seeds [0, 1, 2] |
-| `robcmp.mu10.progress.d` | -0.68 |  |
-| `robcmp.nominal.falls.p` | n/a | paired, seeds [0, 1, 2] |
+| `robcmp.mu10.ahead.p` | <0.001 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.mu10.ahead.d` | \ensuremath{-}0.24 |  |
+| `robcmp.mu10.progress.p` | 0.003 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.mu10.progress.d` | \ensuremath{-}0.66 |  |
+| `robcmp.nominal.falls.p` | n/a | paired, seeds [0, 1, 2, 3, 4] |
 | `robcmp.nominal.falls.d` | 0.000 |  |
-| `robcmp.nominal.ahead.p` | 0.32 | paired, seeds [0, 1, 2] |
-| `robcmp.nominal.ahead.d` | -0.12 |  |
-| `robcmp.nominal.progress.p` | 0.22 | paired, seeds [0, 1, 2] |
-| `robcmp.nominal.progress.d` | -0.51 |  |
-| `robcmp.push05.falls.p` | n/a | paired, seeds [0, 1, 2] |
+| `robcmp.nominal.ahead.p` | 0.045 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.nominal.ahead.d` | \ensuremath{-}0.17 |  |
+| `robcmp.nominal.progress.p` | 0.030 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.nominal.progress.d` | \ensuremath{-}0.58 |  |
+| `robcmp.push05.falls.p` | n/a | paired, seeds [0, 1, 2, 3, 4] |
 | `robcmp.push05.falls.d` | 0.000 |  |
-| `robcmp.push05.ahead.p` | 0.30 | paired, seeds [0, 1, 2] |
-| `robcmp.push05.ahead.d` | -0.12 |  |
-| `robcmp.push05.progress.p` | 0.22 | paired, seeds [0, 1, 2] |
-| `robcmp.push05.progress.d` | -0.53 |  |
-| `robcmp.push10.falls.p` | 0.74 | paired, seeds [0, 1, 2] |
-| `robcmp.push10.falls.d` | -0.004 |  |
-| `robcmp.push10.ahead.p` | 0.25 | paired, seeds [0, 1, 2] |
-| `robcmp.push10.ahead.d` | -0.13 |  |
-| `robcmp.push10.progress.p` | 0.25 | paired, seeds [0, 1, 2] |
-| `robcmp.push10.progress.d` | -0.46 |  |
+| `robcmp.push05.ahead.p` | 0.040 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.push05.ahead.d` | \ensuremath{-}0.17 |  |
+| `robcmp.push05.progress.p` | 0.029 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.push05.progress.d` | \ensuremath{-}0.58 |  |
+| `robcmp.push10.falls.p` | 0.70 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.push10.falls.d` | \ensuremath{-}0.003 |  |
+| `robcmp.push10.ahead.p` | 0.029 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.push10.ahead.d` | \ensuremath{-}0.17 |  |
+| `robcmp.push10.progress.p` | 0.032 | paired, seeds [0, 1, 2, 3, 4] |
+| `robcmp.push10.progress.d` | \ensuremath{-}0.54 |  |
+
+## Review: attribution of the main result, primary endpoints, energy comparability
+
+| key | value | source |
+|---|---|---|
+| `main.avoided.flat.pct` | 0 | % of avoided falls per run |
+| `main.avoided.rough.pct` | 0 | % of avoided falls per run |
+| `main.avoided.slope.pct` | 2 | % of avoided falls per run |
+| `main.avoided.stairs.pct` | 91 | % of avoided falls per run |
+| `main.avoided.steps.pct` | 8 | % of avoided falls per run |
+| `main.avoided.perrun` | 23.6 | falls avoided per run of 500 episodes |
+| `mgr0.falls.a` | 0.077 | stage_a.hold_falls, seeds [0, 1, 2] |
+| `mgr0.falls.b` | 0.037 | stage_b_task_energy0x.hold_falls, seeds [0, 1, 2] |
+| `mgr0.falls.d` | \ensuremath{-}0.040 | paired mean difference b - a |
+| `mgr0.falls.dci` | 0.044 | t-based 95% half-width of the difference |
+| `mgr0.falls.p` | 0.060 | paired t-test, two-sided |
+| `mgr0.falls.n` | 3 | seed pairs |
+| `mgr0.falls.rel` | 52 | |relative change| in % of a |
+| `mgr0.cot.a` | 2.58 | stage_a.hold_cot, seeds [0, 1, 2] |
+| `mgr0.cot.b` | 2.58 | stage_b_task_energy0x.hold_cot, seeds [0, 1, 2] |
+| `mgr0.cot.d` | 0.00 | paired mean difference b - a |
+| `mgr0.cot.dci` | 1.76 | t-based 95% half-width of the difference |
+| `mgr0.cot.p` | 0.99 | paired t-test, two-sided |
+| `mgr0.cot.n` | 3 | seed pairs |
+| `mgr0.cot.rel` | 0 | |relative change| in % of a |
+| `mgr0.ahead.a` | 0.76 | stage_a.hold_crossed_fwd, seeds [0, 1, 2] |
+| `mgr0.ahead.b` | 0.73 | stage_b_task_energy0x.hold_crossed_fwd, seeds [0, 1, 2] |
+| `mgr0.ahead.d` | \ensuremath{-}0.03 | paired mean difference b - a |
+| `mgr0.ahead.dci` | 0.11 | t-based 95% half-width of the difference |
+| `mgr0.ahead.p` | 0.42 | paired t-test, two-sided |
+| `mgr0.ahead.n` | 3 | seed pairs |
+| `mgr0.ahead.rel` | 3 | |relative change| in % of a |
+| `mgr0.rmse.a` | 0.209 | stage_a.hold_rmse, seeds [0, 1, 2] |
+| `mgr0.rmse.b` | 0.221 | stage_b_task_energy0x.hold_rmse, seeds [0, 1, 2] |
+| `mgr0.rmse.d` | 0.012 | paired mean difference b - a |
+| `mgr0.rmse.dci` | 0.013 | t-based 95% half-width of the difference |
+| `mgr0.rmse.p` | 0.057 | paired t-test, two-sided |
+| `mgr0.rmse.n` | 3 | seed pairs |
+| `mgr0.rmse.rel` | 6 | |relative change| in % of a |
+| `mgr0.stairsfalls.a` | 0.41 | stage_a.hold_stairs_L3_5_falls, seeds [0, 1, 2] |
+| `mgr0.stairsfalls.b` | 0.08 | stage_b_task_energy0x.hold_stairs_L3_5_falls, seeds [0, 1, 2] |
+| `mgr0.stairsfalls.d` | \ensuremath{-}0.33 | paired mean difference b - a |
+| `mgr0.stairsfalls.dci` | 0.13 | t-based 95% half-width of the difference |
+| `mgr0.stairsfalls.p` | 0.009 | paired t-test, two-sided |
+| `mgr0.stairsfalls.n` | 3 | seed pairs |
+| `mgr0.stairsfalls.rel` | 80 | |relative change| in % of a |
+| `me.w0w1.cot.a` | 2.58 | stage_b_task_energy0x.hold_cot, seeds [0, 1, 2] |
+| `me.w0w1.cot.b` | 2.06 | stage_b_task.hold_cot, seeds [0, 1, 2] |
+| `me.w0w1.cot.d` | \ensuremath{-}0.52 | paired mean difference b - a |
+| `me.w0w1.cot.dci` | 1.30 | t-based 95% half-width of the difference |
+| `me.w0w1.cot.p` | 0.23 | paired t-test, two-sided |
+| `me.w0w1.cot.n` | 3 | seed pairs |
+| `me.w0w1.cot.rel` | 20 | |relative change| in % of a |
+| `me.w0w1.ahead.a` | 0.73 | stage_b_task_energy0x.hold_crossed_fwd, seeds [0, 1, 2] |
+| `me.w0w1.ahead.b` | 0.70 | stage_b_task.hold_crossed_fwd, seeds [0, 1, 2] |
+| `me.w0w1.ahead.d` | \ensuremath{-}0.03 | paired mean difference b - a |
+| `me.w0w1.ahead.dci` | 0.07 | t-based 95% half-width of the difference |
+| `me.w0w1.ahead.p` | 0.19 | paired t-test, two-sided |
+| `me.w0w1.ahead.n` | 3 | seed pairs |
+| `me.w0w1.ahead.rel` | 5 | |relative change| in % of a |
+| `me.w0w1.rmse.a` | 0.221 | stage_b_task_energy0x.hold_rmse, seeds [0, 1, 2] |
+| `me.w0w1.rmse.b` | 0.238 | stage_b_task.hold_rmse, seeds [0, 1, 2] |
+| `me.w0w1.rmse.d` | 0.016 | paired mean difference b - a |
+| `me.w0w1.rmse.dci` | 0.036 | t-based 95% half-width of the difference |
+| `me.w0w1.rmse.p` | 0.19 | paired t-test, two-sided |
+| `me.w0w1.rmse.n` | 3 | seed pairs |
+| `me.w0w1.rmse.rel` | 7 | |relative change| in % of a |
+| `me.w0w1.stairsahead.a` | 0.32 | stage_b_task_energy0x.hold_crossed_fwd_stairs, seeds [0, 1, 2] |
+| `me.w0w1.stairsahead.b` | 0.22 | stage_b_task.hold_crossed_fwd_stairs, seeds [0, 1, 2] |
+| `me.w0w1.stairsahead.d` | \ensuremath{-}0.10 | paired mean difference b - a |
+| `me.w0w1.stairsahead.dci` | 0.23 | t-based 95% half-width of the difference |
+| `me.w0w1.stairsahead.p` | 0.19 | paired t-test, two-sided |
+| `me.w0w1.stairsahead.n` | 3 | seed pairs |
+| `me.w0w1.stairsahead.rel` | 32 | |relative change| in % of a |
+| `me.w0w1.falls.a` | 0.037 | stage_b_task_energy0x.hold_falls, seeds [0, 1, 2] |
+| `me.w0w1.falls.b` | 0.027 | stage_b_task.hold_falls, seeds [0, 1, 2] |
+| `me.w0w1.falls.d` | \ensuremath{-}0.010 | paired mean difference b - a |
+| `me.w0w1.falls.dci` | 0.033 | t-based 95% half-width of the difference |
+| `me.w0w1.falls.p` | 0.32 | paired t-test, two-sided |
+| `me.w0w1.falls.n` | 3 | seed pairs |
+| `me.w0w1.falls.rel` | 27 | |relative change| in % of a |
+| `me.w0w20.cot.a` | 2.58 | stage_b_task_energy0x.hold_cot, seeds [0, 1, 2] |
+| `me.w0w20.cot.b` | 1.31 | stage_b_task_energy20x.hold_cot, seeds [0, 1, 2] |
+| `me.w0w20.cot.d` | \ensuremath{-}1.27 | paired mean difference b - a |
+| `me.w0w20.cot.dci` | 1.44 | t-based 95% half-width of the difference |
+| `me.w0w20.cot.p` | 0.063 | paired t-test, two-sided |
+| `me.w0w20.cot.n` | 3 | seed pairs |
+| `me.w0w20.cot.rel` | 49 | |relative change| in % of a |
+| `me.w0w20.ahead.a` | 0.73 | stage_b_task_energy0x.hold_crossed_fwd, seeds [0, 1, 2] |
+| `me.w0w20.ahead.b` | 0.62 | stage_b_task_energy20x.hold_crossed_fwd, seeds [0, 1, 2] |
+| `me.w0w20.ahead.d` | \ensuremath{-}0.11 | paired mean difference b - a |
+| `me.w0w20.ahead.dci` | 0.06 | t-based 95% half-width of the difference |
+| `me.w0w20.ahead.p` | 0.016 | paired t-test, two-sided |
+| `me.w0w20.ahead.n` | 3 | seed pairs |
+| `me.w0w20.ahead.rel` | 16 | |relative change| in % of a |
+| `me.w0w20.rmse.a` | 0.221 | stage_b_task_energy0x.hold_rmse, seeds [0, 1, 2] |
+| `me.w0w20.rmse.b` | 0.275 | stage_b_task_energy20x.hold_rmse, seeds [0, 1, 2] |
+| `me.w0w20.rmse.d` | 0.054 | paired mean difference b - a |
+| `me.w0w20.rmse.dci` | 0.019 | t-based 95% half-width of the difference |
+| `me.w0w20.rmse.p` | 0.007 | paired t-test, two-sided |
+| `me.w0w20.rmse.n` | 3 | seed pairs |
+| `me.w0w20.rmse.rel` | 24 | |relative change| in % of a |
+| `me.w0w20.stairsahead.a` | 0.32 | stage_b_task_energy0x.hold_crossed_fwd_stairs, seeds [0, 1, 2] |
+| `me.w0w20.stairsahead.b` | 0.06 | stage_b_task_energy20x.hold_crossed_fwd_stairs, seeds [0, 1, 2] |
+| `me.w0w20.stairsahead.d` | \ensuremath{-}0.26 | paired mean difference b - a |
+| `me.w0w20.stairsahead.dci` | 0.10 | t-based 95% half-width of the difference |
+| `me.w0w20.stairsahead.p` | 0.009 | paired t-test, two-sided |
+| `me.w0w20.stairsahead.n` | 3 | seed pairs |
+| `me.w0w20.stairsahead.rel` | 80 | |relative change| in % of a |
+| `me.w0w20.falls.a` | 0.037 | stage_b_task_energy0x.hold_falls, seeds [0, 1, 2] |
+| `me.w0w20.falls.b` | 0.021 | stage_b_task_energy20x.hold_falls, seeds [0, 1, 2] |
+| `me.w0w20.falls.d` | \ensuremath{-}0.015 | paired mean difference b - a |
+| `me.w0w20.falls.dci` | 0.043 | t-based 95% half-width of the difference |
+| `me.w0w20.falls.p` | 0.26 | paired t-test, two-sided |
+| `me.w0w20.falls.n` | 3 | seed pairs |
+| `me.w0w20.falls.rel` | 42 | |relative change| in % of a |
+| `me.w1w20.cot.a` | 2.06 | stage_b_task.hold_cot, seeds [0, 1, 2] |
+| `me.w1w20.cot.b` | 1.31 | stage_b_task_energy20x.hold_cot, seeds [0, 1, 2] |
+| `me.w1w20.cot.d` | \ensuremath{-}0.75 | paired mean difference b - a |
+| `me.w1w20.cot.dci` | 0.18 | t-based 95% half-width of the difference |
+| `me.w1w20.cot.p` | 0.003 | paired t-test, two-sided |
+| `me.w1w20.cot.n` | 3 | seed pairs |
+| `me.w1w20.cot.rel` | 36 | |relative change| in % of a |
+| `me.w1w20.ahead.a` | 0.70 | stage_b_task.hold_crossed_fwd, seeds [0, 1, 2] |
+| `me.w1w20.ahead.b` | 0.62 | stage_b_task_energy20x.hold_crossed_fwd, seeds [0, 1, 2] |
+| `me.w1w20.ahead.d` | \ensuremath{-}0.08 | paired mean difference b - a |
+| `me.w1w20.ahead.dci` | 0.04 | t-based 95% half-width of the difference |
+| `me.w1w20.ahead.p` | 0.013 | paired t-test, two-sided |
+| `me.w1w20.ahead.n` | 3 | seed pairs |
+| `me.w1w20.ahead.rel` | 12 | |relative change| in % of a |
+| `me.w1w20.rmse.a` | 0.238 | stage_b_task.hold_rmse, seeds [0, 1, 2] |
+| `me.w1w20.rmse.b` | 0.275 | stage_b_task_energy20x.hold_rmse, seeds [0, 1, 2] |
+| `me.w1w20.rmse.d` | 0.037 | paired mean difference b - a |
+| `me.w1w20.rmse.dci` | 0.045 | t-based 95% half-width of the difference |
+| `me.w1w20.rmse.p` | 0.071 | paired t-test, two-sided |
+| `me.w1w20.rmse.n` | 3 | seed pairs |
+| `me.w1w20.rmse.rel` | 16 | |relative change| in % of a |
+| `me.w1w20.stairsahead.a` | 0.22 | stage_b_task.hold_crossed_fwd_stairs, seeds [0, 1, 2] |
+| `me.w1w20.stairsahead.b` | 0.06 | stage_b_task_energy20x.hold_crossed_fwd_stairs, seeds [0, 1, 2] |
+| `me.w1w20.stairsahead.d` | \ensuremath{-}0.15 | paired mean difference b - a |
+| `me.w1w20.stairsahead.dci` | 0.14 | t-based 95% half-width of the difference |
+| `me.w1w20.stairsahead.p` | 0.041 | paired t-test, two-sided |
+| `me.w1w20.stairsahead.n` | 3 | seed pairs |
+| `me.w1w20.stairsahead.rel` | 71 | |relative change| in % of a |
+| `me.w1w20.falls.a` | 0.027 | stage_b_task.hold_falls, seeds [0, 1, 2] |
+| `me.w1w20.falls.b` | 0.021 | stage_b_task_energy20x.hold_falls, seeds [0, 1, 2] |
+| `me.w1w20.falls.d` | \ensuremath{-}0.005 | paired mean difference b - a |
+| `me.w1w20.falls.dci` | 0.010 | t-based 95% half-width of the difference |
+| `me.w1w20.falls.p` | 0.16 | paired t-test, two-sided |
+| `me.w1w20.falls.n` | 3 | seed pairs |
+| `me.w1w20.falls.rel` | 20 | |relative change| in % of a |
+| `me.slope.s0` | \ensuremath{-}0.16 | CoT change per doubling of (1+w), hold, this seed |
+| `me.slope.s1` | \ensuremath{-}0.36 | CoT change per doubling of (1+w), hold, this seed |
+| `me.slope.s2` | \ensuremath{-}0.31 | CoT change per doubling of (1+w), hold, this seed |
+| `me.slope.mean` | \ensuremath{-}0.28 | mean per-seed slope of hold CoT vs log2(1+w) |
+| `me.slope.p` | 0.044 | one-sample t-test of the per-seed slopes |
+| `e3.slope.mean` | \ensuremath{-}0.07 | mean per-seed slope of hold CoT vs log2(1+w), worker |
+| `e3.slope.p` | 0.18 | one-sample t-test of the per-seed slopes, worker |
+| `tb.share.e1_end_to_end` | 0.07 | |energy| / linear-tracking reward, end of training |
+| `tb.share.e1_worker_only` | 0.03 | |energy| / linear-tracking reward, end of training |
+| `tb.share.e3_energy_0p5x` | 0.02 | |energy| / linear-tracking reward, end of training |
+| `tb.share.e3_energy_10x` | 0.44 | |energy| / linear-tracking reward, end of training |
+| `tb.share.e3_energy_2x` | 0.09 | |energy| / linear-tracking reward, end of training |
+| `tb.share.e3_energy_50x` | 1.88 | |energy| / linear-tracking reward, end of training |
+| `tb.share.stage_a` | 0.04 | |energy| / linear-tracking reward, end of training |
+| `tb.share.stage_b_task` | 0.03 | |energy| / linear-tracking reward, end of training |
+| `tb.share.stage_b_task_energy20x` | 0.39 | |energy| / linear-tracking reward, end of training |
+| `tb.share.stage_b_task_energy5x` | 0.12 | |energy| / linear-tracking reward, end of training |
+| `tb.rung6.worker` | 2.5 | million control steps |
+| `tb.rung6.manager` | 0.51 | million manager steps (of 2) |
+| `tb.rung7.worker` | 2.9 | million control steps |
+| `tb.rung7.manager` | 0.58 | million manager steps (of 2) |
+| `vmatch.30.stage_a` | 3.17 | CoT at actual 0.3 m/s, flat, seeds 0-2 |
+| `vmatch.30.stage_b_task_energy0x` | 2.60 | CoT at actual 0.3 m/s, flat, seeds 0-2 |
+| `vmatch.30.stage_b_task` | 1.53 | CoT at actual 0.3 m/s, flat, seeds 0-2 |
+| `vmatch.30.stage_b_task_energy20x` | 1.02 | CoT at actual 0.3 m/s, flat, seeds 0-2 |
+| `vmatch.30.saving20` | 61 | % vs 0x |
+| `vmatch.30.saving20.p` | 0.13 | paired |
+| `vmatch.50.stage_a` | 2.11 | CoT at actual 0.5 m/s, flat, seeds 0-2 |
+| `vmatch.50.stage_b_task_energy0x` | 1.92 | CoT at actual 0.5 m/s, flat, seeds 0-2 |
+| `vmatch.50.stage_b_task` | 1.32 | CoT at actual 0.5 m/s, flat, seeds 0-2 |
+| `vmatch.50.stage_b_task_energy20x` | 0.90 | CoT at actual 0.5 m/s, flat, seeds 0-2 |
+| `vmatch.50.saving20` | 53 | % vs 0x |
+| `vmatch.50.saving20.p` | 0.16 | paired |
+| `holdpow.stage_a` | 154 | mean power, hold sweep, W |
+| `holdpow.stage_b_task` | 97 | mean power, hold sweep, W |
+| `holdpow.stage_b_task_energy0x` | 139 | mean power, hold sweep, W |
+| `holdpow.stage_b_task_energy20x` | 56 | mean power, hold sweep, W |
+| `holdpow.e1_end_to_end` | 432 | mean power, hold sweep, W |
+| `hmgr.flat.swing` | 5.4 | hold sweep, all manager seeds |
+| `hmgr.flat.swing.min` | 4.0 |  |
+| `hmgr.flat.swing.max` | 8.8 |  |
+| `hmgr.flat.freq` | 3.13 | hold sweep, all manager seeds |
+| `hmgr.flat.freq.min` | 3.04 |  |
+| `hmgr.flat.freq.max` | 3.25 |  |
+| `hmgr.flat.stride` | 1.04 | hold sweep, all manager seeds |
+| `hmgr.flat.stride.min` | 0.97 |  |
+| `hmgr.flat.stride.max` | 1.12 |  |
+| `hmgr.flat.body` | \ensuremath{-}5.0 | hold sweep, all manager seeds |
+| `hmgr.flat.body.min` | \ensuremath{-}5.0 |  |
+| `hmgr.flat.body.max` | \ensuremath{-}5.0 |  |
+| `hmgr.flat.trot` | 1.000 | hold sweep, all manager seeds |
+| `hmgr.flat.trot.min` | 1.000 |  |
+| `hmgr.flat.trot.max` | 1.000 |  |
+| `hmgr.flat.switches` | 0.00 | hold sweep, all manager seeds |
+| `hmgr.flat.switches.min` | 0.00 |  |
+| `hmgr.flat.switches.max` | 0.00 |  |
+| `hmgr.rough.swing` | 5.4 | hold sweep, all manager seeds |
+| `hmgr.rough.swing.min` | 4.0 |  |
+| `hmgr.rough.swing.max` | 8.7 |  |
+| `hmgr.rough.freq` | 3.13 | hold sweep, all manager seeds |
+| `hmgr.rough.freq.min` | 3.04 |  |
+| `hmgr.rough.freq.max` | 3.25 |  |
+| `hmgr.rough.stride` | 1.04 | hold sweep, all manager seeds |
+| `hmgr.rough.stride.min` | 0.97 |  |
+| `hmgr.rough.stride.max` | 1.12 |  |
+| `hmgr.rough.body` | \ensuremath{-}5.0 | hold sweep, all manager seeds |
+| `hmgr.rough.body.min` | \ensuremath{-}5.0 |  |
+| `hmgr.rough.body.max` | \ensuremath{-}5.0 |  |
+| `hmgr.rough.trot` | 1.000 | hold sweep, all manager seeds |
+| `hmgr.rough.trot.min` | 1.000 |  |
+| `hmgr.rough.trot.max` | 1.000 |  |
+| `hmgr.rough.switches` | 0.00 | hold sweep, all manager seeds |
+| `hmgr.rough.switches.min` | 0.00 |  |
+| `hmgr.rough.switches.max` | 0.00 |  |
+| `hmgr.slope.swing` | 6.1 | hold sweep, all manager seeds |
+| `hmgr.slope.swing.min` | 4.7 |  |
+| `hmgr.slope.swing.max` | 7.2 |  |
+| `hmgr.slope.freq` | 3.08 | hold sweep, all manager seeds |
+| `hmgr.slope.freq.min` | 2.87 |  |
+| `hmgr.slope.freq.max` | 3.18 |  |
+| `hmgr.slope.stride` | 1.03 | hold sweep, all manager seeds |
+| `hmgr.slope.stride.min` | 0.97 |  |
+| `hmgr.slope.stride.max` | 1.10 |  |
+| `hmgr.slope.body` | \ensuremath{-}4.0 | hold sweep, all manager seeds |
+| `hmgr.slope.body.min` | \ensuremath{-}5.0 |  |
+| `hmgr.slope.body.max` | \ensuremath{-}1.1 |  |
+| `hmgr.slope.trot` | 1.000 | hold sweep, all manager seeds |
+| `hmgr.slope.trot.min` | 1.000 |  |
+| `hmgr.slope.trot.max` | 1.000 |  |
+| `hmgr.slope.switches` | 0.00 | hold sweep, all manager seeds |
+| `hmgr.slope.switches.min` | 0.00 |  |
+| `hmgr.slope.switches.max` | 0.00 |  |
+| `hmgr.stairs.swing` | 5.0 | hold sweep, all manager seeds |
+| `hmgr.stairs.swing.min` | 4.1 |  |
+| `hmgr.stairs.swing.max` | 6.0 |  |
+| `hmgr.stairs.freq` | 3.12 | hold sweep, all manager seeds |
+| `hmgr.stairs.freq.min` | 2.55 |  |
+| `hmgr.stairs.freq.max` | 3.45 |  |
+| `hmgr.stairs.stride` | 1.07 | hold sweep, all manager seeds |
+| `hmgr.stairs.stride.min` | 0.98 |  |
+| `hmgr.stairs.stride.max` | 1.15 |  |
+| `hmgr.stairs.body` | \ensuremath{-}5.0 | hold sweep, all manager seeds |
+| `hmgr.stairs.body.min` | \ensuremath{-}5.0 |  |
+| `hmgr.stairs.body.max` | \ensuremath{-}5.0 |  |
+| `hmgr.stairs.trot` | 1.000 | hold sweep, all manager seeds |
+| `hmgr.stairs.trot.min` | 1.000 |  |
+| `hmgr.stairs.trot.max` | 1.000 |  |
+| `hmgr.stairs.switches` | 0.00 | hold sweep, all manager seeds |
+| `hmgr.stairs.switches.min` | 0.00 |  |
+| `hmgr.stairs.switches.max` | 0.00 |  |
+| `hmgr.steps.swing` | 5.5 | hold sweep, all manager seeds |
+| `hmgr.steps.swing.min` | 4.4 |  |
+| `hmgr.steps.swing.max` | 7.8 |  |
+| `hmgr.steps.freq` | 3.14 | hold sweep, all manager seeds |
+| `hmgr.steps.freq.min` | 3.02 |  |
+| `hmgr.steps.freq.max` | 3.26 |  |
+| `hmgr.steps.stride` | 1.05 | hold sweep, all manager seeds |
+| `hmgr.steps.stride.min` | 0.99 |  |
+| `hmgr.steps.stride.max` | 1.13 |  |
+| `hmgr.steps.body` | \ensuremath{-}4.8 | hold sweep, all manager seeds |
+| `hmgr.steps.body.min` | \ensuremath{-}5.0 |  |
+| `hmgr.steps.body.max` | \ensuremath{-}4.6 |  |
+| `hmgr.steps.trot` | 0.997 | hold sweep, all manager seeds |
+| `hmgr.steps.trot.min` | 0.991 |  |
+| `hmgr.steps.trot.max` | 1.000 |  |
+| `hmgr.steps.switches` | 0.10 | hold sweep, all manager seeds |
+| `hmgr.steps.switches.min` | 0.00 |  |
+| `hmgr.steps.switches.max` | 0.38 |  |
+| `hmgr.stones.swing` | 9.5 | hold sweep, all manager seeds |
+| `hmgr.stones.swing.min` | 4.7 |  |
+| `hmgr.stones.swing.max` | 12.5 |  |
+| `hmgr.stones.freq` | 2.87 | hold sweep, all manager seeds |
+| `hmgr.stones.freq.min` | 2.47 |  |
+| `hmgr.stones.freq.max` | 3.36 |  |
+| `hmgr.stones.stride` | 0.99 | hold sweep, all manager seeds |
+| `hmgr.stones.stride.min` | 0.76 |  |
+| `hmgr.stones.stride.max` | 1.20 |  |
+| `hmgr.stones.body` | \ensuremath{-}1.7 | hold sweep, all manager seeds |
+| `hmgr.stones.body.min` | \ensuremath{-}4.8 |  |
+| `hmgr.stones.body.max` | 2.6 |  |
+| `hmgr.stones.trot` | 0.943 | hold sweep, all manager seeds |
+| `hmgr.stones.trot.min` | 0.739 |  |
+| `hmgr.stones.trot.max` | 0.996 |  |
+| `hmgr.stones.switches` | 0.44 | hold sweep, all manager seeds |
+| `hmgr.stones.switches.min` | 0.12 |  |
+| `hmgr.stones.switches.max` | 1.24 |  |
+| `main.hpower.a` | 154 | W, hold sweep, worker |
+| `main.hpower.b` | 97 | W, hold sweep, manager |
+| `main.hpower.d` | \ensuremath{-}57 | paired difference |
+| `main.hpower.dci` | 16 |  |
+| `main.hpower.p` | <0.001 | paired |
+| `holm.main.falls` | 0.004 | Holm-adjusted over 4 primary endpoints |
+| `holm.main.cot` | 0.006 | Holm-adjusted over 4 primary endpoints |
+| `holm.me.slope` | 0.088 | Holm-adjusted over 4 primary endpoints |
+| `holm.e3.slope` | 0.18 | Holm-adjusted over 4 primary endpoints |
+| `robd.e1_end_to_end.lat2.progress` | \ensuremath{-}0.14 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.lat2.ahead` | \ensuremath{-}0.01 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.lat2.falls` | 0.012 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.load3.progress` | \ensuremath{-}0.41 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.load3.ahead` | \ensuremath{-}0.20 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.load3.falls` | \ensuremath{-}0.004 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.load5.progress` | \ensuremath{-}2.55 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.load5.ahead` | \ensuremath{-}0.48 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.load5.falls` | \ensuremath{-}0.067 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.motor08.progress` | \ensuremath{-}0.04 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.motor08.ahead` | \ensuremath{-}0.03 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.motor08.falls` | \ensuremath{-}0.004 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.mu03.progress` | \ensuremath{-}0.12 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.mu03.ahead` | \ensuremath{-}0.06 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.mu03.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.mu10.progress` | 0.37 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.mu10.ahead` | 0.07 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.mu10.falls` | \ensuremath{-}0.075 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.nominal.progress` | 0.00 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.nominal.ahead` | 0.00 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.nominal.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.push05.progress` | 0.00 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.push05.ahead` | 0.00 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.push05.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.push10.progress` | 0.02 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.push10.ahead` | 0.00 | change from the same controller undisturbed |
+| `robd.e1_end_to_end.push10.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.prior.lat2.progress` | 0.00 | change from the same controller undisturbed |
+| `robd.prior.lat2.ahead` | 0.00 | change from the same controller undisturbed |
+| `robd.prior.lat2.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.prior.load3.progress` | \ensuremath{-}0.85 | change from the same controller undisturbed |
+| `robd.prior.load3.ahead` | \ensuremath{-}0.30 | change from the same controller undisturbed |
+| `robd.prior.load3.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.prior.load5.progress` | \ensuremath{-}1.37 | change from the same controller undisturbed |
+| `robd.prior.load5.ahead` | \ensuremath{-}0.33 | change from the same controller undisturbed |
+| `robd.prior.load5.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.prior.motor08.progress` | \ensuremath{-}0.32 | change from the same controller undisturbed |
+| `robd.prior.motor08.ahead` | \ensuremath{-}0.21 | change from the same controller undisturbed |
+| `robd.prior.motor08.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.prior.mu03.progress` | \ensuremath{-}1.97 | change from the same controller undisturbed |
+| `robd.prior.mu03.ahead` | \ensuremath{-}0.38 | change from the same controller undisturbed |
+| `robd.prior.mu03.falls` | 0.013 | change from the same controller undisturbed |
+| `robd.prior.mu10.progress` | \ensuremath{-}0.59 | change from the same controller undisturbed |
+| `robd.prior.mu10.ahead` | \ensuremath{-}0.33 | change from the same controller undisturbed |
+| `robd.prior.mu10.falls` | 0.050 | change from the same controller undisturbed |
+| `robd.prior.nominal.progress` | 0.00 | change from the same controller undisturbed |
+| `robd.prior.nominal.ahead` | 0.00 | change from the same controller undisturbed |
+| `robd.prior.nominal.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.prior.push05.progress` | \ensuremath{-}0.08 | change from the same controller undisturbed |
+| `robd.prior.push05.ahead` | \ensuremath{-}0.09 | change from the same controller undisturbed |
+| `robd.prior.push05.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.prior.push10.progress` | \ensuremath{-}0.42 | change from the same controller undisturbed |
+| `robd.prior.push10.ahead` | \ensuremath{-}0.22 | change from the same controller undisturbed |
+| `robd.prior.push10.falls` | 0.062 | change from the same controller undisturbed |
+| `robd.stage_a.lat2.progress` | \ensuremath{-}0.37 | change from the same controller undisturbed |
+| `robd.stage_a.lat2.ahead` | \ensuremath{-}0.09 | change from the same controller undisturbed |
+| `robd.stage_a.lat2.falls` | 0.003 | change from the same controller undisturbed |
+| `robd.stage_a.load3.progress` | 0.02 | change from the same controller undisturbed |
+| `robd.stage_a.load3.ahead` | 0.01 | change from the same controller undisturbed |
+| `robd.stage_a.load3.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_a.load5.progress` | 0.01 | change from the same controller undisturbed |
+| `robd.stage_a.load5.ahead` | 0.02 | change from the same controller undisturbed |
+| `robd.stage_a.load5.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_a.motor08.progress` | 0.01 | change from the same controller undisturbed |
+| `robd.stage_a.motor08.ahead` | 0.01 | change from the same controller undisturbed |
+| `robd.stage_a.motor08.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_a.mu03.progress` | \ensuremath{-}0.97 | change from the same controller undisturbed |
+| `robd.stage_a.mu03.ahead` | \ensuremath{-}0.24 | change from the same controller undisturbed |
+| `robd.stage_a.mu03.falls` | 0.013 | change from the same controller undisturbed |
+| `robd.stage_a.mu10.progress` | 0.02 | change from the same controller undisturbed |
+| `robd.stage_a.mu10.ahead` | 0.02 | change from the same controller undisturbed |
+| `robd.stage_a.mu10.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_a.nominal.progress` | 0.00 | change from the same controller undisturbed |
+| `robd.stage_a.nominal.ahead` | 0.00 | change from the same controller undisturbed |
+| `robd.stage_a.nominal.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_a.push05.progress` | 0.00 | change from the same controller undisturbed |
+| `robd.stage_a.push05.ahead` | 0.00 | change from the same controller undisturbed |
+| `robd.stage_a.push05.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_a.push10.progress` | \ensuremath{-}0.04 | change from the same controller undisturbed |
+| `robd.stage_a.push10.ahead` | \ensuremath{-}0.01 | change from the same controller undisturbed |
+| `robd.stage_a.push10.falls` | 0.010 | change from the same controller undisturbed |
+| `robd.stage_b_task.lat2.progress` | \ensuremath{-}0.46 | change from the same controller undisturbed |
+| `robd.stage_b_task.lat2.ahead` | \ensuremath{-}0.07 | change from the same controller undisturbed |
+| `robd.stage_b_task.lat2.falls` | 0.003 | change from the same controller undisturbed |
+| `robd.stage_b_task.load3.progress` | \ensuremath{-}0.07 | change from the same controller undisturbed |
+| `robd.stage_b_task.load3.ahead` | \ensuremath{-}0.01 | change from the same controller undisturbed |
+| `robd.stage_b_task.load3.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_b_task.load5.progress` | \ensuremath{-}0.21 | change from the same controller undisturbed |
+| `robd.stage_b_task.load5.ahead` | \ensuremath{-}0.08 | change from the same controller undisturbed |
+| `robd.stage_b_task.load5.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_b_task.motor08.progress` | \ensuremath{-}0.09 | change from the same controller undisturbed |
+| `robd.stage_b_task.motor08.ahead` | \ensuremath{-}0.07 | change from the same controller undisturbed |
+| `robd.stage_b_task.motor08.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_b_task.mu03.progress` | \ensuremath{-}1.50 | change from the same controller undisturbed |
+| `robd.stage_b_task.mu03.ahead` | \ensuremath{-}0.21 | change from the same controller undisturbed |
+| `robd.stage_b_task.mu03.falls` | 0.007 | change from the same controller undisturbed |
+| `robd.stage_b_task.mu10.progress` | \ensuremath{-}0.06 | change from the same controller undisturbed |
+| `robd.stage_b_task.mu10.ahead` | \ensuremath{-}0.05 | change from the same controller undisturbed |
+| `robd.stage_b_task.mu10.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_b_task.nominal.progress` | 0.00 | change from the same controller undisturbed |
+| `robd.stage_b_task.nominal.ahead` | 0.00 | change from the same controller undisturbed |
+| `robd.stage_b_task.nominal.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_b_task.push05.progress` | 0.00 | change from the same controller undisturbed |
+| `robd.stage_b_task.push05.ahead` | 0.00 | change from the same controller undisturbed |
+| `robd.stage_b_task.push05.falls` | 0.000 | change from the same controller undisturbed |
+| `robd.stage_b_task.push10.progress` | 0.00 | change from the same controller undisturbed |
+| `robd.stage_b_task.push10.ahead` | \ensuremath{-}0.01 | change from the same controller undisturbed |
+| `robd.stage_b_task.push10.falls` | 0.008 | change from the same controller undisturbed |
+
+## Ablations (results/paper/ablations): fixed manager parameters, blind manager, noisy
+
+| key | value | source |
+|---|---|---|
+| `abl.blindstrict.stage_b_task.falls` | 0.023 | seeds [0, 1, 2, 3, 4] |
+| `abl.blindstrict.stage_b_task.ahead` | 0.69 | seeds [0, 1, 2, 3, 4] |
+| `abl.blindstrict.stage_b_task.progress` | 3.79 | seeds [0, 1, 2, 3, 4] |
+| `abl.blindstrict.stage_b_task.rmse` | 0.235 | seeds [0, 1, 2, 3, 4] |
+| `abl.blindstrict.stage_b_task.cot` | 1.95 | seeds [0, 1, 2, 3, 4] |
+| `abl.blindstrict.stage_b_task.power` | 95 | seeds [0, 1, 2, 3, 4] |
+| `abl.blindstrict.stage_b_task.stairsfalls` | 0.05 | seeds [0, 1, 2, 3, 4] |
+| `abl.blindstrict.stage_b_task.stairsahead` | 0.19 | seeds [0, 1, 2, 3, 4] |
+| `abl.blindstrict.stage_b_task.stepsahead` | 0.58 | seeds [0, 1, 2, 3, 4] |
+| `abl.blindstrict.stage_b_task.n` | 5 | seeds |
+| `abl.fixedmgr.stage_a.falls` | 0.031 | seeds [0, 1, 2, 3, 4] |
+| `abl.fixedmgr.stage_a.ahead` | 0.69 | seeds [0, 1, 2, 3, 4] |
+| `abl.fixedmgr.stage_a.progress` | 3.81 | seeds [0, 1, 2, 3, 4] |
+| `abl.fixedmgr.stage_a.rmse` | 0.232 | seeds [0, 1, 2, 3, 4] |
+| `abl.fixedmgr.stage_a.cot` | 1.94 | seeds [0, 1, 2, 3, 4] |
+| `abl.fixedmgr.stage_a.power` | 94 | seeds [0, 1, 2, 3, 4] |
+| `abl.fixedmgr.stage_a.stairsfalls` | 0.09 | seeds [0, 1, 2, 3, 4] |
+| `abl.fixedmgr.stage_a.stairsahead` | 0.16 | seeds [0, 1, 2, 3, 4] |
+| `abl.fixedmgr.stage_a.stepsahead` | 0.61 | seeds [0, 1, 2, 3, 4] |
+| `abl.fixedmgr.stage_a.n` | 5 | seeds |
+| `abl.fixedmgr20.stage_a.falls` | 0.025 | seeds [0, 1, 2] |
+| `abl.fixedmgr20.stage_a.ahead` | 0.64 | seeds [0, 1, 2] |
+| `abl.fixedmgr20.stage_a.progress` | 3.71 | seeds [0, 1, 2] |
+| `abl.fixedmgr20.stage_a.rmse` | 0.271 | seeds [0, 1, 2] |
+| `abl.fixedmgr20.stage_a.cot` | 1.36 | seeds [0, 1, 2] |
+| `abl.fixedmgr20.stage_a.power` | 56 | seeds [0, 1, 2] |
+| `abl.fixedmgr20.stage_a.stairsfalls` | 0.01 | seeds [0, 1, 2] |
+| `abl.fixedmgr20.stage_a.stairsahead` | 0.09 | seeds [0, 1, 2] |
+| `abl.fixedmgr20.stage_a.stepsahead` | 0.49 | seeds [0, 1, 2] |
+| `abl.fixedmgr20.stage_a.n` | 3 | seeds |
+| `abl.flatscan.stage_b_task.falls` | 0.025 | seeds [0, 1, 2] |
+| `abl.flatscan.stage_b_task.ahead` | 0.69 | seeds [0, 1, 2] |
+| `abl.flatscan.stage_b_task.progress` | 3.69 | seeds [0, 1, 2] |
+| `abl.flatscan.stage_b_task.rmse` | 0.253 | seeds [0, 1, 2] |
+| `abl.flatscan.stage_b_task.cot` | 2.10 | seeds [0, 1, 2] |
+| `abl.flatscan.stage_b_task.power` | 103 | seeds [0, 1, 2] |
+| `abl.flatscan.stage_b_task.stairsfalls` | 0.09 | seeds [0, 1, 2] |
+| `abl.flatscan.stage_b_task.stairsahead` | 0.16 | seeds [0, 1, 2] |
+| `abl.flatscan.stage_b_task.stepsahead` | 0.61 | seeds [0, 1, 2] |
+| `abl.flatscan.stage_b_task.n` | 3 | seeds |
+| `abl.noisy.stage_a.falls` | 0.096 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_a.ahead` | 0.77 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_a.progress` | 4.03 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_a.rmse` | 0.238 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_a.cot` | 3.01 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_a.power` | 179 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_a.stairsfalls` | 0.48 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_a.stairsahead` | 0.36 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_a.stepsahead` | 0.77 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_a.n` | 5 | seeds |
+| `abl.noisy.stage_b_task.falls` | 0.047 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_b_task.ahead` | 0.65 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_b_task.progress` | 3.65 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_b_task.rmse` | 0.277 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_b_task.cot` | 2.43 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_b_task.power` | 125 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_b_task.stairsfalls` | 0.16 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_b_task.stairsahead` | 0.07 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_b_task.stepsahead` | 0.55 | seeds [0, 1, 2, 3, 4] |
+| `abl.noisy.stage_b_task.n` | 5 | seeds |
+| `abl.preset.stage_a.falls` | 0.068 | seeds [0, 1, 2, 3, 4] |
+| `abl.preset.stage_a.ahead` | 0.76 | seeds [0, 1, 2, 3, 4] |
+| `abl.preset.stage_a.progress` | 3.93 | seeds [0, 1, 2, 3, 4] |
+| `abl.preset.stage_a.rmse` | 0.221 | seeds [0, 1, 2, 3, 4] |
+| `abl.preset.stage_a.cot` | 1.99 | seeds [0, 1, 2, 3, 4] |
+| `abl.preset.stage_a.power` | 112 | seeds [0, 1, 2, 3, 4] |
+| `abl.preset.stage_a.stairsfalls` | 0.35 | seeds [0, 1, 2, 3, 4] |
+| `abl.preset.stage_a.stairsahead` | 0.37 | seeds [0, 1, 2, 3, 4] |
+| `abl.preset.stage_a.stepsahead` | 0.74 | seeds [0, 1, 2, 3, 4] |
+| `abl.preset.stage_a.n` | 5 | seeds |
+| `fx_vs_w.n` | 5 | seeds in the paired comparison |
+| `fx_vs_w.falls.ref` | 0.079 | stage_a, same seeds |
+| `fx_vs_w.falls.d` | \ensuremath{-}0.048 | paired difference |
+| `fx_vs_w.falls.p` | <0.001 | paired t-test |
+| `fx_vs_w.ahead.ref` | 0.77 | stage_a, same seeds |
+| `fx_vs_w.ahead.d` | \ensuremath{-}0.08 | paired difference |
+| `fx_vs_w.ahead.p` | 0.011 | paired t-test |
+| `fx_vs_w.progress.ref` | 4.01 | stage_a, same seeds |
+| `fx_vs_w.progress.d` | \ensuremath{-}0.20 | paired difference |
+| `fx_vs_w.progress.p` | 0.017 | paired t-test |
+| `fx_vs_w.rmse.ref` | 0.212 | stage_a, same seeds |
+| `fx_vs_w.rmse.d` | 0.020 | paired difference |
+| `fx_vs_w.rmse.p` | 0.20 | paired t-test |
+| `fx_vs_w.cot.ref` | 2.62 | stage_a, same seeds |
+| `fx_vs_w.cot.d` | \ensuremath{-}0.67 | paired difference |
+| `fx_vs_w.cot.p` | 0.003 | paired t-test |
+| `fx_vs_w.power.ref` | 154 | stage_a, same seeds |
+| `fx_vs_w.power.d` | \ensuremath{-}60 | paired difference |
+| `fx_vs_w.power.p` | <0.001 | paired t-test |
+| `fx_vs_w.stairsfalls.ref` | 0.42 | stage_a, same seeds |
+| `fx_vs_w.stairsfalls.d` | \ensuremath{-}0.33 | paired difference |
+| `fx_vs_w.stairsfalls.p` | 0.003 | paired t-test |
+| `fx_vs_w.stairsahead.ref` | 0.39 | stage_a, same seeds |
+| `fx_vs_w.stairsahead.d` | \ensuremath{-}0.23 | paired difference |
+| `fx_vs_w.stairsahead.p` | 0.006 | paired t-test |
+| `fx_vs_w.stepsahead.ref` | 0.78 | stage_a, same seeds |
+| `fx_vs_w.stepsahead.d` | \ensuremath{-}0.17 | paired difference |
+| `fx_vs_w.stepsahead.p` | <0.001 | paired t-test |
+| `fx_vs_m.n` | 5 | seeds in the paired comparison |
+| `fx_vs_m.falls.ref` | 0.032 | stage_b_task, same seeds |
+| `fx_vs_m.falls.d` | 0.000 | paired difference |
+| `fx_vs_m.falls.p` | 0.90 | paired t-test |
+| `fx_vs_m.ahead.ref` | 0.68 | stage_b_task, same seeds |
+| `fx_vs_m.ahead.d` | 0.01 | paired difference |
+| `fx_vs_m.ahead.p` | 0.41 | paired t-test |
+| `fx_vs_m.progress.ref` | 3.74 | stage_b_task, same seeds |
+| `fx_vs_m.progress.d` | 0.08 | paired difference |
+| `fx_vs_m.progress.p` | 0.32 | paired t-test |
+| `fx_vs_m.rmse.ref` | 0.239 | stage_b_task, same seeds |
+| `fx_vs_m.rmse.d` | \ensuremath{-}0.007 | paired difference |
+| `fx_vs_m.rmse.p` | 0.45 | paired t-test |
+| `fx_vs_m.cot.ref` | 1.99 | stage_b_task, same seeds |
+| `fx_vs_m.cot.d` | \ensuremath{-}0.05 | paired difference |
+| `fx_vs_m.cot.p` | 0.15 | paired t-test |
+| `fx_vs_m.power.ref` | 97 | stage_b_task, same seeds |
+| `fx_vs_m.power.d` | \ensuremath{-}3 | paired difference |
+| `fx_vs_m.power.p` | 0.26 | paired t-test |
+| `fx_vs_m.stairsfalls.ref` | 0.07 | stage_b_task, same seeds |
+| `fx_vs_m.stairsfalls.d` | 0.03 | paired difference |
+| `fx_vs_m.stairsfalls.p` | 0.38 | paired t-test |
+| `fx_vs_m.stairsahead.ref` | 0.17 | stage_b_task, same seeds |
+| `fx_vs_m.stairsahead.d` | \ensuremath{-}0.02 | paired difference |
+| `fx_vs_m.stairsahead.p` | 0.71 | paired t-test |
+| `fx_vs_m.stepsahead.ref` | 0.57 | stage_b_task, same seeds |
+| `fx_vs_m.stepsahead.d` | 0.04 | paired difference |
+| `fx_vs_m.stepsahead.p` | 0.14 | paired t-test |
+| `fx20_vs_m20.n` | 3 | seeds in the paired comparison |
+| `fx20_vs_m20.falls.ref` | 0.021 | stage_b_task_energy20x, same seeds |
+| `fx20_vs_m20.falls.d` | 0.003 | paired difference |
+| `fx20_vs_m20.falls.p` | 0.55 | paired t-test |
+| `fx20_vs_m20.ahead.ref` | 0.62 | stage_b_task_energy20x, same seeds |
+| `fx20_vs_m20.ahead.d` | 0.02 | paired difference |
+| `fx20_vs_m20.ahead.p` | 0.041 | paired t-test |
+| `fx20_vs_m20.progress.ref` | 3.66 | stage_b_task_energy20x, same seeds |
+| `fx20_vs_m20.progress.d` | 0.05 | paired difference |
+| `fx20_vs_m20.progress.p` | 0.13 | paired t-test |
+| `fx20_vs_m20.rmse.ref` | 0.275 | stage_b_task_energy20x, same seeds |
+| `fx20_vs_m20.rmse.d` | \ensuremath{-}0.004 | paired difference |
+| `fx20_vs_m20.rmse.p` | 0.46 | paired t-test |
+| `fx20_vs_m20.cot.ref` | 1.31 | stage_b_task_energy20x, same seeds |
+| `fx20_vs_m20.cot.d` | 0.05 | paired difference |
+| `fx20_vs_m20.cot.p` | 0.33 | paired t-test |
+| `fx20_vs_m20.power.ref` | 56 | stage_b_task_energy20x, same seeds |
+| `fx20_vs_m20.power.d` | 0 | paired difference |
+| `fx20_vs_m20.power.p` | 0.42 | paired t-test |
+| `fx20_vs_m20.stairsfalls.ref` | 0.03 | stage_b_task_energy20x, same seeds |
+| `fx20_vs_m20.stairsfalls.d` | \ensuremath{-}0.02 | paired difference |
+| `fx20_vs_m20.stairsfalls.p` | 0.55 | paired t-test |
+| `fx20_vs_m20.stairsahead.ref` | 0.06 | stage_b_task_energy20x, same seeds |
+| `fx20_vs_m20.stairsahead.d` | 0.03 | paired difference |
+| `fx20_vs_m20.stairsahead.p` | 0.15 | paired t-test |
+| `fx20_vs_m20.stepsahead.ref` | 0.48 | stage_b_task_energy20x, same seeds |
+| `fx20_vs_m20.stepsahead.d` | 0.01 | paired difference |
+| `fx20_vs_m20.stepsahead.p` | 0.74 | paired t-test |
+| `fx20_vs_w.n` | 3 | seeds in the paired comparison |
+| `fx20_vs_w.falls.ref` | 0.077 | stage_a, same seeds |
+| `fx20_vs_w.falls.d` | \ensuremath{-}0.052 | paired difference |
+| `fx20_vs_w.falls.p` | 0.023 | paired t-test |
+| `fx20_vs_w.ahead.ref` | 0.76 | stage_a, same seeds |
+| `fx20_vs_w.ahead.d` | \ensuremath{-}0.12 | paired difference |
+| `fx20_vs_w.ahead.p` | 0.058 | paired t-test |
+| `fx20_vs_w.progress.ref` | 4.00 | stage_a, same seeds |
+| `fx20_vs_w.progress.d` | \ensuremath{-}0.29 | paired difference |
+| `fx20_vs_w.progress.p` | 0.079 | paired t-test |
+| `fx20_vs_w.rmse.ref` | 0.209 | stage_a, same seeds |
+| `fx20_vs_w.rmse.d` | 0.062 | paired difference |
+| `fx20_vs_w.rmse.p` | 0.019 | paired t-test |
+| `fx20_vs_w.cot.ref` | 2.58 | stage_a, same seeds |
+| `fx20_vs_w.cot.d` | \ensuremath{-}1.22 | paired difference |
+| `fx20_vs_w.cot.p` | 0.003 | paired t-test |
+| `fx20_vs_w.power.ref` | 154 | stage_a, same seeds |
+| `fx20_vs_w.power.d` | \ensuremath{-}98 | paired difference |
+| `fx20_vs_w.power.p` | <0.001 | paired t-test |
+| `fx20_vs_w.stairsfalls.ref` | 0.41 | stage_a, same seeds |
+| `fx20_vs_w.stairsfalls.d` | \ensuremath{-}0.41 | paired difference |
+| `fx20_vs_w.stairsfalls.p` | 0.012 | paired t-test |
+| `fx20_vs_w.stairsahead.ref` | 0.38 | stage_a, same seeds |
+| `fx20_vs_w.stairsahead.d` | \ensuremath{-}0.29 | paired difference |
+| `fx20_vs_w.stairsahead.p` | 0.040 | paired t-test |
+| `fx20_vs_w.stepsahead.ref` | 0.78 | stage_a, same seeds |
+| `fx20_vs_w.stepsahead.d` | \ensuremath{-}0.29 | paired difference |
+| `fx20_vs_w.stepsahead.p` | 0.019 | paired t-test |
+| `flat_vs_m.n` | 3 | seeds in the paired comparison |
+| `flat_vs_m.falls.ref` | 0.027 | stage_b_task, same seeds |
+| `flat_vs_m.falls.d` | \ensuremath{-}0.002 | paired difference |
+| `flat_vs_m.falls.p` | 0.73 | paired t-test |
+| `flat_vs_m.ahead.ref` | 0.70 | stage_b_task, same seeds |
+| `flat_vs_m.ahead.d` | \ensuremath{-}0.01 | paired difference |
+| `flat_vs_m.ahead.p` | 0.54 | paired t-test |
+| `flat_vs_m.progress.ref` | 3.79 | stage_b_task, same seeds |
+| `flat_vs_m.progress.d` | \ensuremath{-}0.10 | paired difference |
+| `flat_vs_m.progress.p` | 0.49 | paired t-test |
+| `flat_vs_m.rmse.ref` | 0.238 | stage_b_task, same seeds |
+| `flat_vs_m.rmse.d` | 0.015 | paired difference |
+| `flat_vs_m.rmse.p` | 0.23 | paired t-test |
+| `flat_vs_m.cot.ref` | 2.06 | stage_b_task, same seeds |
+| `flat_vs_m.cot.d` | 0.05 | paired difference |
+| `flat_vs_m.cot.p` | 0.53 | paired t-test |
+| `flat_vs_m.power.ref` | 98 | stage_b_task, same seeds |
+| `flat_vs_m.power.d` | 6 | paired difference |
+| `flat_vs_m.power.p` | 0.068 | paired t-test |
+| `flat_vs_m.stairsfalls.ref` | 0.05 | stage_b_task, same seeds |
+| `flat_vs_m.stairsfalls.d` | 0.04 | paired difference |
+| `flat_vs_m.stairsfalls.p` | 0.25 | paired t-test |
+| `flat_vs_m.stairsahead.ref` | 0.22 | stage_b_task, same seeds |
+| `flat_vs_m.stairsahead.d` | \ensuremath{-}0.05 | paired difference |
+| `flat_vs_m.stairsahead.p` | 0.42 | paired t-test |
+| `flat_vs_m.stepsahead.ref` | 0.58 | stage_b_task, same seeds |
+| `flat_vs_m.stepsahead.d` | 0.03 | paired difference |
+| `flat_vs_m.stepsahead.p` | 0.053 | paired t-test |
+| `blind_vs_m.n` | 5 | seeds in the paired comparison |
+| `blind_vs_m.falls.ref` | 0.032 | stage_b_task, same seeds |
+| `blind_vs_m.falls.d` | \ensuremath{-}0.008 | paired difference |
+| `blind_vs_m.falls.p` | 0.19 | paired t-test |
+| `blind_vs_m.ahead.ref` | 0.68 | stage_b_task, same seeds |
+| `blind_vs_m.ahead.d` | 0.01 | paired difference |
+| `blind_vs_m.ahead.p` | 0.73 | paired t-test |
+| `blind_vs_m.progress.ref` | 3.74 | stage_b_task, same seeds |
+| `blind_vs_m.progress.d` | 0.06 | paired difference |
+| `blind_vs_m.progress.p` | 0.61 | paired t-test |
+| `blind_vs_m.rmse.ref` | 0.239 | stage_b_task, same seeds |
+| `blind_vs_m.rmse.d` | \ensuremath{-}0.003 | paired difference |
+| `blind_vs_m.rmse.p` | 0.74 | paired t-test |
+| `blind_vs_m.cot.ref` | 1.99 | stage_b_task, same seeds |
+| `blind_vs_m.cot.d` | \ensuremath{-}0.04 | paired difference |
+| `blind_vs_m.cot.p` | 0.75 | paired t-test |
+| `blind_vs_m.power.ref` | 97 | stage_b_task, same seeds |
+| `blind_vs_m.power.d` | \ensuremath{-}2 | paired difference |
+| `blind_vs_m.power.p` | 0.79 | paired t-test |
+| `blind_vs_m.stairsfalls.ref` | 0.07 | stage_b_task, same seeds |
+| `blind_vs_m.stairsfalls.d` | \ensuremath{-}0.02 | paired difference |
+| `blind_vs_m.stairsfalls.p` | 0.68 | paired t-test |
+| `blind_vs_m.stairsahead.ref` | 0.17 | stage_b_task, same seeds |
+| `blind_vs_m.stairsahead.d` | 0.01 | paired difference |
+| `blind_vs_m.stairsahead.p` | 0.85 | paired t-test |
+| `blind_vs_m.stepsahead.ref` | 0.57 | stage_b_task, same seeds |
+| `blind_vs_m.stepsahead.d` | 0.01 | paired difference |
+| `blind_vs_m.stepsahead.p` | 0.61 | paired t-test |
+| `preset_vs_w.n` | 5 | seeds in the paired comparison |
+| `preset_vs_w.falls.ref` | 0.079 | stage_a, same seeds |
+| `preset_vs_w.falls.d` | \ensuremath{-}0.011 | paired difference |
+| `preset_vs_w.falls.p` | 0.15 | paired t-test |
+| `preset_vs_w.ahead.ref` | 0.77 | stage_a, same seeds |
+| `preset_vs_w.ahead.d` | \ensuremath{-}0.01 | paired difference |
+| `preset_vs_w.ahead.p` | 0.18 | paired t-test |
+| `preset_vs_w.progress.ref` | 4.01 | stage_a, same seeds |
+| `preset_vs_w.progress.d` | \ensuremath{-}0.08 | paired difference |
+| `preset_vs_w.progress.p` | 0.015 | paired t-test |
+| `preset_vs_w.rmse.ref` | 0.212 | stage_a, same seeds |
+| `preset_vs_w.rmse.d` | 0.009 | paired difference |
+| `preset_vs_w.rmse.p` | 0.10 | paired t-test |
+| `preset_vs_w.cot.ref` | 2.62 | stage_a, same seeds |
+| `preset_vs_w.cot.d` | \ensuremath{-}0.63 | paired difference |
+| `preset_vs_w.cot.p` | <0.001 | paired t-test |
+| `preset_vs_w.power.ref` | 154 | stage_a, same seeds |
+| `preset_vs_w.power.d` | \ensuremath{-}42 | paired difference |
+| `preset_vs_w.power.p` | <0.001 | paired t-test |
+| `preset_vs_w.stairsfalls.ref` | 0.42 | stage_a, same seeds |
+| `preset_vs_w.stairsfalls.d` | \ensuremath{-}0.07 | paired difference |
+| `preset_vs_w.stairsfalls.p` | 0.19 | paired t-test |
+| `preset_vs_w.stairsahead.ref` | 0.39 | stage_a, same seeds |
+| `preset_vs_w.stairsahead.d` | \ensuremath{-}0.02 | paired difference |
+| `preset_vs_w.stairsahead.p` | 0.17 | paired t-test |
+| `preset_vs_w.stepsahead.ref` | 0.78 | stage_a, same seeds |
+| `preset_vs_w.stepsahead.d` | \ensuremath{-}0.04 | paired difference |
+| `preset_vs_w.stepsahead.p` | 0.010 | paired t-test |
+| `preset_vs_m.n` | 5 | seeds in the paired comparison |
+| `preset_vs_m.falls.ref` | 0.032 | stage_b_task, same seeds |
+| `preset_vs_m.falls.d` | 0.036 | paired difference |
+| `preset_vs_m.falls.p` | 0.003 | paired t-test |
+| `preset_vs_m.ahead.ref` | 0.68 | stage_b_task, same seeds |
+| `preset_vs_m.ahead.d` | 0.08 | paired difference |
+| `preset_vs_m.ahead.p` | 0.027 | paired t-test |
+| `preset_vs_m.progress.ref` | 3.74 | stage_b_task, same seeds |
+| `preset_vs_m.progress.d` | 0.19 | paired difference |
+| `preset_vs_m.progress.p` | 0.14 | paired t-test |
+| `preset_vs_m.rmse.ref` | 0.239 | stage_b_task, same seeds |
+| `preset_vs_m.rmse.d` | \ensuremath{-}0.018 | paired difference |
+| `preset_vs_m.rmse.p` | 0.18 | paired t-test |
+| `preset_vs_m.cot.ref` | 1.99 | stage_b_task, same seeds |
+| `preset_vs_m.cot.d` | 0.00 | paired difference |
+| `preset_vs_m.cot.p` | 0.99 | paired t-test |
+| `preset_vs_m.power.ref` | 97 | stage_b_task, same seeds |
+| `preset_vs_m.power.d` | 16 | paired difference |
+| `preset_vs_m.power.p` | 0.035 | paired t-test |
+| `preset_vs_m.stairsfalls.ref` | 0.07 | stage_b_task, same seeds |
+| `preset_vs_m.stairsfalls.d` | 0.28 | paired difference |
+| `preset_vs_m.stairsfalls.p` | 0.005 | paired t-test |
+| `preset_vs_m.stairsahead.ref` | 0.17 | stage_b_task, same seeds |
+| `preset_vs_m.stairsahead.d` | 0.19 | paired difference |
+| `preset_vs_m.stairsahead.p` | 0.017 | paired t-test |
+| `preset_vs_m.stepsahead.ref` | 0.57 | stage_b_task, same seeds |
+| `preset_vs_m.stepsahead.d` | 0.17 | paired difference |
+| `preset_vs_m.stepsahead.p` | 0.005 | paired t-test |
+| `noisy.falls.w` | 0.096 | seeds [0, 1, 2, 3, 4] |
+| `noisy.falls.m` | 0.047 |  |
+| `noisy.falls.p` | 0.004 | paired |
+| `noisy.falls.rel` | 51 | % |
+| `noisy.ahead.w` | 0.77 | seeds [0, 1, 2, 3, 4] |
+| `noisy.ahead.m` | 0.65 |  |
+| `noisy.ahead.p` | <0.001 | paired |
+| `noisy.ahead.rel` | 16 | % |
+| `noisy.progress.w` | 4.03 | seeds [0, 1, 2, 3, 4] |
+| `noisy.progress.m` | 3.65 |  |
+| `noisy.progress.p` | <0.001 | paired |
+| `noisy.progress.rel` | 10 | % |
+| `noisy.rmse.w` | 0.238 | seeds [0, 1, 2, 3, 4] |
+| `noisy.rmse.m` | 0.277 |  |
+| `noisy.rmse.p` | 0.016 | paired |
+| `noisy.rmse.rel` | 16 | % |
+| `noisy.cot.w` | 3.01 | seeds [0, 1, 2, 3, 4] |
+| `noisy.cot.m` | 2.43 |  |
+| `noisy.cot.p` | 0.003 | paired |
+| `noisy.cot.rel` | 19 | % |
+| `noisy.power.w` | 179 | seeds [0, 1, 2, 3, 4] |
+| `noisy.power.m` | 125 |  |
+| `noisy.power.p` | <0.001 | paired |
+| `noisy.power.rel` | 30 | % |
+| `noisy.stairsfalls.w` | 0.48 | seeds [0, 1, 2, 3, 4] |
+| `noisy.stairsfalls.m` | 0.16 |  |
+| `noisy.stairsfalls.p` | 0.003 | paired |
+| `noisy.stairsfalls.rel` | 67 | % |
+| `noisy.stairsahead.w` | 0.36 | seeds [0, 1, 2, 3, 4] |
+| `noisy.stairsahead.m` | 0.07 |  |
+| `noisy.stairsahead.p` | <0.001 | paired |
+| `noisy.stairsahead.rel` | 82 | % |
+| `noisy.stepsahead.w` | 0.77 | seeds [0, 1, 2, 3, 4] |
+| `noisy.stepsahead.m` | 0.55 |  |
+| `noisy.stepsahead.p` | 0.001 | paired |
+| `noisy.stepsahead.rel` | 28 | % |
+| `kept.fixedmgr20.cot` | 96 | % of the 20x manager's CoT reduction |
+| `kept.fixedmgr.falls` | 101 | % of the manager's effect |
+| `kept.fixedmgr.cot` | 108 | % of the manager's effect |
+| `kept.fixedmgr.stairsfalls` | 93 | % of the manager's effect |
+| `kept.flatscan.falls` | 104 | % of the manager's effect |
+| `kept.flatscan.cot` | 91 | % of the manager's effect |
+| `kept.flatscan.stairsfalls` | 88 | % of the manager's effect |
+| `kept.blindstrict.falls` | 118 | % of the manager's effect |
+| `kept.blindstrict.cot` | 106 | % of the manager's effect |
+| `kept.blindstrict.stairsfalls` | 105 | % of the manager's effect |
+| `kept.preset.falls` | 24 | % of the manager's effect |
+| `kept.preset.cot` | 100 | % of the manager's effect |
+| `kept.preset.stairsfalls` | 21 | % of the manager's effect |
+| `ep.fixedmgr.s0.fell.abl` | 0.03 | episode mean, ablation |
+| `ep.fixedmgr.s0.fell.ref` | 0.02 | episode mean, reference |
+| `ep.fixedmgr.s0.fell.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s0.fell.n01` | 7 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s0.fell.n10` | 6 | episodes where only the reference has it |
+| `ep.fixedmgr.s0.ahead_stairs.abl` | 0.19 | episode mean, ablation |
+| `ep.fixedmgr.s0.ahead_stairs.ref` | 0.17 | episode mean, reference |
+| `ep.fixedmgr.s0.ahead_stairs.p` | 0.25 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s0.ahead_stairs.n01` | 3 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s0.ahead_stairs.n10` | 0 | episodes where only the reference has it |
+| `ep.fixedmgr.s0.fell_stairs.abl` | 0.06 | episode mean, ablation |
+| `ep.fixedmgr.s0.fell_stairs.ref` | 0.03 | episode mean, reference |
+| `ep.fixedmgr.s0.fell_stairs.p` | 0.51 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s0.fell_stairs.n01` | 6 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s0.fell_stairs.n10` | 3 | episodes where only the reference has it |
+| `ep.fixedmgr.s0.cot_bothok.abl` | 1.78 | episode mean, ablation |
+| `ep.fixedmgr.s0.cot_bothok.ref` | 1.89 | episode mean, reference |
+| `ep.fixedmgr.s0.cot_bothok.p` | 0.11 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s1.fell.abl` | 0.02 | episode mean, ablation |
+| `ep.fixedmgr.s1.fell.ref` | 0.02 | episode mean, reference |
+| `ep.fixedmgr.s1.fell.p` | 0.73 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s1.fell.n01` | 3 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s1.fell.n10` | 5 | episodes where only the reference has it |
+| `ep.fixedmgr.s1.ahead_stairs.abl` | 0.26 | episode mean, ablation |
+| `ep.fixedmgr.s1.ahead_stairs.ref` | 0.16 | episode mean, reference |
+| `ep.fixedmgr.s1.ahead_stairs.p` | 0.002 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s1.ahead_stairs.n01` | 13 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s1.ahead_stairs.n10` | 1 | episodes where only the reference has it |
+| `ep.fixedmgr.s1.fell_stairs.abl` | 0.01 | episode mean, ablation |
+| `ep.fixedmgr.s1.fell_stairs.ref` | 0.00 | episode mean, reference |
+| `ep.fixedmgr.s1.fell_stairs.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s1.fell_stairs.n01` | 1 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s1.fell_stairs.n10` | 0 | episodes where only the reference has it |
+| `ep.fixedmgr.s1.cot_bothok.abl` | 2.09 | episode mean, ablation |
+| `ep.fixedmgr.s1.cot_bothok.ref` | 2.08 | episode mean, reference |
+| `ep.fixedmgr.s1.cot_bothok.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s2.fell.abl` | 0.04 | episode mean, ablation |
+| `ep.fixedmgr.s2.fell.ref` | 0.03 | episode mean, reference |
+| `ep.fixedmgr.s2.fell.p` | 0.36 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s2.fell.n01` | 12 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s2.fell.n10` | 7 | episodes where only the reference has it |
+| `ep.fixedmgr.s2.ahead_stairs.abl` | 0.17 | episode mean, ablation |
+| `ep.fixedmgr.s2.ahead_stairs.ref` | 0.33 | episode mean, reference |
+| `ep.fixedmgr.s2.ahead_stairs.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s2.ahead_stairs.n01` | 0 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s2.ahead_stairs.n10` | 19 | episodes where only the reference has it |
+| `ep.fixedmgr.s2.fell_stairs.abl` | 0.09 | episode mean, ablation |
+| `ep.fixedmgr.s2.fell_stairs.ref` | 0.04 | episode mean, reference |
+| `ep.fixedmgr.s2.fell_stairs.p` | 0.15 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s2.fell_stairs.n01` | 9 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s2.fell_stairs.n10` | 3 | episodes where only the reference has it |
+| `ep.fixedmgr.s2.cot_bothok.abl` | 2.09 | episode mean, ablation |
+| `ep.fixedmgr.s2.cot_bothok.ref` | 2.10 | episode mean, reference |
+| `ep.fixedmgr.s2.cot_bothok.p` | 0.002 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s3.fell.abl` | 0.04 | episode mean, ablation |
+| `ep.fixedmgr.s3.fell.ref` | 0.04 | episode mean, reference |
+| `ep.fixedmgr.s3.fell.p` | 0.84 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s3.fell.n01` | 11 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s3.fell.n10` | 13 | episodes where only the reference has it |
+| `ep.fixedmgr.s3.ahead_stairs.abl` | 0.08 | episode mean, ablation |
+| `ep.fixedmgr.s3.ahead_stairs.ref` | 0.17 | episode mean, reference |
+| `ep.fixedmgr.s3.ahead_stairs.p` | 0.002 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s3.ahead_stairs.n01` | 0 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s3.ahead_stairs.n10` | 10 | episodes where only the reference has it |
+| `ep.fixedmgr.s3.fell_stairs.abl` | 0.05 | episode mean, ablation |
+| `ep.fixedmgr.s3.fell_stairs.ref` | 0.08 | episode mean, reference |
+| `ep.fixedmgr.s3.fell_stairs.p` | 0.34 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s3.fell_stairs.n01` | 3 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s3.fell_stairs.n10` | 7 | episodes where only the reference has it |
+| `ep.fixedmgr.s3.cot_bothok.abl` | 1.93 | episode mean, ablation |
+| `ep.fixedmgr.s3.cot_bothok.ref` | 1.94 | episode mean, reference |
+| `ep.fixedmgr.s3.cot_bothok.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s4.fell.abl` | 0.03 | episode mean, ablation |
+| `ep.fixedmgr.s4.fell.ref` | 0.03 | episode mean, reference |
+| `ep.fixedmgr.s4.fell.p` | 0.55 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s4.fell.n01` | 4 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s4.fell.n10` | 7 | episodes where only the reference has it |
+| `ep.fixedmgr.s4.ahead_stairs.abl` | 0.08 | episode mean, ablation |
+| `ep.fixedmgr.s4.ahead_stairs.ref` | 0.06 | episode mean, reference |
+| `ep.fixedmgr.s4.ahead_stairs.p` | 0.51 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s4.ahead_stairs.n01` | 6 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s4.ahead_stairs.n10` | 3 | episodes where only the reference has it |
+| `ep.fixedmgr.s4.fell_stairs.abl` | 0.03 | episode mean, ablation |
+| `ep.fixedmgr.s4.fell_stairs.ref` | 0.01 | episode mean, reference |
+| `ep.fixedmgr.s4.fell_stairs.p` | 0.50 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.fixedmgr.s4.fell_stairs.n01` | 2 | episodes where only the ablation has the outcome |
+| `ep.fixedmgr.s4.fell_stairs.n10` | 0 | episodes where only the reference has it |
+| `ep.fixedmgr.s4.cot_bothok.abl` | 1.72 | episode mean, ablation |
+| `ep.fixedmgr.s4.cot_bothok.ref` | 1.81 | episode mean, reference |
+| `ep.fixedmgr.s4.cot_bothok.p` | 0.86 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s0.fell.abl` | 0.02 | episode mean, ablation |
+| `ep.blindstrict.s0.fell.ref` | 0.02 | episode mean, reference |
+| `ep.blindstrict.s0.fell.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s0.fell.n01` | 4 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s0.fell.n10` | 5 | episodes where only the reference has it |
+| `ep.blindstrict.s0.ahead_stairs.abl` | 0.18 | episode mean, ablation |
+| `ep.blindstrict.s0.ahead_stairs.ref` | 0.17 | episode mean, reference |
+| `ep.blindstrict.s0.ahead_stairs.p` | 0.50 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s0.ahead_stairs.n01` | 2 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s0.ahead_stairs.n10` | 0 | episodes where only the reference has it |
+| `ep.blindstrict.s0.fell_stairs.abl` | 0.03 | episode mean, ablation |
+| `ep.blindstrict.s0.fell_stairs.ref` | 0.03 | episode mean, reference |
+| `ep.blindstrict.s0.fell_stairs.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s0.fell_stairs.n01` | 3 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s0.fell_stairs.n10` | 3 | episodes where only the reference has it |
+| `ep.blindstrict.s0.cot_bothok.abl` | 1.68 | episode mean, ablation |
+| `ep.blindstrict.s0.cot_bothok.ref` | 1.90 | episode mean, reference |
+| `ep.blindstrict.s0.cot_bothok.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s1.fell.abl` | 0.02 | episode mean, ablation |
+| `ep.blindstrict.s1.fell.ref` | 0.02 | episode mean, reference |
+| `ep.blindstrict.s1.fell.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s1.fell.n01` | 4 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s1.fell.n10` | 4 | episodes where only the reference has it |
+| `ep.blindstrict.s1.ahead_stairs.abl` | 0.45 | episode mean, ablation |
+| `ep.blindstrict.s1.ahead_stairs.ref` | 0.16 | episode mean, reference |
+| `ep.blindstrict.s1.ahead_stairs.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s1.ahead_stairs.n01` | 35 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s1.ahead_stairs.n10` | 0 | episodes where only the reference has it |
+| `ep.blindstrict.s1.fell_stairs.abl` | 0.00 | episode mean, ablation |
+| `ep.blindstrict.s1.fell_stairs.ref` | 0.00 | episode mean, reference |
+| `ep.blindstrict.s1.fell_stairs.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s1.fell_stairs.n01` | 0 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s1.fell_stairs.n10` | 0 | episodes where only the reference has it |
+| `ep.blindstrict.s1.cot_bothok.abl` | 2.45 | episode mean, ablation |
+| `ep.blindstrict.s1.cot_bothok.ref` | 2.07 | episode mean, reference |
+| `ep.blindstrict.s1.cot_bothok.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s2.fell.abl` | 0.03 | episode mean, ablation |
+| `ep.blindstrict.s2.fell.ref` | 0.03 | episode mean, reference |
+| `ep.blindstrict.s2.fell.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s2.fell.n01` | 10 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s2.fell.n10` | 9 | episodes where only the reference has it |
+| `ep.blindstrict.s2.ahead_stairs.abl` | 0.17 | episode mean, ablation |
+| `ep.blindstrict.s2.ahead_stairs.ref` | 0.33 | episode mean, reference |
+| `ep.blindstrict.s2.ahead_stairs.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s2.ahead_stairs.n01` | 0 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s2.ahead_stairs.n10` | 19 | episodes where only the reference has it |
+| `ep.blindstrict.s2.fell_stairs.abl` | 0.08 | episode mean, ablation |
+| `ep.blindstrict.s2.fell_stairs.ref` | 0.04 | episode mean, reference |
+| `ep.blindstrict.s2.fell_stairs.p` | 0.18 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s2.fell_stairs.n01` | 7 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s2.fell_stairs.n10` | 2 | episodes where only the reference has it |
+| `ep.blindstrict.s2.cot_bothok.abl` | 1.88 | episode mean, ablation |
+| `ep.blindstrict.s2.cot_bothok.ref` | 2.11 | episode mean, reference |
+| `ep.blindstrict.s2.cot_bothok.p` | 0.070 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s3.fell.abl` | 0.02 | episode mean, ablation |
+| `ep.blindstrict.s3.fell.ref` | 0.04 | episode mean, reference |
+| `ep.blindstrict.s3.fell.p` | 0.012 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s3.fell.n01` | 4 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s3.fell.n10` | 16 | episodes where only the reference has it |
+| `ep.blindstrict.s3.ahead_stairs.abl` | 0.15 | episode mean, ablation |
+| `ep.blindstrict.s3.ahead_stairs.ref` | 0.17 | episode mean, reference |
+| `ep.blindstrict.s3.ahead_stairs.p` | 0.50 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s3.ahead_stairs.n01` | 0 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s3.ahead_stairs.n10` | 2 | episodes where only the reference has it |
+| `ep.blindstrict.s3.fell_stairs.abl` | 0.01 | episode mean, ablation |
+| `ep.blindstrict.s3.fell_stairs.ref` | 0.08 | episode mean, reference |
+| `ep.blindstrict.s3.fell_stairs.p` | 0.012 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s3.fell_stairs.n01` | 1 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s3.fell_stairs.n10` | 10 | episodes where only the reference has it |
+| `ep.blindstrict.s3.cot_bothok.abl` | 1.94 | episode mean, ablation |
+| `ep.blindstrict.s3.cot_bothok.ref` | 1.95 | episode mean, reference |
+| `ep.blindstrict.s3.cot_bothok.p` | 0.005 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s4.fell.abl` | 0.02 | episode mean, ablation |
+| `ep.blindstrict.s4.fell.ref` | 0.03 | episode mean, reference |
+| `ep.blindstrict.s4.fell.p` | 0.004 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s4.fell.n01` | 0 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s4.fell.n10` | 9 | episodes where only the reference has it |
+| `ep.blindstrict.s4.ahead_stairs.abl` | 0.00 | episode mean, ablation |
+| `ep.blindstrict.s4.ahead_stairs.ref` | 0.06 | episode mean, reference |
+| `ep.blindstrict.s4.ahead_stairs.p` | 0.016 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s4.ahead_stairs.n01` | 0 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s4.ahead_stairs.n10` | 7 | episodes where only the reference has it |
+| `ep.blindstrict.s4.fell_stairs.abl` | 0.00 | episode mean, ablation |
+| `ep.blindstrict.s4.fell_stairs.ref` | 0.01 | episode mean, reference |
+| `ep.blindstrict.s4.fell_stairs.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s4.fell_stairs.n01` | 0 | episodes where only the ablation has the outcome |
+| `ep.blindstrict.s4.fell_stairs.n10` | 1 | episodes where only the reference has it |
+| `ep.blindstrict.s4.cot_bothok.abl` | 1.69 | episode mean, ablation |
+| `ep.blindstrict.s4.cot_bothok.ref` | 1.84 | episode mean, reference |
+| `ep.blindstrict.s4.cot_bothok.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s0.fell.abl` | 0.03 | episode mean, ablation |
+| `ep.flatscan.s0.fell.ref` | 0.02 | episode mean, reference |
+| `ep.flatscan.s0.fell.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s0.fell.n01` | 8 | episodes where only the ablation has the outcome |
+| `ep.flatscan.s0.fell.n10` | 7 | episodes where only the reference has it |
+| `ep.flatscan.s0.ahead_stairs.abl` | 0.17 | episode mean, ablation |
+| `ep.flatscan.s0.ahead_stairs.ref` | 0.17 | episode mean, reference |
+| `ep.flatscan.s0.ahead_stairs.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s0.ahead_stairs.n01` | 0 | episodes where only the ablation has the outcome |
+| `ep.flatscan.s0.ahead_stairs.n10` | 0 | episodes where only the reference has it |
+| `ep.flatscan.s0.fell_stairs.abl` | 0.04 | episode mean, ablation |
+| `ep.flatscan.s0.fell_stairs.ref` | 0.03 | episode mean, reference |
+| `ep.flatscan.s0.fell_stairs.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s0.fell_stairs.n01` | 5 | episodes where only the ablation has the outcome |
+| `ep.flatscan.s0.fell_stairs.n10` | 4 | episodes where only the reference has it |
+| `ep.flatscan.s0.cot_bothok.abl` | 2.02 | episode mean, ablation |
+| `ep.flatscan.s0.cot_bothok.ref` | 1.88 | episode mean, reference |
+| `ep.flatscan.s0.cot_bothok.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s1.fell.abl` | 0.01 | episode mean, ablation |
+| `ep.flatscan.s1.fell.ref` | 0.02 | episode mean, reference |
+| `ep.flatscan.s1.fell.p` | 0.11 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s1.fell.n01` | 2 | episodes where only the ablation has the outcome |
+| `ep.flatscan.s1.fell.n10` | 8 | episodes where only the reference has it |
+| `ep.flatscan.s1.ahead_stairs.abl` | 0.16 | episode mean, ablation |
+| `ep.flatscan.s1.ahead_stairs.ref` | 0.16 | episode mean, reference |
+| `ep.flatscan.s1.ahead_stairs.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s1.ahead_stairs.n01` | 4 | episodes where only the ablation has the outcome |
+| `ep.flatscan.s1.ahead_stairs.n10` | 4 | episodes where only the reference has it |
+| `ep.flatscan.s1.fell_stairs.abl` | 0.01 | episode mean, ablation |
+| `ep.flatscan.s1.fell_stairs.ref` | 0.00 | episode mean, reference |
+| `ep.flatscan.s1.fell_stairs.p` | 1.00 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s1.fell_stairs.n01` | 1 | episodes where only the ablation has the outcome |
+| `ep.flatscan.s1.fell_stairs.n10` | 0 | episodes where only the reference has it |
+| `ep.flatscan.s1.cot_bothok.abl` | 2.15 | episode mean, ablation |
+| `ep.flatscan.s1.cot_bothok.ref` | 2.08 | episode mean, reference |
+| `ep.flatscan.s1.cot_bothok.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s2.fell.abl` | 0.04 | episode mean, ablation |
+| `ep.flatscan.s2.fell.ref` | 0.03 | episode mean, reference |
+| `ep.flatscan.s2.fell.p` | 0.80 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s2.fell.n01` | 9 | episodes where only the ablation has the outcome |
+| `ep.flatscan.s2.fell.n10` | 7 | episodes where only the reference has it |
+| `ep.flatscan.s2.ahead_stairs.abl` | 0.17 | episode mean, ablation |
+| `ep.flatscan.s2.ahead_stairs.ref` | 0.33 | episode mean, reference |
+| `ep.flatscan.s2.ahead_stairs.p` | <0.001 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s2.ahead_stairs.n01` | 0 | episodes where only the ablation has the outcome |
+| `ep.flatscan.s2.ahead_stairs.n10` | 19 | episodes where only the reference has it |
+| `ep.flatscan.s2.fell_stairs.abl` | 0.09 | episode mean, ablation |
+| `ep.flatscan.s2.fell_stairs.ref` | 0.04 | episode mean, reference |
+| `ep.flatscan.s2.fell_stairs.p` | 0.070 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.flatscan.s2.fell_stairs.n01` | 7 | episodes where only the ablation has the outcome |
+| `ep.flatscan.s2.fell_stairs.n10` | 1 | episodes where only the reference has it |
+| `ep.flatscan.s2.cot_bothok.abl` | 2.08 | episode mean, ablation |
+| `ep.flatscan.s2.cot_bothok.ref` | 2.13 | episode mean, reference |
+| `ep.flatscan.s2.cot_bothok.p` | 0.63 | exact McNemar (binary) or Wilcoxon (CoT) |
+| `ep.blindstrict.s0.cot_bothok.rel` | \ensuremath{-}11 | % change of the CoT vs the manager |
+| `ep.blindstrict.s0.cot_bothok.absrel` | 11 | |% change| of the CoT vs the manager |
+| `ep.fixedmgr.s0.cot_bothok.rel` | \ensuremath{-}6 | % change of the CoT vs the manager |
+| `ep.fixedmgr.s0.cot_bothok.absrel` | 6 | |% change| of the CoT vs the manager |
+| `ep.blindstrict.s1.cot_bothok.rel` | 18 | % change of the CoT vs the manager |
+| `ep.blindstrict.s1.cot_bothok.absrel` | 18 | |% change| of the CoT vs the manager |
+| `ep.fixedmgr.s1.cot_bothok.rel` | 1 | % change of the CoT vs the manager |
+| `ep.fixedmgr.s1.cot_bothok.absrel` | 1 | |% change| of the CoT vs the manager |
+| `ep.blindstrict.s2.cot_bothok.rel` | \ensuremath{-}11 | % change of the CoT vs the manager |
+| `ep.blindstrict.s2.cot_bothok.absrel` | 11 | |% change| of the CoT vs the manager |
+| `ep.fixedmgr.s2.cot_bothok.rel` | 0 | % change of the CoT vs the manager |
+| `ep.fixedmgr.s2.cot_bothok.absrel` | 0 | |% change| of the CoT vs the manager |
+| `ep.blindstrict.s3.cot_bothok.rel` | \ensuremath{-}1 | % change of the CoT vs the manager |
+| `ep.blindstrict.s3.cot_bothok.absrel` | 1 | |% change| of the CoT vs the manager |
+| `ep.fixedmgr.s3.cot_bothok.rel` | \ensuremath{-}1 | % change of the CoT vs the manager |
+| `ep.fixedmgr.s3.cot_bothok.absrel` | 1 | |% change| of the CoT vs the manager |
+| `ep.blindstrict.s4.cot_bothok.rel` | \ensuremath{-}8 | % change of the CoT vs the manager |
+| `ep.blindstrict.s4.cot_bothok.absrel` | 8 | |% change| of the CoT vs the manager |
+| `ep.fixedmgr.s4.cot_bothok.rel` | \ensuremath{-}5 | % change of the CoT vs the manager |
+| `ep.fixedmgr.s4.cot_bothok.absrel` | 5 | |% change| of the CoT vs the manager |
+| `epb.nseeds` | 5 | managers in the per-seed table |
+| `epb.ntests` | 30 | tests in the per-seed table (Holm family) |
+| `epb.n.any` | 4 | managers whose stair crossing or falls change when blinded (p<0.05, uncorrected): seeds [1, 2, 3, 4] |
+| `epb.n.any.holm` | 2 | same after Holm over the table: seeds [1, 2] |
+| `ep.blindstrict.s1.cot_bothok.pholm` | <0.001 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s0.cot_bothok.pholm` | <0.001 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s1.ahead_stairs.pholm` | <0.001 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s1.cot_bothok.pholm` | <0.001 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s4.cot_bothok.pholm` | <0.001 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s3.cot_bothok.pholm` | <0.001 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s2.ahead_stairs.pholm` | <0.001 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s2.ahead_stairs.pholm` | <0.001 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s2.cot_bothok.pholm` | 0.036 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s1.ahead_stairs.pholm` | 0.038 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s3.ahead_stairs.pholm` | 0.039 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s3.cot_bothok.pholm` | 0.10 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s3.fell_stairs.pholm` | 0.21 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s4.ahead_stairs.pholm` | 0.27 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s2.cot_bothok.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s0.cot_bothok.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s2.fell_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s2.fell_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s0.ahead_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s3.fell_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s0.ahead_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s3.ahead_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s4.fell_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s0.fell_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s4.ahead_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s4.cot_bothok.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s0.fell_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s1.fell_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.fixedmgr.s1.fell_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `ep.blindstrict.s4.fell_stairs.pholm` | 1.00 | Holm-adjusted over the per-seed table |
+| `main.cotbothok.s0` | \ensuremath{-}31 | % change, episodes where neither fell |
+| `main.cotbothok.s1` | \ensuremath{-}19 | % change, episodes where neither fell |
+| `main.cotbothok.s2` | \ensuremath{-}26 | % change, episodes where neither fell |
+| `main.cotbothok.s3` | \ensuremath{-}31 | % change, episodes where neither fell |
+| `main.cotbothok.s4` | \ensuremath{-}33 | % change, episodes where neither fell |
+| `main.cotbothok.lo` | 19 | % lower, smallest reduction over seeds |
+| `main.cotbothok.hi` | 33 | % lower, largest reduction over seeds |
+| `main.cotbothok.allneg` | yes | manager cheaper in every seed |
+| `straight.mgr.circling.n` | 1 | managers with straightness < 0.5: seeds [3] |
+| `straight.mgr.circling.seed` | 3 |  |
+| `straight.mgr.circling.val` | 0.10 | straightness of the circling manager(s) |
+| `straight.mgr.circling.aheadnohold` | 0.03 | reached ahead without the hold |
+| `straight.mgr.others.min` | 0.95 | other managers, seeds [0, 1, 2, 4] |
+| `straight.mgr.others.max` | 0.98 |  |
+| `straight.mgr.others.n` | 4 |  |
+| `straight.mgr.others.better` | 3 | of them straighter than their worker |
+| `straight.wrk.min` | 0.69 | workers, all seeds |
+| `straight.wrk.max` | 0.99 |  |
+| `main3.straight.a` | 0.91 | stage_a.straight_flat, seeds [0, 1, 2] |
+| `main3.straight.b` | 0.97 | stage_b_task.straight_flat, seeds [0, 1, 2] |
+| `main3.straight.d` | 0.06 | paired mean difference b - a |
+| `main3.straight.dci` | 0.20 | t-based 95% half-width of the difference |
+| `main3.straight.p` | 0.34 | paired t-test, two-sided |
+| `main3.straight.n` | 3 | seed pairs |
+| `main3.straight.rel` | 6 | |relative change| in % of a |
+| `main3.ahead.a` | 0.76 | stage_a.hold_crossed_fwd, seeds [0, 1, 2] |
+| `main3.ahead.b` | 0.70 | stage_b_task.hold_crossed_fwd, seeds [0, 1, 2] |
+| `main3.ahead.d` | \ensuremath{-}0.06 | paired mean difference b - a |
+| `main3.ahead.dci` | 0.16 | t-based 95% half-width of the difference |
+| `main3.ahead.p` | 0.25 | paired t-test, two-sided |
+| `main3.ahead.n` | 3 | seed pairs |
+| `main3.ahead.rel` | 8 | |relative change| in % of a |
+| `stones.tg.falls.min` | 98 | % of episodes, lowest TG-based condition (e1_worker_only) |
+| `stones.tg.falls.max` | 100 | % of episodes, highest |
+| `main.falls.a.pct` | 7.9 | % of episodes |
+| `main.falls.b.pct` | 3.2 | % of episodes |
+| `main.falls.d.pp` | 4.7 | percentage points |
+| `mgr0.cot.dmin` | \ensuremath{-}0.77 | most negative per-seed difference |
+| `mgr0.cot.dmax` | 0.63 | most positive per-seed difference |
+| `holdpow.stage_a.s012` | 154 | W, seeds 0-2 |
+| `post.m0m1.a` | 2.58 | stage_b_task_energy0x.hold_cot, seeds [0, 1, 2] |
+| `post.m0m1.b` | 2.06 | stage_b_task.hold_cot, seeds [0, 1, 2] |
+| `post.m0m1.d` | \ensuremath{-}0.52 | paired mean difference b - a |
+| `post.m0m1.dci` | 1.30 | t-based 95% half-width of the difference |
+| `post.m0m1.p` | 0.23 | paired t-test, two-sided |
+| `post.m0m1.n` | 3 | seed pairs |
+| `post.m0m1.rel` | 20 | |relative change| in % of a |
+| `post.m0m1.nlower` | 2 | seeds in which 1x is cheaper than 0x |
+| `post.w0w1.cot.a` | 3.14 | e3_energy_0x.hold_cot |
+| `post.w0w1.cot.b` | 2.58 | stage_a.hold_cot |
+| `post.w0w1.cot.p` | 0.003 | Welch t-test, two-sided |
+| `post.w0w1.cot.rel` | 18 | % lower at 1x |
+| `post.m1m20.a` | 2.06 | stage_b_task.hold_cot, seeds [0, 1, 2] |
+| `post.m1m20.b` | 1.31 | stage_b_task_energy20x.hold_cot, seeds [0, 1, 2] |
+| `post.m1m20.d` | \ensuremath{-}0.75 | paired mean difference b - a |
+| `post.m1m20.dci` | 0.18 | t-based 95% half-width of the difference |
+| `post.m1m20.p` | 0.003 | paired t-test, two-sided |
+| `post.m1m20.n` | 3 | seed pairs |
+| `post.m1m20.rel` | 36 | |relative change| in % of a |
+| `post.share.a` | 2.66 | e3_energy_10x.hold_cot |
+| `post.share.b` | 1.31 | stage_b_task_energy20x.hold_cot |
+| `post.share.p` | <0.001 | Welch t-test, two-sided |
+| `spd.fixed.falls` | 0.007 | speed sweep, seeds [0, 1, 2, 3, 4] |
+| `spd.fixed.rmse` | 0.140 | speed sweep, seeds [0, 1, 2, 3, 4] |
+| `spd.fixed.cot` | 1.39 | speed sweep, seeds [0, 1, 2, 3, 4] |
+| `spd.manager.falls` | 0.000 | speed sweep, seeds [0, 1, 2, 3, 4] |
+| `spd.manager.rmse` | 0.137 | speed sweep, seeds [0, 1, 2, 3, 4] |
+| `spd.manager.cot` | 1.44 | speed sweep, seeds [0, 1, 2, 3, 4] |
+| `spd.worker.falls` | 0.000 | speed sweep, seeds [0, 1, 2, 3, 4] |
+| `spd.worker.rmse` | 0.115 | speed sweep, seeds [0, 1, 2, 3, 4] |
+| `spd.worker.cot` | 2.33 | speed sweep, seeds [0, 1, 2, 3, 4] |
+| `spd.fixed_vs_m.rmse.p` | 0.33 | paired |
+| `spd.fixed_vs_m.cot.p` | 0.66 | paired |
+| `mspeed.s0.freq.lo` | 3.00 | Hz at 0.2 m/s |
+| `mspeed.s0.freq.hi` | 3.10 | Hz at 1.0 m/s |
+| `mspeed.s0.swing.lo` | 4.3 | cm at 0.2 m/s |
+| `mspeed.s0.swing.hi` | 5.8 | cm at 1.0 m/s |
+| `mspeed.s1.freq.lo` | 3.11 | Hz at 0.2 m/s |
+| `mspeed.s1.freq.hi` | 2.97 | Hz at 1.0 m/s |
+| `mspeed.s1.swing.lo` | 7.0 | cm at 0.2 m/s |
+| `mspeed.s1.swing.hi` | 11.7 | cm at 1.0 m/s |
+| `mspeed.s2.freq.lo` | 3.14 | Hz at 0.2 m/s |
+| `mspeed.s2.freq.hi` | 3.40 | Hz at 1.0 m/s |
+| `mspeed.s2.swing.lo` | 4.0 | cm at 0.2 m/s |
+| `mspeed.s2.swing.hi` | 4.1 | cm at 1.0 m/s |
+| `mspeed.s3.freq.lo` | 3.17 | Hz at 0.2 m/s |
+| `mspeed.s3.freq.hi` | 3.03 | Hz at 1.0 m/s |
+| `mspeed.s3.swing.lo` | 4.3 | cm at 0.2 m/s |
+| `mspeed.s3.swing.hi` | 7.5 | cm at 1.0 m/s |
+| `mspeed.s4.freq.lo` | 3.25 | Hz at 0.2 m/s |
+| `mspeed.s4.freq.hi` | 3.08 | Hz at 1.0 m/s |
+| `mspeed.s4.swing.lo` | 4.0 | cm at 0.2 m/s |
+| `mspeed.s4.swing.hi` | 4.4 | cm at 1.0 m/s |
+| `msg.stage_b_task_energy20x_seed0.swing` | 4.1 | cm |
+| `msg.stage_b_task_energy20x_seed0.freq` | 2.25 | Hz |
+| `msg.stage_b_task_energy20x_seed0.stride` | 0.80 |  |
+| `msg.stage_b_task_energy20x_seed0.body` | \ensuremath{-}5.0 | cm from nominal |
+| `msg.stage_b_task_energy20x_seed1.swing` | 4.0 | cm |
+| `msg.stage_b_task_energy20x_seed1.freq` | 2.35 | Hz |
+| `msg.stage_b_task_energy20x_seed1.stride` | 0.78 |  |
+| `msg.stage_b_task_energy20x_seed1.body` | \ensuremath{-}5.0 | cm from nominal |
+| `msg.stage_b_task_energy20x_seed2.swing` | 4.0 | cm |
+| `msg.stage_b_task_energy20x_seed2.freq` | 2.71 | Hz |
+| `msg.stage_b_task_energy20x_seed2.stride` | 0.83 |  |
+| `msg.stage_b_task_energy20x_seed2.body` | \ensuremath{-}4.9 | cm from nominal |
+| `msg.stage_b_task_seed0.swing` | 5.1 | cm |
+| `msg.stage_b_task_seed0.freq` | 2.98 | Hz |
+| `msg.stage_b_task_seed0.stride` | 1.12 |  |
+| `msg.stage_b_task_seed0.body` | \ensuremath{-}4.9 | cm from nominal |
+| `msg.stage_b_task_seed1.swing` | 6.6 | cm |
+| `msg.stage_b_task_seed1.freq` | 3.23 | Hz |
+| `msg.stage_b_task_seed1.stride` | 1.02 |  |
+| `msg.stage_b_task_seed1.body` | \ensuremath{-}5.0 | cm from nominal |
+| `msg.stage_b_task_seed2.swing` | 4.7 | cm |
+| `msg.stage_b_task_seed2.freq` | 3.33 | Hz |
+| `msg.stage_b_task_seed2.stride` | 1.09 |  |
+| `msg.stage_b_task_seed2.body` | \ensuremath{-}4.9 | cm from nominal |
+| `msg.stage_b_task_seed3.swing` | 5.5 | cm |
+| `msg.stage_b_task_seed3.freq` | 2.93 | Hz |
+| `msg.stage_b_task_seed3.stride` | 1.03 |  |
+| `msg.stage_b_task_seed3.body` | \ensuremath{-}5.0 | cm from nominal |
+| `msg.stage_b_task_seed4.swing` | 4.8 | cm |
+| `msg.stage_b_task_seed4.freq` | 3.23 | Hz |
+| `msg.stage_b_task_seed4.stride` | 1.00 |  |
+| `msg.stage_b_task_seed4.body` | \ensuremath{-}4.6 | cm from nominal |
+| `msg.default.swing.min` | 4.7 | cm, default managers (5 seeds) |
+| `msg.default.swing.max` | 6.6 | cm, default managers |

@@ -9,16 +9,18 @@
 
 This repository contains the code, configurations, evaluation data and analysis scripts for the paper
 
-> **Hierarchical residual reinforcement learning for quadruped locomotion on uneven terrain: a controlled multi-seed study.**
+> **What does a learned gait-parameter manager add? A controlled simulation study of hierarchical residual reinforcement learning for quadruped locomotion.**
 > Amirhosein Zarabadipour and Majid Sadedel, Tarbiat Modares University. *Manuscript in preparation.*
 
-Trained policies for all 45 runs are attached to the [releases](../../releases) of this repository.
+Trained policies for all 49 runs are attached to the [releases](../../releases) of this repository.
 
 | Rough ground | Steps | Stairs | Stepping stones (fails) |
 |:---:|:---:|:---:|:---:|
 | ![](media/manager_rough.gif) | ![](media/manager_steps.gif) | ![](media/manager_stairs.gif) | ![](media/manager_stones.gif) |
 
 *The manager + worker hierarchy (seed 0) at terrain level 3. The caption shows the gait parameters the manager chooses in real time.*
+
+**Video:** [two-minute overview](media/supplementary_video.mp4) (six terrains, the energy term in the manager's reward, the end-to-end baseline, and the failure cases). All evaluation clips are in [`media/videos/`](media/videos).
 
 ---
 
@@ -41,11 +43,11 @@ Training is staged: the worker learns first against randomly sampled subgoals (S
 
 From a controlled matrix of 15 conditions × 3 seeds (45 training runs), plus 2 more seeds for the main comparison, all evaluated by the same scripts with seed-level statistics:
 
-- **The manager makes its worker safer and cheaper.** Falls drop from 0.077 to 0.027 (−65 %, paired *p* = 0.008) and the cost of transport from 2.58 to 2.06 (−20 %, *p* = 0.041), over all terrains except stepping stones.
-- **The energy penalty belongs where the gait parameters are chosen.** In the manager's reward it lowers the cost of transport from 2.45 to 1.24 (weights 0 to 20×). In the worker's reward, raising it beyond the default changes nothing, even at 50×. The saving is paid for in stair climbing.
-- **The manager is a gait-parameter controller, not a gait selector.** Given four gaits, it trots: trot is the gait its worker executes best. It adapts swing height, frequency, stride and posture instead.
-- **The manager needs a task-level reward.** With the worker's motion-shaping penalties kept in its reward, it learned to stop in front of stairs.
-- **The trajectory generator is worth keeping.** An end-to-end policy (no generator, 50 M steps) uses about 3× the energy (cost of transport 7.42 vs 2.58). Joint fine-tuning (Stage C) and the hand-designed difficulty ladder bring no measurable benefit; the terrain curriculum does.
+- **The manager makes its worker safer and cheaper.** Relative to the same worker on a mid-range trot, falls drop from 7.9 % to 3.2 % of the episodes (paired *p* < 0.001, 5 seeds), mostly through caution on high stairs, and the mechanical cost of transport drops from 2.62 to 1.99 (−24 %, *p* = 0.002), over all terrains except stepping stones. It pays for this with fewer far-edge crossings (0.68 vs 0.77).
+- **But the manager is mainly a gait tuner, not an adaptive controller.** The same worker with one fixed subgoal, equal to its manager's average choice, keeps most of both gains (falls 0.031 vs 0.032 for the manager, cost of transport 1.94 vs 1.99). Not any constant gait does: the gait library's preset trot has the same cost of transport (1.99) but falls in 0.068 of the episodes. A blinded manager keeps the gains on average, although individual managers use their terrain view on stairs, each in its own way.
+- **Beyond its default weight, the energy penalty works only where the gait parameters are chosen** (exploratory comparisons). Raising its weight from 1× to 20× in the manager's reward lowers the cost of transport by a further 36 % (2.06 → 1.31), at a cost in tracking and stair climbing. In the worker's reward the default weight helps (18 % below no penalty), but more brings no further reduction in the cost of transport, even at 50×.
+- **The manager almost always trots,** the gait its worker executes best.
+- **The trajectory generator is worth keeping.** Our end-to-end baseline (no generator, 50 M steps) uses about 3× the energy (cost of transport 7.42 vs 2.58). Fine-tuning the worker under the manager brings no benefit of practical size.
 - **Limits:** no controller crosses stepping stones, or climbs stairs higher than about 9 cm within 20 s.
 
 <p align="center"><img src="paper/figures/fig_energy.png" width="95%"></p>
@@ -113,6 +115,7 @@ All evaluation data are in `results/`, so the numbers and figures can be regener
 python results/matrix/analyze.py          # per-run and per-condition tables from the evaluation CSVs
 python paper/scripts/paper_stats.py       # every number in the paper -> paper/generated/
 python paper/scripts/paper_figures.py     # every figure in the paper -> paper/figures/
+python paper/scripts/check_claims.py      # tests the paper's qualitative statements against those numbers
 ```
 
 To regenerate the evaluation data from the trained policies:
@@ -122,9 +125,13 @@ python scripts/eval_matrix.py --matrix runs/matrix --out results/matrix/eval    
 python experiments/2026-12_t12/exit_side.py --terrains flat rough slope stairs steps stones --out results/matrix/exit_side.csv
 python experiments/2026-12_t12/heading_hold.py --gain 0.5 --out-dir results/matrix/eval_hold    # terrain sweep with heading hold
 python experiments/2026-12_paper/robustness.py --out-dir results/paper/robustness               # disturbance tests
+python experiments/2026-12_paper/ablations.py record                                             # each manager's average subgoal (non-test episodes)
+python experiments/2026-12_paper/ablations.py fixedmgr fixedmgr20 preset blindstrict flatscan noisy fixedspeed
 ```
 
-**Evaluation protocol.** Deterministic policies, randomisation off, the same episode seeds for every controller, 0.5 m/s forward for 20 s, six terrains × six levels × 20 episodes. Crossing is scored by the *far* edge, and the main results use a *heading hold* (yaw-rate command = clip(0.5 × heading error, ±1 rad/s), as in legged_gym). Without these, a policy that drifts out through the side of the terrain, or turns round on the stairs, counts as a success. The seed is the unit of analysis: paired *t*-tests between a manager and the worker it was trained on, Welch tests otherwise. See `results/matrix/NOTES.md`.
+Each of these starts many worker processes by default (14, or the number of CPU cores minus a few); each needs about 0.5 GB of memory, so on a machine with 16 GB or less pass `--workers 8` or fewer.
+
+**Evaluation protocol.** Deterministic policies, randomisation off, the same episode seeds for every controller, 0.5 m/s forward for 20 s, six terrains × six levels × 20 episodes. Crossing is scored by the *far* edge, and the main results use a *heading hold* (yaw-rate command = clip(0.5 × heading error, ±1 rad/s), as in legged_gym). Without these, a policy that drifts out through the side of the terrain, or turns round on the stairs, counts as a success. The seed is the unit of analysis: paired *t*-tests between a manager and the worker it was trained on, Welch tests otherwise; because every controller runs the same seeded episodes, individual policies are also compared episode by episode (exact McNemar tests). See `results/matrix/NOTES.md`.
 
 ## Repository layout
 
@@ -162,7 +169,7 @@ If you use this code or data, please cite the paper (citation details will be up
 ```bibtex
 @unpublished{zarabadipour2026hierarchical,
   author = {Zarabadipour, Amirhosein and Sadedel, Majid},
-  title  = {Hierarchical residual reinforcement learning for quadruped locomotion on uneven terrain: a controlled multi-seed study},
+  title  = {What does a learned gait-parameter manager add? A controlled simulation study of hierarchical residual reinforcement learning for quadruped locomotion},
   note   = {Manuscript in preparation},
   year   = {2026}
 }

@@ -14,7 +14,7 @@ license: MIT
 keywords: [quadruped locomotion, hierarchical reinforcement learning, residual reinforcement learning, energy efficiency, PyBullet, Unitree A1]
 preferred-citation:
   type: unpublished
-  title: "Hierarchical residual reinforcement learning for quadruped locomotion on uneven terrain: a controlled multi-seed study"
+  title: "What does a learned gait-parameter manager add? A controlled simulation study of hierarchical residual reinforcement learning for quadruped locomotion"
   authors:
     - family-names: Zarabadipour
       given-names: Amirhosein
