@@ -1,0 +1,22 @@
+# Stage A — train the worker alone against a scripted subgoal randomiser.
+# The reference run: everything else in the matrix is this with one thing changed.
+#
+# The full task, reached by curriculum rather than started at. Four ladders run
+# at once and each answers a different question:
+#
+#   TerrainCurriculum     per-worker, on distance travelled -- how rough a floor
+#   DifficultyCurriculum  global, on survival rate -- which gaits, how wide a
+#                         subgoal, how much domain randomisation
+#   CommandCurriculum     global, on tracking error -- how fast it is asked to go
+#   RewardCurriculum      on total steps -- how hard the penalties bite
+#
+# Starting at the top of all four at once is what made the first four training
+# runs fail: the analytic prior survives that combination for 1.79 s.
+extends: base.yaml
+name: stage_a
+stage: A
+total_steps: 15_000_000
+notes: >
+  Residual joint control over the analytic trajectory generator, all four gaits,
+  every terrain, full domain randomisation -- all reached by curriculum. This is
+  the policy Stage B freezes and optimises the manager against.

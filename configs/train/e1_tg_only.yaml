@@ -1,0 +1,8 @@
+# E1 arm — no learned layer at all: the analytic generator alone.
+# Not trained; evaluated. Present as a config so the baseline is measured through
+# exactly the same code path as everything it is compared against, rather than
+# through a separate script that might differ in some detail nobody checked.
+extends: stage_a.yaml
+name: e1_tg_only
+total_steps: 0
+notes: "Baseline: action is always zero. Evaluate, do not train."

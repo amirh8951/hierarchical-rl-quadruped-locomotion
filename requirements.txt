@@ -1,0 +1,12 @@
+# Runtime dependencies. Install with:
+#     pip install -r requirements.txt
+#
+# Python 3.10+ (developed and tested on 3.12.3).
+#
+# Deliberately small. Everything up to and including the environment layer runs
+# on these four; nothing here needs a GPU, a display, or a compiler.
+
+numpy>=1.24
+pybullet==3.2.7
+gymnasium>=1.0
+PyYAML>=6.0

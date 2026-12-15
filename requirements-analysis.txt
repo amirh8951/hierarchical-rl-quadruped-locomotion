@@ -1,0 +1,5 @@
+# Analysis only: scripts/compare_runs.py, scripts/eval_sweep.py summaries,
+# experiments/*/make_figures.py. Not needed to train.
+pandas>=2.0
+matplotlib>=3.7
+scipy>=1.10

@@ -1,0 +1,12 @@
+# E3 — energy weight sweep, 50x the default. Added 2026-12-04 after the 5 M
+# pilots (results/pilots_energy/NOTES.md): even 50x does not slow the worker's
+# curriculum (rung 11.2 at 5 M, as 1x) and it draws 10 % less power on trot at
+# 0.5 m/s, so the sweep reaches the range where the weight starts to matter.
+# One key differs from stage_a.
+extends: stage_a.yaml
+name: e3_energy_50x
+total_steps: 15_000_000
+notes: "Energy weight = 50 x default (2.0e-4)."
+env:
+  reward_weights:
+    energy: 0.01

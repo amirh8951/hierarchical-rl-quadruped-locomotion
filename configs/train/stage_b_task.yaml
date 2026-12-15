@@ -1,0 +1,36 @@
+# Stage B with the manager reward the design specifies (PROJECT_GUIDE section 9,
+# Phase 2: "tracking, energy, orientation, collision, termination and alive stay
+# on"). stage_b.yaml zeroed only the three worker-only terms and so kept ten more
+# of the worker's motion-shaping terms in the manager's reward.
+#
+# Why it matters (results/stage_b/NOTES.md): the stage_b manager stops at the
+# foot of stairs from level 3 up (0.6 m in 20 s at L4, where the worker on
+# fixed trot climbs 3.7 m). Measured per second on stairs L4, climbing costs
+# ~1.3 reward/s in exactly these ten terms (stumble, joint_limits, lin_vel_z,
+# ang_vel_xy, joint_accel, ...), more than the whole tracking reward; falls cost
+# 0.05/s. Climbing a staircase *requires* vertical body speed, pitch rate and
+# toe contact with stair edges, so for the manager these terms penalise the
+# task itself. The worker, frozen, keeps the behaviour they shaped in Stage A.
+extends: stage_b.yaml
+name: stage_b_task
+
+env:
+  reward_weights:
+    # Worker motion shaping, off for the manager (task-level reward only).
+    lin_vel_z: 0.0
+    ang_vel_xy: 0.0
+    base_height: 0.0
+    torque: 0.0
+    joint_accel: 0.0
+    joint_limits: 0.0
+    foot_slip: 0.0
+    foot_clearance: 0.0
+    feet_air_time: 0.0
+    stumble: 0.0
+    # Kept (design): lin_vel_tracking, ang_vel_tracking, orientation, energy,
+    # collision, termination, alive -- at base.yaml's weights.
+
+notes: >
+  Stage B with the task-level manager reward of the design (tracking, energy,
+  orientation, collision, termination, alive); the worker's motion-shaping terms
+  are off. Tests whether the stage_b manager's stall on stairs came from them.

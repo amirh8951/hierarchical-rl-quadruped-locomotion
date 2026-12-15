@@ -1,0 +1,39 @@
+# Stage A0 — the solvable starting point, and a test of whether the learning
+# machinery works at all.
+#
+# Measured with action = 0 (what the policy does at initialisation), 10 s
+# episodes: the full Stage A config survives 1.79 s and falls 6/6, because it
+# throws four independent difficulties at an untrained policy at once. This
+# config is the one combination where the analytic baseline survives a full
+# episode 6/6, so the policy starts from experience it can actually learn from.
+#
+#   training config, as-is                    1.79 s   6/6 fall
+#   flat + trot + nominal + randomisation     8.23 s   2/6 fall
+#   flat + trot + nominal, no randomisation  10.00 s   0/6 fall  <- this
+#
+# The bar: beat the analytic baseline (3.98 m, no falls, CoT 2.50 on flat trot).
+# If it cannot beat doing nothing on the easiest possible task, the problem is
+# the learning setup, not the difficulty schedule.
+extends: stage_a.yaml
+name: stage_a_easy
+total_steps: 3_000_000
+notes: >
+  Flat and mild rough only, walk and trot only, subgoals near nominal, no
+  domain randomisation. Deliberately the easiest solvable version of the task.
+
+env:
+  terrain_kinds: [flat, rough]
+  terrain_levels: 3
+  randomize: false
+  randomization: off
+  obs_noise: false
+  reward_ramp_steps: 1_000_000
+
+subgoal:
+  gaits: [walk, trot]           # pace and gallop fall open-loop; add them later
+  frequency_span: [0.4, 0.6]    # near nominal
+  swing_height_span: [0.4, 0.6]
+  stride_scale: [0.9, 1.1]
+  body_height_delta: [-0.01, 0.01]
+  stance_width_offset: [0.0, 0.0]
+  resample_seconds: 4.0

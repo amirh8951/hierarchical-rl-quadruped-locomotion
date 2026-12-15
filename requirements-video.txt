@@ -1,0 +1,14 @@
+# Optional, for scripts/record.py only.
+#
+# Pillow draws the caption overlay. Video encoding uses the `ffmpeg` binary,
+# not a Python package -- install it from your system package manager:
+#
+#   Ubuntu / Debian   sudo apt install ffmpeg
+#   Fedora            sudo dnf install ffmpeg
+#   macOS             brew install ffmpeg
+#   Windows           winget install ffmpeg
+#
+# Without ffmpeg, record.py still runs and writes numbered PNG frames instead of
+# an MP4, so this is a convenience rather than a requirement.
+
+Pillow>=9.0

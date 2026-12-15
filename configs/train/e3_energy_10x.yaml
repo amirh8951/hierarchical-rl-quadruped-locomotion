@@ -1,0 +1,14 @@
+# E3 — energy weight sweep, 10x the default. Added 2026-12-04: at the default
+# 2.0e-4 the energy term is ~1 % of the worker's reward (0.03/s at ~150 W
+# against up to 2.75/s of tracking and alive; results/energy/NOTES.md), so the
+# original 0-2x sweep may not move energy measurably. The 5 M pilots
+# (results/pilots_energy/NOTES.md): 10x learns as fast as 1x (rung 11.3 vs 11.2
+# at 5 M) and draws 5 % less power on trot at 0.5 m/s.
+# One key differs from stage_a.
+extends: stage_a.yaml
+name: e3_energy_10x
+total_steps: 15_000_000
+notes: "Energy weight = 10 x default (2.0e-4)."
+env:
+  reward_weights:
+    energy: 0.002

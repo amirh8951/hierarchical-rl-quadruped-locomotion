@@ -1,0 +1,55 @@
+# Stage B -- train the manager over the FROZEN Stage A v2 worker (AI_TASKS T10).
+# Design (fixed): docs/handoff/PROJECT_GUIDE.md section 9, Phase 2; the env is
+# quadruped/envs/manager_env.py. Every 5 control steps (10 Hz) the manager picks
+# a gait and six subgoal parameters; the worker, loaded from `worker_run` and
+# never trained again, executes them.
+#
+# The env settings are base.yaml's, i.e. the worker's own (its observation must
+# match: ManagerEnv refuses a worker trained on a different one). ManagerEnv
+# itself turns the base height scan on and zeroes the three worker-only reward
+# terms; they are repeated below only so the resolved config says so.
+extends: base.yaml
+name: stage_b
+stage: B
+
+# Counted in CONTROL (worker) steps, like every config, so this simulates as
+# much as a 10 M Stage A run. train.py divides by `decimation` for SB3, which
+# counts manager steps: 10 M control = 2 M manager steps. TensorBoard curves
+# and checkpoint step counts of a Stage B run are therefore in manager steps.
+total_steps: 10_000_000
+
+worker_run: runs/stage_a_v2_seed0     # the T7 run (relative to the repo)
+worker_tag: last
+decimation: 5                         # 5 x 20 ms = a 10 Hz manager
+gait_switch_penalty: 0.1              # per change; ~2 manager steps of `alive`
+
+env:
+  reward_weights:
+    residual_magnitude: 0.0           # the worker's joints, not the manager's
+    action_rate: 0.0                  # choice; ManagerEnv enforces all three
+    contact_schedule: 0.0
+  # No penalty ramp. It exists so an untrained worker can find a gait before
+  # the penalties bite (PROJECT_GUIDE section 5.3); this worker already walks,
+  # and with the ramp the manager would optimise a reward whose energy and
+  # orientation weights change under it for the first 3 M control steps.
+  reward_curriculum: false
+
+ppo:
+  gamma: 0.97        # one step is 0.1 s now: 1/(1-0.97) = 33 steps = 3.3 s ahead
+                     # (the worker's 0.99 at 50 Hz: 100 steps = 2 s)
+  n_steps: 128       # per env: 12.8 s of manager time per rollout
+  # 128 x 14 envs = 1,792 samples per update, under the ~3,500 that T-13 found
+  # the worker needs (PROJECT_GUIDE section 12). The manager's problem is much
+  # smaller (10 actions, no contact dynamics), so the design keeps 128; watch
+  # approx_kl in the pilot, and use --envs 28 (3,584) on the server if it runs
+  # above ~0.04.
+  batch_size: 256    # divides 128 x 14 and 128 x 28
+  # Wider exploration than the worker's -2.5 (std 0.08): actions map onto
+  # whole subgoal ranges, and 0.08 in [-1, 1] is 3 mm of body height. 0.37 is
+  # +/-18 % of each range. Pilot question, not a settled value.
+  log_std_init: -1.0
+
+notes: >
+  Manager over the frozen Stage A v2 worker: gait + frequency + swing height +
+  stride + body height + stance width every 0.1 s, rewarded by the worker's
+  task reward (tracking, energy, posture, falls) minus a gait-switch penalty.

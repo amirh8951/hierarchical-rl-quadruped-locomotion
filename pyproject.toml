@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quadruped-hrl"
+version = "0.3.0"
+description = "Trajectory planning and locomotion control of a quadruped on uneven terrain using hierarchical reinforcement learning"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "pybullet==3.2.7",
+    "gymnasium>=1.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+train = ["stable-baselines3>=2.4", "tensorboard>=2.14"]
+video = ["Pillow>=9.0"]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+include = ["quadruped*"]
+
+[tool.setuptools.package-data]
+# The corrected URDF and its meshes ship with the package, so a clone is
+# runnable with no reference to the machine it was built on. 8.8 MB.
+"quadruped" = ["../assets/a1/*.urdf", "../assets/a1/meshes/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::UserWarning:gymnasium.utils.env_checker"]

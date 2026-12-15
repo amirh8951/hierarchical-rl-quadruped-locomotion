@@ -1,0 +1,17 @@
+# E1 arm — no trajectory generator prior. The policy commands joint angles
+# relative to the fixed nominal stance, so it must discover for itself that legs
+# move in a cycle. Needs substantially more steps, which is itself the result
+# this arm exists to demonstrate.
+extends: stage_a.yaml
+name: e1_end_to_end
+total_steps: 50_000_000
+notes: >
+  Same task, same reward, same terrain -- minus the analytic prior. The
+  comparison is sample efficiency, not final reward.
+env:
+  use_trajectory_generator: false
+  action_scale: 1.0             # full joint authority; 0.25 rad cannot make a gait
+  reward_weights:
+    residual_magnitude: 0.0     # there is no prior to stay near
+    contact_schedule: 0.0       # the gait clock is not a target any more
+    feet_air_time: 1.5          # ...so stride quality has to be paid for directly

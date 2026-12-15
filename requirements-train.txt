@@ -1,0 +1,15 @@
+# Training dependencies, on top of requirements.txt. Needed from P4 onward.
+#
+#   pip install -r requirements.txt
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu   # ~800 MB
+#   pip install -r requirements-train.txt
+#
+# torch is NOT listed here on purpose. Installing it from PyPI pulls the CUDA
+# build -- roughly 2.5 GB of GPU libraries that will never be used on a CPU-only
+# machine, and enough to fill a laptop disk. Install it explicitly from the
+# `cpu` index first, then this file.
+#
+# On a GPU cluster node, install the CUDA build instead and skip the --index-url.
+
+stable-baselines3>=2.4
+tensorboard>=2.14

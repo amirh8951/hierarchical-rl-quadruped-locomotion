@@ -1,0 +1,12 @@
+# E2 companion — difficulty curriculum off. The policy starts on all four gaits,
+# full-width subgoals and full domain randomisation from step zero.
+#
+# This is not a strawman: it is what the first four training runs did, and they
+# all failed the same way. Included so the thesis can report the size of the
+# effect rather than assert it.
+extends: stage_a.yaml
+name: e2_no_difficulty_curriculum
+total_steps: 15_000_000
+notes: "Control for the difficulty ladder. One key differs from stage_a."
+env:
+  difficulty_curriculum: false

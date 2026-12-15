@@ -1,0 +1,7 @@
+*.csv -text
+*.gif binary
+*.mp4 binary
+*.png binary
+*.pdf binary
+*.dae binary
+*.stl binary

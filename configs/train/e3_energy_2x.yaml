@@ -1,0 +1,10 @@
+# E3 — energy weight sweep, 2x the default. The thesis objective is
+# efficiency, so what efficiency costs in tracking and stability is a result,
+# not a nuisance. One key differs from stage_a.
+extends: stage_a.yaml
+name: e3_energy_2x
+total_steps: 15_000_000
+notes: "Energy weight = 2 x default (2.0e-4)."
+env:
+  reward_weights:
+    energy: 0.0004

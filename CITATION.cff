@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite the paper below."
+title: "Hierarchical residual reinforcement learning for quadruped locomotion on uneven terrain"
+type: software
+authors:
+  - family-names: Zarabadipour
+    given-names: Amirhosein
+    affiliation: "Tarbiat Modares University"
+  - family-names: Sadedel
+    given-names: Majid
+    affiliation: "Tarbiat Modares University"
+repository-code: "https://github.com/amirh8951/hierarchical-rl-quadruped-locomotion"
+license: MIT
+keywords: [quadruped locomotion, hierarchical reinforcement learning, residual reinforcement learning, energy efficiency, PyBullet, Unitree A1]
+preferred-citation:
+  type: unpublished
+  title: "Hierarchical residual reinforcement learning for quadruped locomotion on uneven terrain: a controlled multi-seed study"
+  authors:
+    - family-names: Zarabadipour
+      given-names: Amirhosein
+    - family-names: Sadedel
+      given-names: Majid
+  year: 2026
+  notes: "Manuscript in preparation"

@@ -1,0 +1,13 @@
+# E1 arm — worker with a FIXED subgoal, so there is nothing hierarchical.
+# Isolates 'does the residual help' from 'does choosing the gait help'.
+extends: stage_a.yaml
+name: e1_worker_only
+notes: "Residual over a fixed nominal trot. No gait selection, no manager."
+subgoal:
+  gaits: [trot]
+  frequency_span: [0.5, 0.5]
+  swing_height_span: [0.5, 0.5]
+  stride_scale: [1.0, 1.0]
+  body_height_delta: [0.0, 0.0]
+  stance_width_offset: [0.0, 0.0]
+  resample_seconds: 1000000.0   # never resample: one fixed subgoal

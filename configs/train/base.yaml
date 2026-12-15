@@ -1,0 +1,146 @@
+# Shared settings for every training run. Conditions extend this and override
+# the one thing they are testing, so two arms of an experiment provably differ
+# in one key rather than in whatever drifted between two hand-written files.
+
+name: base
+seed: 0
+stage: A
+total_steps: 15_000_000
+
+env:
+  episode_seconds: 20.0
+
+  # Perception on. The blind condition (E7) overrides `observations` and
+  # `use_foot_scan` together — the scan being absent from the observation and
+  # not being computed are different things, and both should be true.
+  observations: WORKER_FULL
+  use_foot_scan: true
+  use_base_scan: false          # the manager's view; Stage A does not use it
+
+  terrain_kinds: [flat, rough, slope, steps, stairs, stones]
+  terrain_size: 12.0
+  terrain_levels: 6
+  terrain_curriculum: true
+  terrain_refresh_episodes: 10
+
+  command_resample_seconds: 4.0
+  command_zero_probability: 0.1
+  command_curriculum: true
+  command_ranges:
+    lin_vel_x: [-1.0, 1.0]
+    lin_vel_y: [-0.6, 0.6]
+    yaw_rate: [-1.0, 1.0]
+
+  randomize: true
+  obs_noise: true
+
+  # Clipping the per-step total at zero was added to stop a policy discovering
+  # that ending the episode early beats accumulating penalties. It is no longer
+  # needed -- the analytic prior scores +23.7 against -3.2 of penalties at full
+  # strength, so surviving is decisively better -- and it actively harms: once a
+  # policy degrades far enough that most steps clip, every step returns exactly
+  # 0.0 and the reward landscape is flat. That is an absorbing region a policy
+  # cannot climb out of, which is what every collapsed run got stuck in.
+  clip_negative_reward: false
+
+  # Penalties ramp in over the first 3 M steps. At full strength from step zero
+  # they are all perfectly satisfied by standing still, and the run converges on
+  # a robot that has learned to do nothing efficiently.
+  # Steps of the whole run since T7 (the TrainingClock callback). Before, each
+  # worker counted its own: with 14 workers the ramp took 42 M steps, so every
+  # earlier run trained with penalties at 0.2-0.4 of these weights.
+  reward_curriculum: true
+  reward_ramp_steps: 3_000_000
+
+  # Ramp the OTHER three difficulty axes as the policy stops falling: which
+  # gaits are sampled, how wide the subgoal distribution is, and how strong
+  # domain randomisation is. A terrain curriculum alone still starts an
+  # untrained policy on all four gaits, full-width subgoals and full
+  # randomisation at once -- measured, the analytic prior survives that for
+  # 1.79 s and falls 6/6, so there is nothing to learn from. See
+  # quadruped/envs/curriculum.py: DifficultyCurriculum. Since T7 the ladder
+  # also sets the command width (40 % on rungs 0-8, then 55/70/85/100 %;
+  # env.command_from_ladder), so its top rung is the full task.
+  difficulty_curriculum: true
+
+  log_reward_terms: false       # per-episode sums are logged instead
+
+  # Measured to hurt trot badly and help walk slightly; see README section 6.
+  gravity_aligned_swing: false
+
+  # Weights merge onto the registry defaults, so naming one term here does not
+  # silently switch the other nineteen off. All weights are non-negative:
+  # the terms already return values to be maximised.
+  reward_weights:
+    energy: 2.0e-4              # THE thesis objective — E3 sweeps this
+    lin_vel_tracking: 1.5
+
+subgoal:
+  # Stage A trains the worker against a scripted stand-in for the manager,
+  # deliberately wider than anything a trained manager would produce. A worker
+  # that only ever saw sensible subgoals falls over the moment the manager
+  # explores, and early in Stage B the manager explores constantly.
+  gaits: [walk, trot, pace, gallop]
+  frequency_span: [0.0, 1.0]
+  swing_height_span: [0.0, 1.0]
+  stride_scale: [0.7, 1.3]
+  body_height_delta: [-0.05, 0.03]
+  stance_width_offset: [-0.02, 0.04]
+  resample_seconds: 2.0         # gait changes mid-episode, where it breaks
+
+ppo:
+  # Rollout size, and it is load-bearing on a CPU where worker count is small.
+  # PPO's trust region assumes the advantage estimates are good enough that five
+  # epochs over them is safe. With 14 workers x 64 steps that is 896 samples
+  # reused five times, against legged_gym's 98,304 -- 109x less data per update.
+  # The symptom was chronic: approx_kl ran 0.28 to 11.9 against a 0.02 target in
+  # every run, meaning each update jumped far outside the trust region and one
+  # bad jump could not be recovered from.
+  #
+  # 256 x 14 = 3584 samples per rollout costs no extra simulation, only a longer
+  # gap between updates, which on a CPU is the cheap axis.
+  n_steps: 256
+  batch_size: 512
+  n_epochs: 4
+  learning_rate: 3.0e-4
+  lr_schedule: constant
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.0
+  vf_coef: 1.0
+  max_grad_norm: 1.0
+  target_kl: 0.02
+  # Floor of the adaptive learning rate (AdaptiveLearningRate; the default is
+  # 1e-5). T7 pilots, 5 M steps, seed 0 (results/pilots_v2, results/pilots_t8):
+  # with 1e-5 the rate ratchets down and stays down, as in v1 (which ended at
+  # 1.8e-5 and stalled). At the T8 commit it fell to 1.5e-5 with approx_kl at
+  # 0.013 for the last 1.5 M steps, inside the dead band between "shrink"
+  # (> 0.02) and "grow" (< 0.5 x 0.02), so it could never come back. With the
+  # floor at 5e-5 approx_kl sat at 0.028, near its target. Fall rate over all
+  # eval cells (21bd26f pilots): 0.29 default, 0.26 floor. lr_grow_below 0.8
+  # was the third variant: fewer falls in training at T8, but worst tracking
+  # (0.39 m/s RMSE) and energy in the T7 eval, so not taken.
+  lr_min: 5.0e-5
+  net_arch: [512, 256, 128]     # legged_gym's, tuned on this exact problem
+  activation: elu
+  # Initial exploration, as log(std). Measured over 40 k steps, because the
+  # obvious value is wrong for a residual architecture: large initial noise
+  # destroys the very prior the policy is supposed to be correcting.
+  #
+  #   log_std   joint noise   mean episode   tracking RMSE
+  #     -1.0      92 mrad        1.26 s          0.522
+  #     -2.5      20 mrad        1.64 s          0.489
+  #
+  # -2.5 is ~1.2 deg of joint noise on top of a gait that already works:
+  # enough to explore, gentle enough to leave the generator intact.
+  log_std_init: -2.5
+
+runtime:
+  n_envs: auto                  # SLURM_CPUS_PER_TASK, else cores - 2
+  save_every_steps: 500_000
+  keep_checkpoints: 2
+  out_dir: runs
+  torch_threads: 1              # PPO-update threads (main process only); 2-4 helps on big machines
+  normalize_obs: true
+  normalize_reward: true

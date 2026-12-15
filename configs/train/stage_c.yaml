@@ -1,0 +1,39 @@
+# Stage C -- fine-tune the worker under the FROZEN Stage B manager (AI_TASKS T11).
+# The env is quadruped/envs/managed_worker_env.py: a WorkerEnv whose subgoal the
+# frozen manager chooses every 5 control steps (Stage B's timing and mapping),
+# instead of Stage A's random sampler. The worker keeps its own observation and
+# its full Stage A reward (base.yaml's weights, worker-only terms included).
+extends: base.yaml
+name: stage_c
+stage: C
+
+total_steps: 5_000_000
+
+manager_run: runs/stage_b_task_seed0   # the T10 manager (design reward)
+manager_tag: last
+init_run: runs/stage_a_v2_seed0        # the T7 worker: weights and normaliser
+init_tag: last
+decimation: 5                          # must be the manager's (Stage B: 5)
+
+env:
+  # Full difficulty from the first step: the top rung (all six terrains, all
+  # gaits, full command width, full randomisation) is where Stage B left both
+  # policies. Climbing the 13 rungs again would spend most of 5 M steps on
+  # terrain the worker already masters (Stage B took 4.8 M to reach rung 12).
+  # The terrain curriculum (levels within each terrain) stays on.
+  difficulty_curriculum: false
+  # Penalties at full strength from the start, as in Stage B: the ramp exists so
+  # an untrained worker can find a gait first (PROJECT_GUIDE section 5.3).
+  reward_curriculum: false
+
+ppo:
+  # A fixed, small rate (T11): fine-tune, do not retrain. lr_min = lr_max pins
+  # the adaptive rate; AdaptiveLearningRate clamps the very first update too.
+  learning_rate: 3.0e-5
+  lr_min: 3.0e-5
+  lr_max: 3.0e-5
+  # Every other PPO setting is the loaded Stage A model's (also base.yaml's).
+
+notes: >
+  Stage C: the Stage A v2 worker fine-tuned for 5 M steps at a fixed 3e-5 under
+  subgoals from the frozen stage_b_task manager, at full difficulty.

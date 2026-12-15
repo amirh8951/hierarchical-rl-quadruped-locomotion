@@ -1,0 +1,8 @@
+# E2 — terrain curriculum off. Difficulty is sampled uniformly instead of earned.
+# The single config key that separates the two arms.
+extends: stage_a.yaml
+name: e2_no_curriculum
+total_steps: 15_000_000
+notes: "Control for E2. Everything identical except terrain_curriculum."
+env:
+  terrain_curriculum: false

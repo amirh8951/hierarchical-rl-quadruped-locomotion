@@ -1,0 +1,14 @@
+# Manager energy sweep (T12, proposal objective 2): stage_b_task with the
+# manager's energy weight at 0 x the default 2.0e-4. The worker is frozen, so
+# the only way the manager can change energy is through the subgoals it picks
+# (gait, frequency, swing height, stride, body height, stance width).
+# results/energy/NOTES.md: the stage_b reward (with torque and motion shaping)
+# halved the power on flat but stopped the manager at stairs; this sweep asks
+# whether the energy term alone buys the saving without that stall.
+# One key differs from stage_b_task.
+extends: stage_b_task.yaml
+name: stage_b_task_energy0x
+notes: "Manager energy weight = 0 x default (2.0e-4)."
+env:
+  reward_weights:
+    energy: 0.0
